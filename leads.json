@@ -1,0 +1,3854 @@
+{
+ "lastUpdated": "2026-12-02",
+ "updated": "2026-12-02",
+ "count": 45,
+ "leads": [
+  {
+   "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; Adderton keeps running the company.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": false,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Orange County",
+   "confidence": "Medium",
+   "contact": "Needs Lookup",
+   "creLink": "none",
+   "eventDate": "2026-08-17",
+   "eventSize": 200000000,
+   "flags": [
+    "Partial sale; FCC approval was still pending as of the source date"
+   ],
+   "formed": "Partial sale of MobileX, Aug 2026",
+   "gatekeepers": [],
+   "headline": "Peter Adderton — ~$200M MobileX Control Sale",
+   "hook": "Fresh OC founder liquidity; no real estate activity yet",
+   "name": "Peter Adderton (MobileX)",
+   "office": null,
+   "people": "Peter Adderton, founder and CEO of MobileX",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Orange County (approx.)",
+     "lat": 33.7,
+     "lon": -117.83
+    }
+   ],
+   "principals": "Peter Adderton (founder & CEO, MobileX)",
+   "principalsShort": "Peter Adderton (founder & CEO, MobileX)",
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-08-17",
+     "kind": "exit",
+     "src": "https://www.lightreading.com/5g/charlie-ergen-s-spac-scoops-up-mobilex",
+     "text": "CONX is buying a controlling stake in MobileX at about a $200M value. Adderton will keep leading the company."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-08-17",
+     "pub": "Light Reading",
+     "title": "Charlie Ergen's SPAC scoops up MobileX",
+     "url": "https://www.lightreading.com/5g/charlie-ergen-s-spac-scoops-up-mobilex"
+    }
+   ],
+   "stage": "money",
+   "status": "Watch: smaller, partial sale",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-08-17",
+   "wealth": "Sold control of MobileX to Charlie Ergen's CONX",
+   "whyLead": "MobileX founder sold control at about a $200M valuation in Aug 2026; new first-generation liquidity in Orange County.",
+   "id": "adderton-mobilex"
+  },
+  {
+   "about": "Private investor focused only on healthcare real estate. Bought a three-building MemorialCare medical office portfolio in Orange County for $17.8M in March 2026.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [
+    "medical"
+   ],
+   "buys": [
+    {
+     "date": "2026-03-24",
+     "price": 17800000,
+     "src": "https://rebusinessonline.com/archer-property-partners-buys-medical-office-portfolio-in-orange-county-for-17-8m/",
+     "what": "3-building medical office portfolio",
+     "where": "Mission Viejo, Costa Mesa, Rancho Santa Margarita"
+    }
+   ],
+   "category": "family",
+   "city": "Orange County",
+   "confidence": "High",
+   "creLink": "confirmed",
+   "domain": "archerpropertypartners.com",
+   "eventDate": "2026-03-24",
+   "eventSize": null,
+   "formed": "Private healthcare real estate investor",
+   "gatekeepers": [],
+   "headline": "Archer Property Partners — $17.8M OC Medical",
+   "hook": "Healthcare-only private buyer of Orange County medical office",
+   "name": "Archer Property Partners",
+   "office": {
+    "address": "3300 Irvine Ave, Suite 385, Newport Beach, CA 92660",
+    "note": "No phone is published; the website has a contact form.",
+    "phone": null,
+    "src": "https://archerpropertypartners.com/contact-us/",
+    "website": "https://www.archerpropertypartners.com/"
+   },
+   "people": "Bryan McKenney, R.J. Sommerdyke (Managing Partners)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "23512 Madero, Mission Viejo",
+     "lat": 33.62195,
+     "lon": -117.6764
+    },
+    {
+     "approx": false,
+     "label": "722 Baker St, Costa Mesa",
+     "lat": 33.68017,
+     "lon": -117.88619
+    },
+    {
+     "approx": true,
+     "label": "Avenida de las Banderas, Rancho Santa Margarita",
+     "lat": 33.6407,
+     "lon": -117.6031
+    }
+   ],
+   "principals": "Bryan McKenney (Managing Partner); R.J. Sommerdyke (Managing Partner, co-founder); Kelly Blaes (COO)",
+   "profile": "private",
+   "signals": [
+    {
+     "date": "2026-03-24",
+     "kind": "buy",
+     "src": "https://rebusinessonline.com/archer-property-partners-buys-medical-office-portfolio-in-orange-county-for-17-8m/",
+     "text": "Bought three MemorialCare medical office buildings (39,689 SF total) in Mission Viejo, Costa Mesa and Rancho Santa Margarita for $17.8M. CBRE's Andy Knott and Austin Kanzler represented the seller."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-03-24",
+     "pub": "rebusinessonline.com",
+     "title": "Source article",
+     "url": "https://rebusinessonline.com/archer-property-partners-buys-medical-office-portfolio-in-orange-county-for-17-8m/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private investor",
+   "strategy": "Direct buyer of medical office only; buys off-market ($17.8M portfolio).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-03-24",
+   "wealth": "Private money focused on healthcare real estate",
+   "whyLead": "Healthcare-only private buyer paid $17.8M for an Orange County medical portfolio in Mar 2026.",
+   "id": "archer-property"
+  },
+  {
+   "about": "A local private investor bought 120 South State College Blvd in Brea (79,528 SF Class A office, fully leased to six tenants) for $19.5M.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "OC",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2025-10-27",
+     "price": 19500000,
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-19-5-million-sale-of-office-property-in-brea-california",
+     "what": "120 S State College Blvd, 79,528 SF office",
+     "where": "Brea"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Brea",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2025-10-27",
+   "eventSize": 19500000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Anthony DeLorenzo, Bryan Johnson and Harry Su",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-19-5-million-sale-of-office-property-in-brea-california"
+    }
+   ],
+   "headline": "Brea Private Investor — $19.5M Office",
+   "hook": "Local buyer of fully leased North OC office",
+   "name": "Brea office buyer (local private investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.91965,
+     "lon": -117.88285
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2025-10-27",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-19-5-million-sale-of-office-property-in-brea-california",
+     "text": "A local private investor bought 120 South State College Blvd in Brea (79,528 SF Class A office, fully leased to six tenants) for $19.5M."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2025-10-27",
+     "pub": "CBRE",
+     "title": "CBRE Arranges $19.5 Million Sale of Office Property in Brea, California",
+     "url": "https://www.cbre.com/press-releases/cbre-arranges-19-5-million-sale-of-office-property-in-brea-california"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Fully leased suburban office in North Orange County ($19.5M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2025-10-27",
+   "unmask": "1) Orange County recorder: grant deed for 120 S State College Blvd, Brea, recorded on or about October 2025; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Local private investor",
+   "whyLead": "Local private investor paid $19.5M for fully leased Brea office in Oct 2025.",
+   "id": "brea-office-local-investor"
+  },
+  {
+   "about": "A local private investor bought 2231-2249 N. Hollywood Way in Burbank (47,056 SF, fully leased industrial) for $14.9M. The seller was a family-owned investment company.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "LA",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-03-20",
+     "price": 14900000,
+     "src": "https://rebusinessonline.com/kidder-mathews-brokers-14-9m-sale-of-fully-leased-industrial-building-in-burbank-california/",
+     "what": "2231-2249 N. Hollywood Way, 47,056 SF industrial",
+     "where": "Burbank"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Burbank",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-03-20",
+   "eventSize": 14900000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Kidder Mathews",
+     "name": "Tanel Harunzade and Darrell Levonian",
+     "role": "Represented the seller (a family-owned investment company)",
+     "src": "https://rebusinessonline.com/kidder-mathews-brokers-14-9m-sale-of-fully-leased-industrial-building-in-burbank-california/"
+    }
+   ],
+   "headline": "Burbank Private Investor — $14.9M Industrial",
+   "hook": "Leased Valley industrial buyer; family seller may hold 1031 cash",
+   "name": "Burbank industrial buyer (local private investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 34.18896,
+     "lon": -118.3491
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-03-20",
+     "kind": "buy",
+     "src": "https://rebusinessonline.com/kidder-mathews-brokers-14-9m-sale-of-fully-leased-industrial-building-in-burbank-california/",
+     "text": "A local private investor bought 2231-2249 N. Hollywood Way in Burbank (47,056 SF, fully leased industrial) for $14.9M. The seller was a family-owned investment company."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-03-20",
+     "pub": "REBusinessOnline",
+     "title": "Kidder Mathews Brokers $14.9M Sale of Fully Leased Industrial Building in Burbank, California",
+     "url": "https://rebusinessonline.com/kidder-mathews-brokers-14-9m-sale-of-fully-leased-industrial-building-in-burbank-california/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Fully leased infill industrial in the San Fernando Valley ($14.9M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-03-20",
+   "unmask": "1) Los Angeles County recorder: grant deed for 2231-2249 N. Hollywood Way, Burbank, recorded on or about March 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Local private investor",
+   "whyLead": "Local private investor paid $14.9M for fully leased Burbank industrial in Mar 2026; the selling family company may hold 1031 cash too.",
+   "id": "burbank-industrial-buyer"
+  },
+  {
+   "about": "Tustin-based commercial real estate investment and management firm Circle Vision bought the Indian Wells Medical & Professional Center in a 1031 exchange for $10.525M ($258/SF) from Kresher Capital.",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "IE",
+   "assets": [
+    "medical",
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2025-12-05",
+     "price": 10525000,
+     "src": "https://www.costar.com/article/508335664/indian-wells-professional-center-sells-in-1031-exchange",
+     "what": "Indian Wells Medical & Professional Center",
+     "where": "Indian Wells"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Indian Wells",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2025-12-05",
+   "eventSize": 10525000,
+   "flags": [
+    "Source describes the buyer as a commercial real estate investment and management firm; whether it invests only its own or family capital is not confirmed.",
+    "Reported by CoStar; the date is the article's publication date."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [],
+   "headline": "Circle Vision — $10.5M Indian Wells Medical 1031",
+   "hook": "Tustin-based buyer exchanged into a Coachella Valley medical center",
+   "name": "Circle Vision (Indian Wells medical buyer)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Indian Wells (approx.)",
+     "lat": 33.7175,
+     "lon": -116.3417
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2025-12-05",
+     "kind": "buy",
+     "src": "https://www.costar.com/article/508335664/indian-wells-professional-center-sells-in-1031-exchange",
+     "text": "Bought Indian Wells Medical & Professional Center from Kresher Capital for $10.525M in a 1031 exchange."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2025-12-05",
+     "pub": "CoStar News",
+     "title": "Indian Wells professional center sells in 1031 exchange",
+     "url": "https://www.costar.com/article/508335664/indian-wells-professional-center-sells-in-1031-exchange"
+    }
+   ],
+   "stage": "buying",
+   "status": "1031 buyer",
+   "strategy": "Medical and professional office in the Coachella Valley ($10.5M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2025-12-05",
+   "unmask": "1) Riverside County Assessor-County Clerk-Recorder: grant deed for the Indian Wells Medical & Professional Center, recorded on or about December 2025; note the grantee. 2) Search the grantee and 'Circle Vision' on California Secretary of State bizfile Online for managers and agent for service.",
+   "wealth": "1031 exchange proceeds",
+   "whyLead": "Tustin-based Circle Vision paid $10.525M for the Indian Wells Medical & Professional Center in a Dec 2025 1031 exchange.",
+   "id": "circle-vision-indian-wells"
+  },
+  {
+   "about": "A 28,974 SF industrial building at 380 Cliffwood Park St in Brea sold for $10.15M in May 2026 (county sale records). One broker market report names the buyer as the Crisan Family Trust; that name could not be confirmed on a page we opened.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-05-07",
+     "price": 10150000,
+     "src": "https://www.propertyshark.com/mason/Property/53352140/380-Cliffwood-Park-St-Brea-CA-92821/",
+     "what": "380 Cliffwood Park St, 28,974 SF industrial",
+     "where": "Brea"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Brea",
+   "confidence": "Medium",
+   "contact": "Needs Lookup",
+   "creLink": "buyer-unverified",
+   "eventDate": "2026-05-07",
+   "eventSize": null,
+   "flags": [
+    "Buyer name unverified: county records confirm the sale, but the buyer name comes from a broker report that couldn't be checked"
+   ],
+   "formed": "Family trust",
+   "gatekeepers": [],
+   "headline": "Brea Family Trust Buyer — $10.15M Industrial",
+   "hook": "Reported family trust buyer; confirm the name on the deed",
+   "name": "Brea industrial buyer (reported as Crisan Family Trust)",
+   "office": null,
+   "people": "Crisan family",
+   "pins": [
+    {
+     "approx": false,
+     "label": "380 Cliffwood Park St · $10.15M",
+     "lat": 33.92373,
+     "lon": -117.89079
+    }
+   ],
+   "principals": "Not verified",
+   "principalsShort": "Needs Lookup",
+   "profile": "private",
+   "signals": [
+    {
+     "date": "2026-05-07",
+     "kind": "buy",
+     "src": "https://www.propertyshark.com/mason/Property/53352140/380-Cliffwood-Park-St-Brea-CA-92821/",
+     "text": "380 Cliffwood Park St, Brea (28,974 SF industrial) sold for $10.15M, per county sale records. A broker's Q2 report names the buyer as the Crisan Family Trust."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": null,
+     "pub": "PropertyShark",
+     "title": "380 Cliffwood Park St, Brea, CA 92821 - Owner, Sales, Taxes",
+     "url": "https://www.propertyshark.com/mason/Property/53352140/380-Cliffwood-Park-St-Brea-CA-92821/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Family trust (name from one report)",
+   "strategy": "Direct buyer, North OC industrial ($10.15M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-05-07",
+   "unmask": "1) Orange County Clerk-Recorder: search the grant deed recorded on or about May 7, 2026 for 380 Cliffwood Park St, Brea (look up the APN on the OC Assessor parcel map first); note the grantee name. 2) If the grantee is a trust or LLC, search that exact name on the California Secretary of State bizfile Online business search to get the managers and agent for service of process.",
+   "wealth": "Private family money",
+   "whyLead": "Brea industrial sold for $10.15M in May 2026 to a buyer reported as a family trust; confirm the name on the deed.",
+   "id": "crisan-family-trust"
+  },
+  {
+   "about": "Cucamonga Industrial Center, described as a private investor, bought the two-story medical office building at 10737 Laurel St in Rancho Cucamonga from MGR Real Estate for $7.1M ($226/SF).",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "IE",
+   "assets": [
+    "medical"
+   ],
+   "buys": [
+    {
+     "date": "2026-06-16",
+     "price": 7100000,
+     "src": "https://www.costar.com/article/1892445350/inland-empire-medical-building-trades-for-7-1-million",
+     "what": "Two-story medical office building, 10737 Laurel St",
+     "where": "Rancho Cucamonga"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Rancho Cucamonga",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-06-16",
+   "eventSize": 7100000,
+   "flags": [
+    "Sources describe the buyer only as a private investor; a post-exit founder or family origin is not confirmed.",
+    "Reported by CoStar; the date is the article's publication date."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [],
+   "headline": "Cucamonga Industrial Center — $7.1M Medical Office",
+   "hook": "Named private buyer took a two-story Laurel St MOB",
+   "name": "Cucamonga Industrial Center",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 34.10515,
+     "lon": -117.56974
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-06-16",
+     "kind": "buy",
+     "src": "https://www.costar.com/article/1892445350/inland-empire-medical-building-trades-for-7-1-million",
+     "text": "Bought 10737 Laurel St medical office from MGR Real Estate for $7.1M."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2026-06-16",
+     "pub": "CoStar News",
+     "title": "Inland Empire medical building trades for $7.1 million",
+     "url": "https://www.costar.com/article/1892445350/inland-empire-medical-building-trades-for-7-1-million"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private investor",
+   "strategy": "Medical office in Rancho Cucamonga ($7.1M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-06-16",
+   "unmask": "1) San Bernardino County Assessor-Recorder-Clerk: grant deed for 10737 Laurel St, Rancho Cucamonga, recorded on or about June 2026; confirm the grantee is Cucamonga Industrial Center. 2) Search 'Cucamonga Industrial Center' on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private investor capital (source)",
+   "whyLead": "Cucamonga Industrial Center, a private investor, paid $7.1M for a Rancho Cucamonga medical office building in Jun 2026.",
+   "id": "cucamonga-industrial-center"
+  },
+  {
+   "about": "Deercreek Yorba Linda LLC, described by Voit as a local private investor, bought 2692 Dow Ave in Tustin Legacy (55,022 SF industrial) for $22.25M in a sale-leaseback with occupant Motive Energy.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "OC",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-02-05",
+     "price": 22250000,
+     "src": "https://voitco.com/press-releases/voit-brokers-22-25m-sale-leaseback-of-a-tustin-legacy-asset/",
+     "what": "2692 Dow Ave, 55,022 SF industrial (sale-leaseback)",
+     "where": "Tustin"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Tustin",
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2026-02-05",
+   "eventSize": 22250000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Voit Real Estate Services (Irvine)",
+     "name": "Adam Hill, Mitch Zehner and Michael Zehner",
+     "role": "Represented the buyer (Zehner Hill Industrial Group)",
+     "src": "https://voitco.com/press-releases/voit-brokers-22-25m-sale-leaseback-of-a-tustin-legacy-asset/"
+    },
+    {
+     "firm": "Voit Real Estate Services (Anaheim)",
+     "name": "Peter Castleton",
+     "role": "Represented the seller, Motive Energy",
+     "src": "https://voitco.com/press-releases/voit-brokers-22-25m-sale-leaseback-of-a-tustin-legacy-asset/"
+    }
+   ],
+   "headline": "Deercreek Yorba Linda LLC — $22.25M Tustin Industrial",
+   "hook": "Named local LLC buying leased OC industrial; trace the managers",
+   "name": "Deercreek Yorba Linda LLC",
+   "office": null,
+   "people": "Buying entity named in Voit release",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.71292,
+     "lon": -117.81021
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-02-05",
+     "kind": "buy",
+     "src": "https://voitco.com/press-releases/voit-brokers-22-25m-sale-leaseback-of-a-tustin-legacy-asset/",
+     "text": "Deercreek Yorba Linda LLC, described by Voit as a local private investor, bought 2692 Dow Ave in Tustin Legacy (55,022 SF industrial) for $22.25M in a sale-leaseback with occupant Motive Energy."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-02-05",
+     "pub": "Voit Real Estate Services",
+     "title": "Voit Brokers $22.25M Sale-Leaseback of a Tustin Legacy Asset",
+     "url": "https://voitco.com/press-releases/voit-brokers-22-25m-sale-leaseback-of-a-tustin-legacy-asset/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Leased single-tenant industrial in Orange County ($22.25M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-02-05",
+   "unmask": "1) Orange County recorder: grant deed for 2692 Dow Ave, Tustin, recorded on or about February 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Local private investor (source of funds not public)",
+   "whyLead": "Named LLC paid $22.25M for a Tustin Legacy sale-leaseback in Feb 2026; local private buyer of leased OC industrial.",
+   "id": "deercreek-yorba-linda"
+  },
+  {
+   "about": "A limited partnership of several local investors bought 2025 Gillespie Way in El Cajon (150,159 SF industrial) for $24M.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-09-29",
+     "price": 24000000,
+     "src": "https://www.matthews.com/press-release/matthews-executes-landmark-24m-industrial-sale-in-el-cajon-california",
+     "what": "2025 Gillespie Way, 150,159 SF industrial",
+     "where": "El Cajon"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "El Cajon",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-09-29",
+   "eventSize": 24000000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Matthews (San Diego)",
+     "name": "Chris Nelson",
+     "role": "Represented the buyer",
+     "src": "https://www.matthews.com/press-release/matthews-executes-landmark-24m-industrial-sale-in-el-cajon-california"
+    }
+   ],
+   "headline": "El Cajon Investor Group — $24M Industrial",
+   "hook": "Local partnership pooling capital for East County industrial",
+   "name": "El Cajon industrial buyer (local investor partnership)",
+   "office": null,
+   "people": "Limited partnership of several local investors",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 32.82518,
+     "lon": -116.98493
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-09-29",
+     "kind": "buy",
+     "src": "https://www.matthews.com/press-release/matthews-executes-landmark-24m-industrial-sale-in-el-cajon-california",
+     "text": "A limited partnership of several local investors bought 2025 Gillespie Way in El Cajon (150,159 SF industrial) for $24M."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-09-29",
+     "pub": "Matthews",
+     "title": "Matthews Executes Landmark $24M Industrial Sale in El Cajon, California",
+     "url": "https://www.matthews.com/press-release/matthews-executes-landmark-24m-industrial-sale-in-el-cajon-california"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Large-format industrial in East San Diego County ($24M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-09-29",
+   "unmask": "1) San Diego County recorder: grant deed for 2025 Gillespie Way, El Cajon, recorded on or about September 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Pooled capital of local private investors",
+   "whyLead": "A local investor group pooled $24M for a 150K SF El Cajon building in Sep 2026; may be building a portfolio.",
+   "id": "el-cajon-investor-lp"
+  },
+  {
+   "about": "A family partnership (not named publicly) that bought Brickyard Industrial Park in Escondido, a 37,472 SF multi-tenant industrial property, through a 1031 exchange in October 2026.",
+   "added": "2026-11-25T20:00:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-10-14",
+     "price": null,
+     "src": "https://www.matthews.com/press-release/rare-multi-tenant-industrial-asset-trades-in-san-diego-county",
+     "what": "Brickyard Industrial Park, 37,472 SF multi-tenant industrial",
+     "where": "Escondido"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Diego County",
+   "confidence": "Medium",
+   "contact": "Needs Lookup",
+   "creLink": "confirmed",
+   "eventDate": "2026-10-14",
+   "eventSize": null,
+   "formed": "Family partnership",
+   "gatekeepers": [
+    {
+     "firm": "Matthews",
+     "name": "Chris Nelson and Jacob Castro",
+     "role": "Represented the family partnership as buyer of Brickyard Industrial Park",
+     "src": "https://www.matthews.com/press-release/rare-multi-tenant-industrial-asset-trades-in-san-diego-county"
+    }
+   ],
+   "headline": "Family Partnership — Escondido 1031 Industrial",
+   "hook": "Family exchange money in North County multi-tenant industrial",
+   "name": "Family partnership 1031 buyer (Brickyard Industrial Park)",
+   "office": null,
+   "people": "Name not public; represented by Chris Nelson and Jacob Castro, Matthews",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Brickyard Industrial Park · price not disclosed",
+     "lat": 33.1196,
+     "lon": -117.10661
+    }
+   ],
+   "principals": "Not public (buyer brokers: Chris Nelson and Jacob Castro, Matthews)",
+   "principalsShort": "Needs Lookup",
+   "profile": "private",
+   "signals": [
+    {
+     "date": "2026-10-14",
+     "kind": "buy",
+     "src": "https://www.matthews.com/press-release/rare-multi-tenant-industrial-asset-trades-in-san-diego-county",
+     "text": "A family partnership completing a 1031 exchange bought Brickyard Industrial Park, 1310-1344 Industrial Ave, Escondido (37,472 SF multi-tenant industrial) from Focus Real Estate. Matthews' Chris Nelson and Jacob Castro represented the buyer. Price not disclosed."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-10-14",
+     "pub": "Matthews",
+     "title": "Rare Multi-Tenant Industrial Asset Trades in San Diego County",
+     "url": "https://www.matthews.com/press-release/rare-multi-tenant-industrial-asset-trades-in-san-diego-county"
+    }
+   ],
+   "stage": "buying",
+   "status": "Family partnership (1031)",
+   "strategy": "Direct buyer of multi-tenant industrial via 1031 exchange.",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-10-14",
+   "unmask": "1) San Diego County Assessor/Recorder/County Clerk: grant deed for 1310–1344 Industrial Ave, Escondido, recorded around October 2026; the grantor should be Focus Real Estate (or its property LLC). Note the grantee. 2) Search the grantee (likely a family partnership or LLC) on California Secretary of State bizfile Online for general partners or managers.",
+   "wealth": "Family partnership rolling a 1031 exchange into industrial",
+   "whyLead": "A family partnership 1031'd into Escondido multi-tenant industrial in Oct 2026; confirmed family exchange money.",
+   "id": "escondido-family-1031"
+  },
+  {
+   "about": "Sunrise Produce acquired Family Tree Produce, the wholesale produce distributor Fidel Guzman founded in 1975 and grew from a family-owned operation into a supplier to customers including Disneyland and Costco. Terms were not disclosed.",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": false,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Anaheim area",
+   "closedVia": [],
+   "confidence": "High",
+   "creLink": "none",
+   "eventDate": "2026-07-01",
+   "eventSize": null,
+   "flags": [
+    "Terms not disclosed.",
+    "The source does not give Family Tree's own address; the pin uses Anaheim, where the source says the combined business is based."
+   ],
+   "formed": "Company founded 1975; sold Jul 2026",
+   "gatekeepers": [],
+   "headline": "Fidel Guzman — Family Tree Produce Exit",
+   "hook": "Founder-built produce distributor sold after five decades",
+   "name": "Fidel Guzman (Family Tree Produce founder)",
+   "office": null,
+   "people": "Fidel Guzman",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Anaheim (approx.)",
+     "lat": 33.8366,
+     "lon": -117.9143
+    }
+   ],
+   "principals": "Fidel Guzman (founder, Family Tree Produce)",
+   "principalsShort": "Fidel Guzman (founder)",
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-07-01",
+     "kind": "exit",
+     "src": "https://www.citybiz.co/article/868566/sunrise-produce-acquires-family-tree-produce-to-expand-southern-california-distribution-network/",
+     "text": "Sunrise Produce acquired Family Tree Produce; terms not disclosed."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2026-07-01",
+     "pub": "citybiz",
+     "title": "Sunrise Produce Acquires Family Tree Produce to Expand Southern California Distribution Network",
+     "url": "https://www.citybiz.co/article/868566/sunrise-produce-acquires-family-tree-produce-to-expand-southern-california-distribution-network/"
+    }
+   ],
+   "stage": "money",
+   "status": "Founder exit",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-07-01",
+   "wealth": "Sale of Family Tree Produce to Sunrise Produce (Jul 2026)",
+   "whyLead": "Founder Fidel Guzman sold Family Tree Produce to Sunrise Produce in Jul 2026, ending five decades of family ownership.",
+   "id": "family-tree-produce-guzman"
+  },
+  {
+   "about": "Newport Beach single family office rooted in the ready-mix concrete business, now in its third generation. Invests its own money directly in existing real estate of all property types.",
+   "added": "2026-11-25T18:00:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "all"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Newport Beach",
+   "confidence": "High",
+   "contact": "Needs Lookup",
+   "creLink": "confirmed",
+   "domain": "horowitzgroup.com",
+   "eventDate": null,
+   "eventSize": null,
+   "formed": "Three-generation family office; founding year not public",
+   "gatekeepers": [],
+   "headline": "Horowitz Group — Newport Beach Family Office",
+   "hook": "Third-generation family office buying all property types directly",
+   "name": "Horowitz Group",
+   "office": {
+    "address": "5030 Campus Drive, Suite A, Newport Beach, CA 92660",
+    "phone": "(949) 831-5158",
+    "src": "https://horowitzgroup.com/contact/",
+    "website": "https://horowitzgroup.com/"
+   },
+   "people": "David Horowitz (Chairman), Adam Horowitz (CEO), Matt Cornue (CIO), Angela Kralovec (VP, Real Estate)",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Horowitz Group office · Newport Beach",
+     "lat": 33.66809,
+     "lon": -117.8572
+    }
+   ],
+   "principals": "David Horowitz (Chairman); Adam Horowitz (CEO); Matt Cornue (CIO); Angela Kralovec (VP, Real Estate)",
+   "principalsShort": "Adam Horowitz (CEO); Matt Cornue (CIO); Angela Kralovec (VP, Real Estate)",
+   "profile": "legacy",
+   "signals": [
+    {
+     "date": null,
+     "kind": "news",
+     "src": "https://horowitzgroup.com/",
+     "text": "The firm's site says it is a single family office rooted in ready-mix concrete that makes direct and sponsored investments in existing real estate across all property types, and invests its own capital."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": null,
+     "pub": "Horowitz Group",
+     "title": "Horowitz Group | Investing in Private Businesses, Real Estate & Alternatives | Newport Beach",
+     "url": "https://horowitzgroup.com/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Established single family office",
+   "strategy": "Direct and sponsored investments, all property types, own capital, long holds. No recent deal found.",
+   "teamSize": "About 7 named leaders on its site",
+   "trigger": "acquisition",
+   "triggerDate": null,
+   "wealth": "Ready-mix concrete business, three generations",
+   "whyLead": "Third-generation Newport Beach family office that buys all property types with its own capital.",
+   "id": "horowitz-group"
+  },
+  {
+   "about": "A private buyer bought 15881 Chemical Lane in Huntington Beach (26,321 SF industrial) for $8.3M from 15581 Chemical Lane LLC.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "OC",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2025-08-18",
+     "price": 8300000,
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-8-3-million-sale-of-industrial-property-in-huntington-beach",
+     "what": "15881 Chemical Ln, 26,321 SF industrial",
+     "where": "Huntington Beach"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Huntington Beach",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2025-08-18",
+   "eventSize": 8300000,
+   "flags": [
+    "The release spells the seller entity \"15581\" while the address is 15881.",
+    "Buyer could be an owner-user; the release says only \"private buyer\"."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Anthony DeLorenzo, Bryan Johnson, Harry Su, Eric Cox and Mike Longo",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-8-3-million-sale-of-industrial-property-in-huntington-beach"
+    }
+   ],
+   "headline": "Huntington Beach Buyer — $8.3M Industrial",
+   "hook": "Private West OC industrial buyer; confirm investor vs. user",
+   "name": "Huntington Beach industrial buyer (private buyer)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.73172,
+     "lon": -118.03664
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2025-08-18",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-8-3-million-sale-of-industrial-property-in-huntington-beach",
+     "text": "A private buyer bought 15881 Chemical Lane in Huntington Beach (26,321 SF industrial) for $8.3M from 15581 Chemical Lane LLC."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2025-08-18",
+     "pub": "CBRE",
+     "title": "CBRE Arranges $8.3 Million Sale of Industrial Property in Huntington Beach",
+     "url": "https://www.cbre.com/press-releases/cbre-arranges-8-3-million-sale-of-industrial-property-in-huntington-beach"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Small industrial in West Orange County ($8.3M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2025-08-18",
+   "unmask": "1) Orange County recorder: grant deed for 15881 Chemical Ln, Huntington Beach, recorded on or about August 2025; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private buyer",
+   "whyLead": "Private buyer paid $8.3M for Huntington Beach industrial in Aug 2025; investor vs. owner-user still to confirm.",
+   "id": "huntington-beach-industrial-buyer"
+  },
+  {
+   "about": "A Los Angeles-based 1031 exchange buyer that bought 82309 Market St in Indio, a 46,220 SF industrial building, for $7.24M in February 2026.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "IE",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-02-03",
+     "price": 7240000,
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-7-2-million-sale-of-industrial-property-in-indio-california",
+     "what": "82309 Market St, 46,220 SF industrial",
+     "where": "Indio"
+    }
+   ],
+   "category": "family",
+   "city": "Los Angeles",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-02-03",
+   "eventSize": null,
+   "flags": [
+    "Sources describe the buyer only as a private investor; a post-exit founder or family origin is not confirmed."
+   ],
+   "formed": "LA private money using a 1031 exchange",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Austin Reuland, Anthony DeLorenzo and Wes Jones",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-7-2-million-sale-of-industrial-property-in-indio-california"
+    }
+   ],
+   "headline": "LA 1031 Buyer — $7.24M Indio Industrial",
+   "hook": "Yield-seeking exchange money moving into desert industrial",
+   "name": "LA 1031 buyer (Indio)",
+   "office": null,
+   "people": "Name in CBRE's deal file",
+   "pins": [
+    {
+     "approx": false,
+     "label": "82309 Market St · $7.24M",
+     "lat": 33.72857,
+     "lon": -116.22852
+    }
+   ],
+   "principals": "Name in CBRE's deal file",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-02-03",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-7-2-million-sale-of-industrial-property-in-indio-california",
+     "text": "Bought 82309 Market St, Indio (46,220 SF industrial) for $7.24M. CBRE's Austin Reuland, Anthony DeLorenzo and Wes Jones represented the seller; CBRE describes the buyer as a Los Angeles-based 1031 exchange buyer."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-02-03",
+     "pub": "cbre.com",
+     "title": "Source article",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-7-2-million-sale-of-industrial-property-in-indio-california"
+    }
+   ],
+   "stage": "buying",
+   "status": "1031 exchange buyer",
+   "strategy": "Direct buyer of Inland Empire industrial ($7.24M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-02-03",
+   "unmask": "1) Riverside County Assessor-County Clerk-Recorder: grant deed for 82309 Market St, Indio, recorded around early February 2026; note the grantee. 2) Search the grantee on California Secretary of State bizfile Online; a Los Angeles address for the agent or managers would match the 1031 buyer described by CBRE.",
+   "wealth": "Los Angeles-based 1031 exchange buyer",
+   "whyLead": "LA 1031 buyer paid $7.24M for Indio industrial in Feb 2026; chases yield in the desert and Inland Empire.",
+   "id": "indio-1031-buyer"
+  },
+  {
+   "about": "A private Los Angeles-based investor bought Imperial Medical Plaza at 15651 Imperial Highway in La Mirada (26,596 SF medical outpatient building, 91% leased) from Ethan Christopher LLC. Price not disclosed.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "LA",
+   "assets": [
+    "medical"
+   ],
+   "buys": [
+    {
+     "date": "2025-09-08",
+     "price": null,
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-the-sale-of-imperial-medical-plaza-in-los-angeles-msa",
+     "what": "Imperial Medical Plaza, 26,596 SF medical",
+     "where": "La Mirada"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "La Mirada",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2025-09-08",
+   "eventSize": null,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE Healthcare Capital Markets / Healthcare Private Capital",
+     "name": "Chris Bodnar, Brannan Knott and team; Chris Manassero",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-the-sale-of-imperial-medical-plaza-in-los-angeles-msa"
+    }
+   ],
+   "headline": "La Mirada Medical Buyer — MOB Acquisition",
+   "hook": "Private LA buyer of leased medical outpatient space",
+   "name": "La Mirada medical buyer (private LA investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.91737,
+     "lon": -117.99767
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2025-09-08",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-the-sale-of-imperial-medical-plaza-in-los-angeles-msa",
+     "text": "A private Los Angeles-based investor bought Imperial Medical Plaza at 15651 Imperial Highway in La Mirada (26,596 SF medical outpatient building, 91% leased) from Ethan Christopher LLC. Price not disclosed."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2025-09-08",
+     "pub": "CBRE",
+     "title": "CBRE Facilitates the Sale of Imperial Medical Plaza in Los Angeles MSA",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-the-sale-of-imperial-medical-plaza-in-los-angeles-msa"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Multi-tenant medical outpatient buildings in LA County.",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2025-09-08",
+   "unmask": "1) Los Angeles County recorder: grant deed for 15651 Imperial Highway, La Mirada, recorded on or about September 2025; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private investor",
+   "whyLead": "Private LA investor bought a 91%-leased La Mirada medical building in Sep 2025.",
+   "id": "la-mirada-medical-buyer"
+  },
+  {
+   "about": "A local 1031 private investor bought 24 and 26 Centerpointe Drive in La Palma (two office-flex buildings, 44,953 SF, fully leased) for $12.38M from an institutional seller, at a 7.6% year-one cap rate.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "OC",
+   "assets": [
+    "office",
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-01-30",
+     "price": 12380000,
+     "src": "https://www.cbre.com/press-releases/cbre-brokers-12-38-million-sale-of-fully-leased-office-portfolio",
+     "what": "24 & 26 Centerpointe Dr, 44,953 SF office-flex",
+     "where": "La Palma"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "La Palma",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-01-30",
+   "eventSize": 12380000,
+   "flags": [
+    "A separate local private investor bought neighboring 20 Centerpointe Dr in October 2026; whether it is the same buyer is not public."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Anthony DeLorenzo and Bryan Johnson",
+     "role": "Represented the institutional seller",
+     "src": "https://www.cbre.com/press-releases/cbre-brokers-12-38-million-sale-of-fully-leased-office-portfolio"
+    }
+   ],
+   "headline": "La Palma 1031 Investor — $12.38M Office-Flex",
+   "hook": "Yield-driven exchange buyer at a 7.6% cap",
+   "name": "La Palma 1031 investor (24-26 Centerpointe)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.86156,
+     "lon": -118.03166
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-01-30",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-brokers-12-38-million-sale-of-fully-leased-office-portfolio",
+     "text": "A local 1031 private investor bought 24 and 26 Centerpointe Drive in La Palma (two office-flex buildings, 44,953 SF, fully leased) for $12.38M from an institutional seller, at a 7.6% year-one cap rate."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-01-30",
+     "pub": "CBRE",
+     "title": "CBRE Brokers $12.38 Million Sale of Fully Leased Office Portfolio",
+     "url": "https://www.cbre.com/press-releases/cbre-brokers-12-38-million-sale-of-fully-leased-office-portfolio"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Fully leased office-flex in North Orange County ($12.38M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-01-30",
+   "unmask": "1) Orange County recorder: grant deed for 24 Centerpointe Dr, La Palma, recorded on or about January 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "1031 exchange proceeds",
+   "whyLead": "Local 1031 investor bought $12.38M of fully leased La Palma office-flex at a 7.6% cap in Jan 2026; a yield-driven exchange buyer.",
+   "id": "la-palma-1031-investor"
+  },
+  {
+   "about": "A local private investor (not named publicly) that bought 20 Centerpointe Dr in La Palma, a 56,175 SF office building, for $14.3M in October 2026.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2026-10-28",
+     "price": 14300000,
+     "src": "https://rebusinessonline.com/cbre-brokers-14-3m-sale-of-office-property-in-la-palma-california/",
+     "what": "20 Centerpointe Dr, 56,175 SF office",
+     "where": "La Palma"
+    }
+   ],
+   "category": "family",
+   "city": "Orange County",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-10-28",
+   "eventSize": null,
+   "flags": [
+    "Sources describe the buyer only as a private investor; a post-exit founder or family origin is not confirmed."
+   ],
+   "formed": "Local private investor",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Anthony DeLorenzo, Bryan Johnson and Jackson Marlow",
+     "role": "Represented the seller",
+     "src": "https://rebusinessonline.com/cbre-brokers-14-3m-sale-of-office-property-in-la-palma-california/"
+    }
+   ],
+   "headline": "La Palma Investor — $14.3M Office Buy",
+   "hook": "Local private money buying North OC suburban office",
+   "name": "La Palma private investor",
+   "office": null,
+   "people": "Name in CBRE's deal file",
+   "pins": [
+    {
+     "approx": false,
+     "label": "20 Centerpointe Dr · $14.3M",
+     "lat": 33.86172,
+     "lon": -118.03138
+    }
+   ],
+   "principals": "Name in CBRE's deal file",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-10-28",
+     "kind": "buy",
+     "src": "https://rebusinessonline.com/cbre-brokers-14-3m-sale-of-office-property-in-la-palma-california/",
+     "text": "Bought 20 Centerpointe Dr in La Palma (56,175 SF office, 84% leased) for $14.3M from an institutional seller. CBRE (DeLorenzo, Johnson, Marlow) represented the seller."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-10-28",
+     "pub": "rebusinessonline.com",
+     "title": "Source article",
+     "url": "https://rebusinessonline.com/cbre-brokers-14-3m-sale-of-office-property-in-la-palma-california/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private investor",
+   "strategy": "Direct buyer of suburban office ($14.3M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-10-28",
+   "unmask": "1) Orange County Clerk-Recorder: grant deed for 20 Centerpointe Dr, La Palma, recorded around October 2026; note the grantee. 2) Search the grantee on California Secretary of State bizfile Online for managers and agent.",
+   "wealth": "Local private money",
+   "whyLead": "Local private investor paid $14.3M for La Palma office in Oct 2026; a fresh buyer of North OC suburban office.",
+   "id": "la-palma-investor"
+  },
+  {
+   "about": "A private investor bought a fully leased medical office building in La Quinta, in the Palm Springs area.",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "IE",
+   "assets": [
+    "medical"
+   ],
+   "buys": [
+    {
+     "date": "2026-03-31",
+     "price": null,
+     "src": "https://www.costar.com/article/707851819/palm-springs-california-area-transaction-shows-healthy-demand-for-health-facilities",
+     "what": "Fully leased medical office building",
+     "where": "La Quinta"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "La Quinta",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-03-31",
+   "eventSize": null,
+   "flags": [
+    "Sources describe the buyer only as a private investor; a post-exit founder or family origin is not confirmed.",
+    "Price and address sit behind CoStar's paywall and were not verified on the open page.",
+    "Reported by CoStar; the date is the article's publication date."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [],
+   "headline": "La Quinta Private Investor — Medical Office Buy",
+   "hook": "Private capital buying fully leased Coachella Valley medical",
+   "name": "La Quinta medical buyer (private investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": true,
+     "label": "La Quinta (approx.)",
+     "lat": 33.6634,
+     "lon": -116.31
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-03-31",
+     "kind": "buy",
+     "src": "https://www.costar.com/article/707851819/palm-springs-california-area-transaction-shows-healthy-demand-for-health-facilities",
+     "text": "Private investor bought a fully leased medical office building in La Quinta."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2026-03-31",
+     "pub": "CoStar News",
+     "title": "Palm Springs, California-area transaction shows healthy demand for health facilities",
+     "url": "https://www.costar.com/article/707851819/palm-springs-california-area-transaction-shows-healthy-demand-for-health-facilities"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Fully leased medical office in the Coachella Valley.",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-03-31",
+   "unmask": "1) Riverside County Assessor-County Clerk-Recorder: search grant deeds for fully leased medical office buildings in La Quinta recorded on or about March 2026; note the grantee. 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private investor capital (source)",
+   "whyLead": "A private investor bought a fully leased La Quinta medical office building, reported Mar 2026.",
+   "id": "la-quinta-medical-buyer"
+  },
+  {
+   "about": "Homebuilding family behind William Lyon Homes (sold to Taylor Morrison in 2020). Bill H. Lyon directs a family real estate investment company, and his parents' estate is being settled.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [
+    "residential"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Newport Beach / Coto de Caza",
+   "confidence": "Medium",
+   "contact": "Needs Lookup",
+   "creLink": "residential",
+   "eventDate": "2026-11-16",
+   "eventSize": null,
+   "formed": "Multi-generation homebuilding family; parents' estate being settled",
+   "gatekeepers": [],
+   "headline": "Lyon Family — Homebuilding Legacy",
+   "hook": "Estate being settled; holdings mostly residential",
+   "name": "Lyon family",
+   "office": null,
+   "people": "Bill H. Lyon, son of Gen. William Lyon",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Newport Beach (approx.)",
+     "lat": 33.6189,
+     "lon": -117.9289
+    }
+   ],
+   "principals": "Bill H. Lyon (directs a family real estate investment company)",
+   "principalsShort": "Bill H. Lyon",
+   "profile": "legacy",
+   "signals": [
+    {
+     "date": "2026-11-16",
+     "kind": "setup",
+     "src": "https://www.ocbj.com/oc-500/2026/oc500-2026-bill-h-lyon/",
+     "text": "OC500 2026: Bill H. Lyon directs a family real estate investment company."
+    },
+    {
+     "date": "2025-05",
+     "kind": "news",
+     "src": "https://www.ocbj.com/oc-homepage/trophy-of-oc-trophy-homes-listed-at-125m/",
+     "text": "The family's 137-acre Coto de Caza estate was listed in late May 2025 at $125M. Bill Lyon said the sale is part of his parents' estate plans."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-11-16",
+     "pub": "OC Business Journal",
+     "title": "OC500 2026: BILL H. LYON",
+     "url": "https://www.ocbj.com/oc-500/2026/oc500-2026-bill-h-lyon/"
+    }
+   ],
+   "stage": "organizing",
+   "status": "Next generation taking over",
+   "strategy": "Residential real estate (apartments and homebuilding); no office or industrial activity reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2025-05",
+   "wealth": "William Lyon Homes (sold to Taylor Morrison in 2020) and Lyon Communities apartments",
+   "whyLead": "William Lyon Homes family; estate being settled, holdings mostly residential.",
+   "id": "lyon-family"
+  },
+  {
+   "about": "Co-founder and CEO of Irvine drone maker Dzyne Technologies, which Ondas agreed to buy for $876M in July 2026 ($200M cash plus stock). His personal share of the sale isn't public.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Irvine",
+   "confidence": "Medium",
+   "contact": "Needs Lookup",
+   "creLink": "none",
+   "eventDate": "2026-07-06",
+   "eventSize": 876000000,
+   "formed": "Company sale announced Jul 2026; personal share not public",
+   "gatekeepers": [
+    {
+     "contact": {
+      "address": "777 East Wisconsin Avenue, Milwaukee, WI 53202",
+      "office": "Baird corporate headquarters (main line)",
+      "phone": "800-792-2473",
+      "src": "https://www.rwbaird.com/contact-us/"
+     },
+     "firm": "Baird",
+     "name": "Baird",
+     "role": "Exclusive financial advisor to DZYNE on the sale to Ondas",
+     "src": "https://www.rwbaird.com/transactions/investment-banking/dealcard/6748/"
+    },
+    {
+     "contact": {
+      "address": "10250 Constellation Boulevard, Suite 1850, Los Angeles, CA 90067",
+      "office": "Baker McKenzie Los Angeles office",
+      "phone": "+1 310 201 4728",
+      "src": "https://www.bakermckenzie.com/en/locations/north-america/united-states"
+     },
+     "firm": "Baker McKenzie",
+     "name": "Baker McKenzie",
+     "role": "Legal counsel to Highlander Partners and DZYNE",
+     "src": "https://www.lawyer-monthly.com/2026/07/latham-watkins-ondas-dzyne-acquisition/"
+    }
+   ],
+   "headline": "Matt McCue — $876M Dzyne Exit",
+   "hook": "Fresh OC liquidity, $200M cash; reach via Baird",
+   "name": "Matt McCue (Dzyne founder)",
+   "office": null,
+   "people": "Matt McCue, co-founder and CEO of Dzyne Technologies",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Dzyne · Irvine Spectrum",
+     "lat": 33.6505,
+     "lon": -117.743
+    }
+   ],
+   "principals": "Matt McCue (co-founder & CEO, Dzyne)",
+   "principalsShort": "Matt McCue (co-founder & CEO, Dzyne)",
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-07-06",
+     "kind": "exit",
+     "src": "https://www.ocbj.com/defense-2/drone-maker-dzyne-sells-for-876m/",
+     "text": "Ondas announced on July 6 that it is buying Dzyne for $876M ($200M cash, $675M in Ondas stock). McCue becomes CTO of a new Ondas unit. Highlander Partners was the majority owner."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-07-20",
+     "pub": "OC Business Journal",
+     "title": "Drone Maker Dzyne Sells for $876M",
+     "url": "https://www.ocbj.com/defense-2/drone-maker-dzyne-sells-for-876m/"
+    },
+    {
+     "date": "2026-07",
+     "pub": "Baird",
+     "title": "DZYNE Technologies Is Acquired by Ondas",
+     "url": "https://www.rwbaird.com/transactions/investment-banking/dealcard/6748/"
+    },
+    {
+     "date": "2026-07-14",
+     "pub": "Lawyer Monthly",
+     "title": "Latham & Watkins Advises Citizens JMP on Ondas' US$875.8m Acquisition of DZYNE",
+     "url": "https://www.lawyer-monthly.com/2026/07/latham-watkins-ondas-dzyne-acquisition/"
+    }
+   ],
+   "stage": "money",
+   "status": "No family office found yet",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-07-06",
+   "wealth": "Sold Dzyne Technologies (Irvine drone maker) to Ondas",
+   "whyLead": "Sold Dzyne for $876M ($200M cash) in Jul 2026; new founder liquidity reachable through Baird.",
+   "id": "mccue-dzyne"
+  },
+  {
+   "about": "Founder-owned real estate investor led by Michael Rademaker. Bought Orange City Square for $89M (December 2025) and Lakeview Center in Ontario for $24.75M (May 2026).",
+   "added": "2026-11-25T18:00:00Z",
+   "addedNew": true,
+   "area": "IE",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2026-05-04",
+     "price": 24750000,
+     "src": "https://www.ocbj.com/newsletter-feed/irvine-based-company-buys-ontario-office-for-25m/",
+     "what": "Lakeview Center, 106,345 SF office",
+     "where": "Ontario"
+    },
+    {
+     "date": "2025-12",
+     "price": 89000000,
+     "src": "https://www.ocbj.com/oc-homepage/mgr-ups-office-presence-with-89-million-orange-buy/",
+     "what": "Orange City Square office and retail campus",
+     "where": "Orange"
+    }
+   ],
+   "category": "other",
+   "city": "Irvine (per OCBJ, May 2026; a January article called it Ontario-based)",
+   "confidence": "High",
+   "creLink": "confirmed",
+   "domain": "mgrrealestate.com",
+   "eventDate": "2026-05-04",
+   "eventSize": null,
+   "formed": "Founder-owned real estate investor",
+   "headline": "MGR (Michael Rademaker) — $89M Office Buyer",
+   "hook": "Founder-led private office buyer in Ontario and Orange",
+   "name": "MGR (Michael Rademaker)",
+   "office": {
+    "address": "3800 E. Concours St., Suite 350, Ontario, CA 91764",
+    "note": "Phone is the main line shown in the header of MGR's website.",
+    "phone": "(800) 777-7647",
+    "src": "https://mgrrealestate.realgeeks.com/about/michael-rademaker/",
+    "website": "https://mgrrealestate.com/"
+   },
+   "people": "Michael Rademaker, founder",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Lakeview Center · $24.75M",
+     "lat": 34.06467,
+     "lon": -117.57986
+    },
+    {
+     "approx": true,
+     "label": "Orange City Square · $89M",
+     "lat": 33.7879,
+     "lon": -117.8531
+    }
+   ],
+   "principals": "Michael Rademaker (founder & CEO); Tony Hermosillo (VP of Real Estate)",
+   "profile": "legacy",
+   "signals": [
+    {
+     "date": "2025-12",
+     "kind": "buy",
+     "src": "https://www.ocbj.com/oc-homepage/mgr-ups-office-presence-with-89-million-orange-buy/",
+     "text": "Closed on Orange City Square (about 393,000 SF, four buildings) for $89M, buying from Granite Properties. Newmark arranged the sale and $57M of financing."
+    },
+    {
+     "date": "2026-05-04",
+     "kind": "buy",
+     "src": "https://www.ocbj.com/newsletter-feed/irvine-based-company-buys-ontario-office-for-25m/",
+     "text": "Bought Lakeview Center, 3257 E Guasti Rd, Ontario (106,345 SF, two Class A office buildings) for $24.75M off-market from BH Properties. Founder and CEO Michael Rademaker and VP of Real Estate Tony Hermosillo represented MGR; Newmark represented the seller."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2025-12",
+     "pub": "ocbj.com",
+     "title": "Source article",
+     "url": "https://www.ocbj.com/oc-homepage/mgr-ups-office-presence-with-89-million-orange-buy/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private, founder-owned",
+   "strategy": "Direct buyer of office campuses, $25M–$89M, buys off-market and represents itself.",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-05-04",
+   "wealth": "Real estate firm founded by Michael Rademaker",
+   "whyLead": "Founder-led buyer of Ontario and Orange office ($24.75M and $89M); a benchmark for private office pricing.",
+   "id": "mgr-rademaker"
+  },
+  {
+   "about": "Multi-generational family office founded in 1984 and based in Santa Monica. Invests in real estate through equity in partnerships, joint ventures and developments, and makes trust deed and bridge loans through its affiliate Marbro Funding.",
+   "added": "2026-12-01T18:00:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "all"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Santa Monica",
+   "confidence": "High",
+   "contact": "Needs Lookup",
+   "creLink": "confirmed",
+   "domain": "mossgroup.com",
+   "eventDate": null,
+   "eventSize": null,
+   "formed": "1984",
+   "gatekeepers": [
+    {
+     "firm": "Moss Group affiliate",
+     "name": "Marbro Funding, LLC",
+     "role": "Wholly owned lending affiliate (trust deed and bridge loans)",
+     "src": "http://www.mossgroup.com/"
+    }
+   ],
+   "headline": "Moss Group — Santa Monica Family Office",
+   "hook": "JV equity and bridge loans through Marbro Funding",
+   "name": "Moss Group",
+   "office": {
+    "address": "1622 Berkeley Street, Santa Monica, CA 90404",
+    "phone": "(818) 996-2000",
+    "src": "http://www.mossgroup.com/contact",
+    "website": "http://www.mossgroup.com/"
+   },
+   "people": "Principals not named on the firm's site",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Moss Group · Santa Monica",
+     "lat": 34.0195,
+     "lon": -118.4912
+    }
+   ],
+   "principals": "Not named on the firm's site",
+   "principalsShort": "Needs Lookup",
+   "profile": "legacy",
+   "signals": [
+    {
+     "date": null,
+     "kind": "news",
+     "src": "http://www.mossgroup.com/",
+     "text": "The firm's site says Moss Group, founded in 1984, is a multi-generational family office based in Santa Monica that makes equity investments in real estate partnerships, joint ventures and developments, and lends through Marbro Funding, LLC."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": null,
+     "pub": "Moss Group",
+     "title": "Moss Group (About Us)",
+     "url": "http://www.mossgroup.com/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Established family office (JV and lending)",
+   "strategy": "JV and partnership equity, development, trust deed and bridge lending (Marbro Funding).",
+   "teamSize": "Not public",
+   "trigger": "jv",
+   "triggerDate": null,
+   "wealth": "Moss family real estate holdings",
+   "whyLead": "Santa Monica family office doing JV equity and bridge loans through Marbro Funding.",
+   "id": "moss-group"
+  },
+  {
+   "about": "Former CEO of CathWorks, which Medtronic bought for up to $585M. Three months after the sale he co-founded NovoMed Partners with three former CathWorks executives.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Orange County",
+   "confidence": "Medium",
+   "contact": "Needs Lookup",
+   "creLink": "none",
+   "eventDate": "2026-11-16",
+   "eventSize": 585000000,
+   "flags": [
+    "NovoMed Partners is a medtech company-building platform launched after the CathWorks exit; it is not described as a family office, and no real estate activity is reported"
+   ],
+   "formed": "NovoMed started 3 months after the CathWorks sale closed",
+   "gatekeepers": [
+    {
+     "contact": {
+      "address": null,
+      "office": "Goodwin, Boston office (Partner)",
+      "phone": "+1 (617) 570-1013",
+      "src": "https://www.goodwinlaw.com/en/people/a/akbari-yasin"
+     },
+     "firm": "Goodwin",
+     "name": "Yasin Akbari",
+     "role": "Led Goodwin team advising CathWorks on the $585M sale to Medtronic",
+     "src": "https://www.goodwinlaw.com/en/news-and-events/news/2026/04/announcements-lifesciences-goodwin-advises-cathworks"
+    }
+   ],
+   "headline": "Ramin Mousavi — $585M CathWorks Exit",
+   "hook": "Post-exit founder now running NovoMed; reach via Goodwin",
+   "name": "Ramin Mousavi (NovoMed Partners)",
+   "office": null,
+   "people": "Ramin Mousavi, former CathWorks CEO",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Orange County (approx.)",
+     "lat": 33.66,
+     "lon": -117.86
+    }
+   ],
+   "principals": "Ramin Mousavi (co-founder & CEO, NovoMed Partners)",
+   "principalsShort": "Ramin Mousavi (co-founder & CEO, NovoMed Partners)",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-11-16",
+     "kind": "setup",
+     "src": "https://www.ocbj.com/oc-500/2026/oc500-2026-ramin-mousavi/",
+     "text": "OC500 profile: he co-founded NovoMed Partners with three former CathWorks executives, three months after Medtronic's purchase of CathWorks (up to $585M) closed."
+    },
+    {
+     "date": "2026-04-24",
+     "kind": "exit",
+     "src": "https://www.goodwinlaw.com/en/news-and-events/news/2026/04/announcements-lifesciences-goodwin-advises-cathworks",
+     "text": "Goodwin advised CathWorks on its acquisition by Medtronic, valued at $585 million with potential earn-outs; the team was led by Yasin Akbari."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-11-16",
+     "pub": "OC Business Journal",
+     "title": "OC500 2026: RAMIN MOUSAVI",
+     "url": "https://www.ocbj.com/oc-500/2026/oc500-2026-ramin-mousavi/"
+    },
+    {
+     "date": "2026-04-24",
+     "pub": "Goodwin",
+     "title": "Goodwin Advises CathWorks on $585 Million Acquisition by Medtronic",
+     "url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/04/announcements-lifesciences-goodwin-advises-cathworks"
+    }
+   ],
+   "stage": "organizing",
+   "status": "New investment firm",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Co-founded with three former CathWorks executives",
+   "trigger": "liquidity",
+   "triggerDate": "2026-04-24",
+   "wealth": "Led CathWorks through its sale to Medtronic (up to $585M)",
+   "whyLead": "CathWorks CEO after a sale of up to $585M to Medtronic (Apr 2026); now runs NovoMed Partners.",
+   "id": "mousavi-novomed"
+  },
+  {
+   "about": "The Whittier Comstock LLC, a subsidiary of MW Investment LLC owned by Matt Waken, bought Fairway Center II at 675 Placentia Ave in Brea (135,308 SF office, 70.5% leased) from an institutional seller. CBRE reports $27.85M; CommercialSearch reported $27.9M.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2026-09-17",
+     "price": 27900000,
+     "src": "https://www.commercialsearch.com/news/mw-investment-picks-up-orange-county-office-asset/",
+     "what": "Fairway Center II, 135,308 SF office",
+     "where": "Brea"
+    }
+   ],
+   "category": "family",
+   "city": "Orange County",
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2026-09-17",
+   "eventSize": null,
+   "formed": "Private real estate investor",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Anthony DeLorenzo, Bryan Johnson and Jackson Marlow",
+     "role": "Represented the institutional seller",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-27-85-million-sale-of-fairway-center-ii-office-property-in-brea-california"
+    }
+   ],
+   "headline": "Matt Waken's MW — $27.85M Brea Office",
+   "hook": "Decisive private buyer; closed within 30 days of marketing",
+   "name": "MW Investment Group (The Whittier Comstock LLC)",
+   "office": null,
+   "people": "Buyer entity: The Whittier Comstock LLC",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Fairway Center II · $27.9M",
+     "lat": 33.90756,
+     "lon": -117.87506
+    }
+   ],
+   "principals": "Matt Waken (owner, per CBRE)",
+   "principalsShort": "Matt Waken (owner)",
+   "profile": "private",
+   "signals": [
+    {
+     "date": "2026-09-17",
+     "kind": "buy",
+     "src": "https://www.commercialsearch.com/news/mw-investment-picks-up-orange-county-office-asset/",
+     "text": "The Whittier Comstock LLC, part of MW Investment Group, bought Fairway Center II in Brea (135,308 SF office, 70.5% leased) for $27.9M from Pennsylvania's municipal pension fund. CBRE represented the seller."
+    },
+    {
+     "date": "2026-09-16",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-27-85-million-sale-of-fairway-center-ii-office-property-in-brea-california",
+     "text": "CBRE release names the buyer as The Whittier Comstock LLC, a subsidiary of MW Investment LLC owned by Matt Waken; price $27.85M (CommercialSearch reported $27.9M). CBRE Debt & Structured Finance (Shaun Moothart, Andrew Post) arranged the buyer financing."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-09-16",
+     "pub": "CBRE",
+     "title": "CBRE Facilitates $27.85 Million Sale of Fairway Center II Office Property in Brea, California",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-27-85-million-sale-of-fairway-center-ii-office-property-in-brea-california"
+    },
+    {
+     "date": "2026-09-17",
+     "pub": "commercialsearch.com",
+     "title": "Source article",
+     "url": "https://www.commercialsearch.com/news/mw-investment-picks-up-orange-county-office-asset/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private investor",
+   "strategy": "Direct buyer of office with government tenants ($27.9M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-09-16",
+   "wealth": "Private real estate investor",
+   "whyLead": "Matt Waken's MW Investment paid $27.85M for Brea office in Sep 2026, inside 30 days of marketing; a decisive private buyer.",
+   "id": "mw-investment"
+  },
+  {
+   "about": "Investor P. Nick Wilson bought a two-story flex building at 3700 Tachevah Dr in the Gene Autry Trail Business Center, Palm Springs, from Bernard White & Sons for $6.4M ($151/SF). CoStar's headline reports the sale as a 1031 exchange.",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "IE",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-04-10",
+     "price": 6400000,
+     "src": "https://www.costar.com/article/143096077/palm-springs-flex-building-sells-in-1031-exchange",
+     "what": "Two-story flex building, 3700 Tachevah Dr",
+     "where": "Palm Springs"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Palm Springs",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-04-10",
+   "eventSize": 6400000,
+   "flags": [
+    "Reported by CoStar; the date is the article's publication date.",
+    "Sources describe the buyer only as an investor; a post-exit founder or family origin is not confirmed."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [],
+   "headline": "P. Nick Wilson — $6.4M Palm Springs Flex Buy",
+   "hook": "Named individual 1031 buyer in Gene Autry Trail Business Center",
+   "name": "P. Nick Wilson (Palm Springs flex buyer)",
+   "office": null,
+   "people": "P. Nick Wilson",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.83774,
+     "lon": -116.50615
+    }
+   ],
+   "principals": "P. Nick Wilson (investor)",
+   "principalsShort": "P. Nick Wilson",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-04-10",
+     "kind": "buy",
+     "src": "https://www.costar.com/article/143096077/palm-springs-flex-building-sells-in-1031-exchange",
+     "text": "Bought 3700 Tachevah Dr flex building from Bernard White & Sons for $6.4M."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2026-04-10",
+     "pub": "CoStar News",
+     "title": "Palm Springs flex building sells in 1031 exchange",
+     "url": "https://www.costar.com/article/143096077/palm-springs-flex-building-sells-in-1031-exchange"
+    }
+   ],
+   "stage": "buying",
+   "status": "1031 investor",
+   "strategy": "Flex/light industrial in the Coachella Valley ($6.4M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-04-10",
+   "unmask": "1) Riverside County Assessor-County Clerk-Recorder: grant deed for 3700 E Tachevah Dr, Palm Springs, recorded on or about April 2026; note the grantee (vesting entity for P. Nick Wilson). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "1031 exchange (per source headline)",
+   "whyLead": "Investor P. Nick Wilson paid $6.4M for a Palm Springs flex building in an Apr 2026 1031 exchange.",
+   "id": "nick-wilson-palm-springs"
+  },
+  {
+   "about": "Family of dermatologist Dr. Zein Obagi, co-owners of Irvine skincare brand ZO Skin Health, which Galderma agreed to buy for $1.5B in October 2026. No family office has been publicly announced yet.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Irvine (company HQ; family base not public)",
+   "confidence": "High",
+   "contact": "Needs Lookup",
+   "creLink": "none",
+   "eventDate": "2026-10-14",
+   "eventSize": 1500000000,
+   "formed": "Company sale announced Oct 2026; no family office found yet",
+   "gatekeepers": [
+    {
+     "contact": {
+      "address": "525 Market Street, Suite 3000, San Francisco, CA 94105",
+      "office": "Mintz, San Francisco office",
+      "phone": "(415) 432-6000",
+      "src": "https://www.mintz.com/offices/san-francisco"
+     },
+     "firm": "Mintz",
+     "name": "Robert E. Burwell",
+     "role": "Advised Dr. Zein Obagi and Samar Obagi on the ZO Skin Health sale",
+     "src": "https://www.mintz.com/insights-center/news-press/mintz-advises-zor-skin-health-founders-connection-its-sale-galderma"
+    }
+   ],
+   "headline": "Obagi Family — $1.5B ZO Skin Exit",
+   "hook": "New founder liquidity, no family office yet; reach via Mintz",
+   "hot": true,
+   "name": "Obagi family",
+   "office": null,
+   "people": "Dr. Zein Obagi and family",
+   "pins": [
+    {
+     "approx": true,
+     "label": "ZO Skin Health · Irvine",
+     "lat": 33.6846,
+     "lon": -117.8265
+    }
+   ],
+   "principals": "Dr. Zein Obagi (founder, ZO Skin Health)",
+   "principalsShort": "Dr. Zein Obagi and Samar Obagi (founders)",
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-10-14",
+     "kind": "exit",
+     "src": "https://ocbj.com/healthcare/irvine-based-zo-skin-health-acquired-for-1-5b",
+     "text": "Galderma agreed to buy ZO Skin Health for $1.5B from Blackstone and the Obagi family."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-10-14",
+     "pub": "OC Business Journal",
+     "title": "Irvine-based ZO Skin Health Acquired for $1.5B",
+     "url": "https://ocbj.com/healthcare/irvine-based-zo-skin-health-acquired-for-1-5b"
+    },
+    {
+     "date": "2026-10-28",
+     "pub": "Mintz",
+     "title": "Mintz Advises ZO® Skin Health Founders in Connection with Its Sale to Galderma",
+     "url": "https://www.mintz.com/insights-center/news-press/mintz-advises-zor-skin-health-founders-connection-its-sale-galderma"
+    }
+   ],
+   "stage": "money",
+   "status": "No family office found yet",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-10-14",
+   "wealth": "Sold ZO Skin Health (Irvine skincare brand) to Galderma",
+   "whyLead": "ZO Skin Health founders are selling to Galderma for $1.5B (Oct 2026); new liquidity with no family office announced yet.",
+   "id": "obagi-family"
+  },
+  {
+   "about": "A private investor (not named publicly) that paid $7.75M in cash for 2319 E Locust Ct in Ontario, a 37,146 SF industrial building, in September 2026.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "IE",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "Sep 2026",
+     "price": 7750000,
+     "src": "https://www.einpresswire.com/article/947579725/lee-associates-arranges-7-75-million-sale-of-ontario-industrial-building",
+     "what": "2319 E Locust Ct, 37,146 SF industrial",
+     "where": "Ontario"
+    }
+   ],
+   "category": "family",
+   "city": "Ontario",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-09-30",
+   "eventSize": null,
+   "flags": [
+    "Sources describe the buyer only as a private investor; a post-exit founder or family origin is not confirmed."
+   ],
+   "formed": "Private investor, all cash",
+   "gatekeepers": [
+    {
+     "firm": "Lee & Associates",
+     "name": "Kyle Vizzo",
+     "role": "Represented both buyer and seller",
+     "src": "https://www.einpresswire.com/article/947579725/lee-associates-arranges-7-75-million-sale-of-ontario-industrial-building"
+    }
+   ],
+   "headline": "Ontario Cash Buyer — $7.75M Industrial",
+   "hook": "All-cash Inland Empire small-bay buyer; deed names the LLC",
+   "name": "All-cash Ontario industrial buyer",
+   "office": null,
+   "people": "Name on the San Bernardino County deed",
+   "pins": [
+    {
+     "approx": false,
+     "label": "2319 E Locust Ct · $7.75M",
+     "lat": 34.04426,
+     "lon": -117.60188
+    }
+   ],
+   "principals": "Name on the San Bernardino County deed",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-09-30",
+     "kind": "buy",
+     "src": "https://www.einpresswire.com/article/947579725/lee-associates-arranges-7-75-million-sale-of-ontario-industrial-building",
+     "text": "Paid $7.75M all cash for 2319 E Locust Ct in Ontario (37,146 SF industrial, leased for 7 years). Kyle Vizzo of Lee & Associates represented both sides."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-09-30",
+     "pub": "einpresswire.com",
+     "title": "Source article",
+     "url": "https://www.einpresswire.com/article/947579725/lee-associates-arranges-7-75-million-sale-of-ontario-industrial-building"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private investor",
+   "strategy": "Direct buyer of small-bay industrial ($7.75M, all cash).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-09-30",
+   "unmask": "1) San Bernardino County Assessor-Recorder-Clerk: grant deed for 2319 E Locust Ct, Ontario, recorded on or about September 30, 2026 (all-cash, so no deed of trust); note the grantee. 2) Search the grantee on California Secretary of State bizfile Online for managers and agent.",
+   "wealth": "Private money, paid all cash",
+   "whyLead": "Paid $7.75M all cash for Ontario industrial in Sep 2026; a cash buyer of Inland Empire small-bay.",
+   "id": "ontario-cash-buyer"
+  },
+  {
+   "about": "Peer Properties-2 LLC, a 1031 buyer, bought 12375 World Trade Drive in San Diego (46,936 SF freestanding industrial) for $13.7M from ALFA Partners LLC.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2025-12-01",
+     "price": 13700000,
+     "src": "https://www.cbre.com/press-releases/cbre-brokers-13-7-million-sale-industrial-property-san-diegos-interstate-15-corridor-to-1031-buyer",
+     "what": "12375 World Trade Dr, 46,936 SF industrial",
+     "where": "San Diego"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Diego",
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2025-12-01",
+   "eventSize": 13700000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Matt Pourcho, Sean Williams, Bill Dolan, Ryan Sparks and Anthony DeLorenzo",
+     "role": "Represented the seller, ALFA Partners LLC",
+     "src": "https://www.cbre.com/press-releases/cbre-brokers-13-7-million-sale-industrial-property-san-diegos-interstate-15-corridor-to-1031-buyer"
+    }
+   ],
+   "headline": "Peer Properties-2 LLC — $13.7M I-15 Industrial",
+   "hook": "Serial-named 1031 LLC buying freestanding industrial",
+   "name": "Peer Properties-2 LLC",
+   "office": null,
+   "people": "Buying entity named in CBRE release",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 32.98725,
+     "lon": -117.06812
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2025-12-01",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-brokers-13-7-million-sale-industrial-property-san-diegos-interstate-15-corridor-to-1031-buyer",
+     "text": "Peer Properties-2 LLC, a 1031 buyer, bought 12375 World Trade Drive in San Diego (46,936 SF freestanding industrial) for $13.7M from ALFA Partners LLC."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2025-12-01",
+     "pub": "CBRE",
+     "title": "CBRE Brokers $13.7 Million Sale of Industrial Property in San Diego's Interstate 15 Corridor to 1031 Buyer",
+     "url": "https://www.cbre.com/press-releases/cbre-brokers-13-7-million-sale-industrial-property-san-diegos-interstate-15-corridor-to-1031-buyer"
+    }
+   ],
+   "stage": "buying",
+   "status": "Named buyer",
+   "strategy": "Freestanding industrial on the I-15 corridor ($13.7M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2025-12-01",
+   "unmask": "Look up Peer Properties-2 LLC on California Secretary of State bizfile Online; the \"-2\" suffix suggests a series of entities worth searching together.",
+   "wealth": "1031 exchange proceeds",
+   "whyLead": "1031 buyer paid $13.7M for I-15 industrial in Dec 2025; the '-2' entity name hints at a repeat buyer.",
+   "id": "peer-properties-2"
+  },
+  {
+   "about": "A private investor completing a 1031 exchange out of a Los Angeles multifamily investment bought 555 Raven St in San Diego (36,643 SF net-leased office, occupied by Montbleau & Associates) for $10.2M from a Chicago-based institutional fund.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2026-11-05",
+     "price": 10200000,
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/11/11-5---montbleau-and-associates",
+     "what": "555 Raven St, 36,643 SF net-leased office",
+     "where": "San Diego"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Diego",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-11-05",
+   "eventSize": 10200000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Marcus & Millichap (Los Angeles)",
+     "name": "Robert Narchi, Jason Fefer and Tyler Bindi",
+     "role": "Represented the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/11/11-5---montbleau-and-associates"
+    }
+   ],
+   "headline": "LA 1031 Investor — $10.2M SD Office Buy",
+   "hook": "Trading LA apartments into net-leased San Diego office",
+   "name": "San Diego 1031 investor (555 Raven St)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 32.71116,
+     "lon": -117.10755
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-11-05",
+     "kind": "buy",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/11/11-5---montbleau-and-associates",
+     "text": "A private investor completing a 1031 exchange out of a Los Angeles multifamily investment bought 555 Raven St in San Diego (36,643 SF net-leased office, occupied by Montbleau & Associates) for $10.2M from a Chicago-based institutional fund."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-11-05",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Arranges $10.2M Sale of Net-Leased Single-Tenant Office Property in San Diego",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/11/11-5---montbleau-and-associates"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Net-leased single-tenant office ($10.2M, 7% cap).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-11-05",
+   "unmask": "1) San Diego County recorder: grant deed for 555 Raven St, San Diego, recorded on or about November 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "1031 proceeds from a Los Angeles multifamily sale",
+   "whyLead": "An LA apartment owner just 1031'd into $10.2M of net-leased San Diego office (Nov 2026); a common move for LA multifamily owners.",
+   "id": "raven-st-1031-investor"
+  },
+  {
+   "about": "SAC Beginnings LLC, described as a local 1031 exchange buyer, bought 9320 Chesapeake Drive in San Diego (23,650 SF multi-tenant office, 92.7% occupied) for $4.8M.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "SD",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2026-08-11",
+     "price": 4800000,
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-4-8-million-sale-of-multi-tenant-office-property-in-san-diego-kearny-mesa-submarket",
+     "what": "9320 Chesapeake Dr, 23,650 SF office",
+     "where": "San Diego"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Diego",
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2026-08-11",
+   "eventSize": 4800000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Matt Pourcho, Anthony DeLorenzo and Nick Williams",
+     "role": "Represented the seller, 9320 Chesapeake Drive LLC",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-4-8-million-sale-of-multi-tenant-office-property-in-san-diego-kearny-mesa-submarket"
+    }
+   ],
+   "headline": "SAC Beginnings LLC — $4.8M Kearny Mesa Office",
+   "hook": "Local 1031 LLC active in sub-$10M San Diego office",
+   "name": "SAC Beginnings LLC",
+   "office": null,
+   "people": "Buying entity named in CBRE release",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 32.83763,
+     "lon": -117.12788
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-08-11",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-4-8-million-sale-of-multi-tenant-office-property-in-san-diego-kearny-mesa-submarket",
+     "text": "SAC Beginnings LLC, described as a local 1031 exchange buyer, bought 9320 Chesapeake Drive in San Diego (23,650 SF multi-tenant office, 92.7% occupied) for $4.8M."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-08-11",
+     "pub": "CBRE",
+     "title": "CBRE Facilitates $4.8 Million Sale of Multi-Tenant Office Property in San Diego's Kearny Mesa Submarket",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-4-8-million-sale-of-multi-tenant-office-property-in-san-diego-kearny-mesa-submarket"
+    }
+   ],
+   "stage": "buying",
+   "status": "Named buyer",
+   "strategy": "Small multi-tenant office in Kearny Mesa ($4.8M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-08-11",
+   "unmask": "Look up SAC Beginnings LLC on California Secretary of State bizfile Online for managers and agent for service.",
+   "wealth": "1031 exchange proceeds",
+   "whyLead": "Local 1031 LLC bought $4.8M of Kearny Mesa office in Aug 2026; active in sub-$10M San Diego office.",
+   "id": "sac-beginnings-llc"
+  },
+  {
+   "about": "H&S Ventures, the family office of Broadcom co-founder Henry Samueli and Susan Samueli, founded in 1999. An active buyer of office buildings and apartments around Anaheim's Honda Center and OCVibe project.",
+   "added": "2026-11-25T18:00:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "office",
+    "multifamily"
+   ],
+   "buys": [
+    {
+     "date": "2026-09-22",
+     "price": 153600000,
+     "src": "https://theregistrysocal.com/samueli-family-office-waterford-buy-371-unit-edge-apartments-in-anaheims-platinum-triangle-for-153-6mm/",
+     "what": "Edge Apartments, 371 units (with Waterford)",
+     "where": "Anaheim"
+    },
+    {
+     "date": "2026-03",
+     "price": 15150000,
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-15-15-million-sale-of-anaheim-office-property",
+     "what": "2300 E Katella Ave, 69,032 SF office",
+     "where": "Anaheim"
+    },
+    {
+     "date": "2025",
+     "price": 72900000,
+     "src": "https://www.ocbj.com/news/samuelis-snatch-anaheim-tower-for-72-million/",
+     "what": "2400 E Katella Ave, 12-story Stadium Tower",
+     "where": "Anaheim"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Corona del Mar",
+   "confidence": "High",
+   "contact": "Needs Lookup",
+   "creLink": "confirmed",
+   "eventDate": "2026-03-18",
+   "eventSize": null,
+   "formed": "Family office founded 1999 (Broadcom co-founder)",
+   "gatekeepers": [
+    {
+     "firm": "Cushman & Wakefield",
+     "name": "John Harty and Jason Ward",
+     "role": "Represented H&S Ventures as buyer of 2300 E Katella Ave",
+     "src": "https://www.ocbj.com/oc-homepage/anaheim-ducks-owner-buys-office-building-for-15-million-expand-real-estate-footprint-near-ocvibe/"
+    },
+    {
+     "firm": "Waterford",
+     "name": "Waterford Property Company",
+     "role": "Co-buyer with the Samueli family office on Edge Apartments",
+     "src": "https://theregistrysocal.com/samueli-family-office-waterford-buy-371-unit-edge-apartments-in-anaheims-platinum-triangle-for-153-6mm/"
+    }
+   ],
+   "headline": "Samueli Family — OCVibe Area Buyer",
+   "hook": "Broadcom family office assembling Platinum Triangle property",
+   "hot": true,
+   "name": "Samueli family (H&S Ventures)",
+   "office": null,
+   "people": "Henry and Susan Samueli",
+   "pins": [
+    {
+     "approx": false,
+     "label": "2300 E Katella Ave · $15.15M",
+     "lat": 33.80444,
+     "lon": -117.88465
+    },
+    {
+     "approx": false,
+     "label": "2400 E Katella Ave · $72.9M",
+     "lat": 33.80548,
+     "lon": -117.88325
+    }
+   ],
+   "principals": "Henry and Susan Samueli (H&S Ventures)",
+   "principalsShort": "Henry and Susan Samueli (H&S Ventures)",
+   "profile": "legacy",
+   "signals": [
+    {
+     "date": "2026-03",
+     "kind": "buy",
+     "src": "https://www.ocbj.com/oc-homepage/anaheim-ducks-owner-buys-office-building-for-15-million-expand-real-estate-footprint-near-ocvibe/",
+     "text": "An H&S Ventures affiliate bought 2300 E Katella Ave (69,032 SF office) for $15.15M from TPG and Lincoln Property. CBRE (DeLorenzo, Johnson) represented the seller; Cushman & Wakefield represented the buyer."
+    },
+    {
+     "date": "2025",
+     "kind": "buy",
+     "src": "https://www.ocbj.com/news/samuelis-snatch-anaheim-tower-for-72-million/",
+     "text": "Bought the 12-story Stadium Tower next door at 2400 E Katella Ave for $72.9M."
+    },
+    {
+     "date": "2026-09-22",
+     "kind": "buy",
+     "src": "https://theregistrysocal.com/samueli-family-office-waterford-buy-371-unit-edge-apartments-in-anaheims-platinum-triangle-for-153-6mm/",
+     "text": "The Samueli family office and Waterford bought the 371-unit Edge Apartments in Anaheim's Platinum Triangle for $153.6M."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-03-30",
+     "pub": "OC Business Journal",
+     "title": "Anaheim Ducks Owner Buys Office Building for $15 Million, Expand Real Estate Footprint Near OCVibe",
+     "url": "https://www.ocbj.com/oc-homepage/anaheim-ducks-owner-buys-office-building-for-15-million-expand-real-estate-footprint-near-ocvibe/"
+    },
+    {
+     "date": "2026-09-22",
+     "pub": "The Registry SoCal",
+     "title": "Samueli Family Office, Waterford Buy 371-Unit Edge Apartments in Anaheim's Platinum Triangle for $153.6MM",
+     "url": "https://theregistrysocal.com/samueli-family-office-waterford-buy-371-unit-edge-apartments-in-anaheims-platinum-triangle-for-153-6mm/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Confirmed family office",
+   "strategy": "Direct buyer around Honda Center / OCVibe: office, apartments, retail. Large established family office, tracked as a benchmark.",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-09-22",
+   "wealth": "Broadcom co-founder; owner of the Anaheim Ducks",
+   "whyLead": "Broadcom co-founder's family office assembling property around Honda Center and OCVibe.",
+   "id": "samueli-hs-ventures"
+  },
+  {
+   "about": "A private 1031 investor bought 1755 La Costa Meadows Drive in San Marcos (66,976 SF, leased to Fluid Components International) for $14.5M from La Costa Meadows LLC.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-06-24",
+     "price": 14500000,
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-14-5-million-sale-of-industrial-property-in-san-marcos-california",
+     "what": "1755 La Costa Meadows Dr, 66,976 SF industrial",
+     "where": "San Marcos"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Marcos",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-06-24",
+   "eventSize": 14500000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Pacifica Capital",
+     "name": "Michael Albert",
+     "role": "Represented the buyer",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-14-5-million-sale-of-industrial-property-in-san-marcos-california"
+    },
+    {
+     "firm": "Kidder Mathews",
+     "name": "Kelly Betpolice",
+     "role": "Represented the buyer",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-14-5-million-sale-of-industrial-property-in-san-marcos-california"
+    },
+    {
+     "firm": "CBRE",
+     "name": "Matt Pourcho, Anthony DeLorenzo and Rob Gunness",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-14-5-million-sale-of-industrial-property-in-san-marcos-california"
+    }
+   ],
+   "headline": "San Marcos 1031 Investor — $14.5M Industrial",
+   "hook": "Exchange buyer of credit-leased single-tenant industrial",
+   "name": "San Marcos 1031 investor (1755 La Costa Meadows)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.10466,
+     "lon": -117.22056
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-06-24",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-14-5-million-sale-of-industrial-property-in-san-marcos-california",
+     "text": "A private 1031 investor bought 1755 La Costa Meadows Drive in San Marcos (66,976 SF, leased to Fluid Components International) for $14.5M from La Costa Meadows LLC."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-06-24",
+     "pub": "CBRE",
+     "title": "CBRE Facilitates $14.5 Million Sale of Industrial Property in San Marcos, California",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-14-5-million-sale-of-industrial-property-in-san-marcos-california"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Single-tenant leased industrial in North County ($14.5M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-06-24",
+   "unmask": "1) San Diego County recorder: grant deed for 1755 La Costa Meadows Dr, San Marcos, recorded on or about June 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "1031 exchange proceeds",
+   "whyLead": "Private 1031 investor paid $14.5M for leased San Marcos industrial in Jun 2026; wants single-tenant NNN.",
+   "id": "san-marcos-1031-investor"
+  },
+  {
+   "about": "A 1031 exchange buyer bought Santa Fe Springs Business Park, three fully leased shallow-bay industrial buildings (53,300 SF, eight tenants) at 11721-11741 Telegraph Rd, for $14M from StarPoint Properties.",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-10-29",
+     "price": 14000000,
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-14-million-sale-of-santa-fe-springs-business-park",
+     "what": "Santa Fe Springs Business Park, 3 buildings, 53,300 SF",
+     "where": "Santa Fe Springs"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Santa Fe Springs",
+   "closedVia": [
+    "Mark Shaffer +3, CBRE"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-10-29",
+   "eventSize": 14000000,
+   "flags": [
+    "Sources describe the buyer only as a 1031 exchange buyer; a post-exit founder or family origin is not confirmed."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Mark Shaffer, Grant Goldman, Matt Harris and Anthony DeLorenzo",
+     "role": "Represented the seller, StarPoint Properties",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-14-million-sale-of-santa-fe-springs-business-park"
+    }
+   ],
+   "headline": "Santa Fe Springs 1031 Buyer — $14M Industrial Park",
+   "hook": "Exchange money buying fully leased shallow-bay industrial",
+   "name": "Santa Fe Springs 1031 buyer (business park)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.94643,
+     "lon": -118.0835
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-10-29",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-14-million-sale-of-santa-fe-springs-business-park",
+     "text": "1031 buyer bought Santa Fe Springs Business Park (53,300 SF, 3 buildings) for $14M."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2026-10-29",
+     "pub": "CBRE",
+     "title": "CBRE Facilitates $14 Million Sale of Santa Fe Springs Business Park",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-14-million-sale-of-santa-fe-springs-business-park"
+    }
+   ],
+   "stage": "buying",
+   "status": "1031 buyer",
+   "strategy": "Multi-tenant shallow-bay industrial in LA's infill Mid-Counties ($14M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-10-29",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: grant deed for 11721-11741 Telegraph Rd, Santa Fe Springs, recorded on or about October 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "1031 exchange proceeds",
+   "whyLead": "A 1031 buyer closed a $14M, three-building industrial park in Santa Fe Springs in Oct 2026; fresh exchange capital in LA infill.",
+   "id": "santa-fe-springs-1031-buyer"
+  },
+  {
+   "about": "A San Francisco-based private 1031 buyer bought 9663 Tierra Grande St in San Diego (26,403 SF office) for $6.53M from Tierra Grande 3B LLC.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "SD",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2026-01-21",
+     "price": 6530000,
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-6-53-million-sale-of-office-building-in-san-diego-to-1031-buyer",
+     "what": "9663 Tierra Grande St, 26,403 SF office",
+     "where": "San Diego"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Diego",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-01-21",
+   "eventSize": 6530000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Matt Pourcho, Anthony DeLorenzo and Scott Kincaid",
+     "role": "Represented the seller, Tierra Grande 3B LLC",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-6-53-million-sale-of-office-building-in-san-diego-to-1031-buyer"
+    }
+   ],
+   "headline": "Bay Area 1031 Buyer — $6.53M SD Office",
+   "hook": "Out-of-area exchange money targeting San Diego office",
+   "name": "San Francisco 1031 buyer (Miramar office)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 32.895,
+     "lon": -117.1207
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-01-21",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-6-53-million-sale-of-office-building-in-san-diego-to-1031-buyer",
+     "text": "A San Francisco-based private 1031 buyer bought 9663 Tierra Grande St in San Diego (26,403 SF office) for $6.53M from Tierra Grande 3B LLC."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-01-21",
+     "pub": "CBRE",
+     "title": "CBRE Arranges $6.53 Million Sale of Office Building in San Diego to 1031 Buyer",
+     "url": "https://www.cbre.com/press-releases/cbre-arranges-6-53-million-sale-of-office-building-in-san-diego-to-1031-buyer"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Small suburban office in San Diego ($6.53M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-01-21",
+   "unmask": "1) San Diego County recorder: grant deed for 9663 Tierra Grande St, San Diego, recorded on or about January 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "1031 exchange proceeds (Bay Area investor)",
+   "whyLead": "Bay Area 1031 money bought $6.53M of Miramar office in Jan 2026; an out-of-area buyer targeting San Diego.",
+   "id": "sf-1031-sd-office-buyer"
+  },
+  {
+   "about": "An out-of-state high-net-worth buyer bought Signal Hill Commerce Center (2698 Junipero Ave, 2300 Walnut Ave, 2700 Rose Ave; 89,438 SF, 87% leased to 46 tenants) for $24M ($268/SF) from DRA.",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2025-12-11",
+     "price": 24000000,
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-24-million-sale-of-industrial-portfolio-in-signal-hill-calif",
+     "what": "Signal Hill Commerce Center, 4 buildings, 89,438 SF",
+     "where": "Signal Hill"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Signal Hill",
+   "closedVia": [
+    "Michael Longo +5, CBRE"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2025-12-11",
+   "eventSize": 24000000,
+   "flags": [
+    "Sources describe the buyer only as an out-of-state high-net-worth buyer; a post-exit founder or family origin is not confirmed."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Michael Longo, Eric Cox, Grant Goldman, Mark Shaffer, Anthony DeLorenzo and Brian Held",
+     "role": "Represented the seller, DRA",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-24-million-sale-of-industrial-portfolio-in-signal-hill-calif"
+    },
+    {
+     "firm": "CBRE Debt & Structured Finance",
+     "name": "Greg Grant and Pete Obradovich",
+     "role": "Arranged the acquisition loan (debt placement)",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-24-million-sale-of-industrial-portfolio-in-signal-hill-calif"
+    }
+   ],
+   "headline": "Signal Hill HNW Buyer — $24M Industrial Portfolio",
+   "hook": "Out-of-state high-net buyer took four port-adjacent buildings",
+   "name": "Signal Hill industrial buyer (out-of-state high-net-worth)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.80616,
+     "lon": -118.16317
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2025-12-11",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-24-million-sale-of-industrial-portfolio-in-signal-hill-calif",
+     "text": "Out-of-state high-net buyer bought Signal Hill Commerce Center (89,438 SF) for $24M."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2025-12-11",
+     "pub": "CBRE",
+     "title": "CBRE Arranges $24 Million Sale of Industrial Portfolio in Signal Hill, Calif",
+     "url": "https://www.cbre.com/press-releases/cbre-arranges-24-million-sale-of-industrial-portfolio-in-signal-hill-calif"
+    }
+   ],
+   "stage": "buying",
+   "status": "High-net-worth buyer",
+   "strategy": "Multi-tenant small-bay industrial near the Ports of LA/Long Beach ($24M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2025-12-11",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: grant deeds for 2698 Junipero Ave, 2300 Walnut Ave and 2700 Rose Ave, Signal Hill, recorded on or about December 2025; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online (or its home-state registry) for its managers and agent for service.",
+   "wealth": "High-net-worth individual capital (out of state, per source)",
+   "whyLead": "An out-of-state high-net-worth buyer paid $24M for a 4-building Signal Hill industrial portfolio in Dec 2025, with debt arranged at close.",
+   "id": "signal-hill-industrial-buyer"
+  },
+  {
+   "about": "Founded Irvine home-services company Champions Group in 2000. Blackstone agreed to buy Champions in February 2026 (reported at about $2.5B); whether Smith still holds shares isn't public.",
+   "added": "2026-11-17T12:00:00Z",
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Irvine",
+   "confidence": "Medium",
+   "contact": "Needs Lookup",
+   "creLink": "none",
+   "eventDate": "2026-02-17",
+   "eventSize": 2500000000,
+   "flags": [
+    "Unconfirmed that Leland Smith received sale proceeds; the seller was Odyssey Investment Partners"
+   ],
+   "formed": "Champions sale to Blackstone announced Feb 2026; his stake not public",
+   "gatekeepers": [
+    {
+     "contact": {
+      "address": null,
+      "office": "William Blair corporate headquarters, Chicago",
+      "phone": "+1 312 236 1600",
+      "src": "https://www.williamblair.com/Contact-Us"
+     },
+     "firm": "William Blair",
+     "name": "William Blair",
+     "role": "Lead financial advisor to Champions Group (Odyssey portfolio company)",
+     "src": "https://www.williamblair.com/News/Champions-Group-and-Blackstone-Transaction"
+    },
+    {
+     "contact": {
+      "address": "777 East Wisconsin Avenue, Milwaukee, WI 53202",
+      "office": "Baird corporate headquarters (main line)",
+      "phone": "800-792-2473",
+      "src": "https://www.rwbaird.com/contact-us/"
+     },
+     "firm": "Piper Sandler / Baird",
+     "name": "Piper Sandler and Baird",
+     "role": "Co-financial advisors to Champions Group",
+     "src": "https://www.ocbj.com/oc-homepage/blackstone-to-acquire-irvines-champions-group/"
+    },
+    {
+     "contact": {
+      "address": "650 Town Center Drive, 20th Floor, Costa Mesa, CA 92626",
+      "office": "Latham & Watkins Orange County office (Costa Mesa)",
+      "phone": "+1.714.540.1235",
+      "src": "https://www.lw.com/en/offices"
+     },
+     "firm": "Latham & Watkins",
+     "name": "Latham & Watkins",
+     "role": "Legal counsel to Odyssey Investment Partners (the seller)",
+     "src": "https://www.lw.com/en/news/2026/02/latham-watkins-advises-odyssey-investment-partners-in-sale-of-champions-group-to-blackstone"
+    }
+   ],
+   "headline": "Leland Smith — ~$2.5B Champions Exit",
+   "hook": "Founder liquidity from Blackstone deal; reach via William Blair",
+   "name": "Leland Smith (Champions Group founder)",
+   "office": null,
+   "people": "Leland Smith, founder of Champions Group",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Champions Group · Irvine",
+     "lat": 33.696,
+     "lon": -117.76
+    }
+   ],
+   "principals": "Leland Smith (founder, Champions Group)",
+   "principalsShort": "Leland Smith (founder, Champions Group)",
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-02-17",
+     "kind": "exit",
+     "src": "https://www.ocbj.com/oc-homepage/blackstone-to-acquire-irvines-champions-group/",
+     "text": "Blackstone announced Feb 17 that it will buy Champions Group from Odyssey Investment Partners. Bloomberg reported about $2.5B. Odyssey and management keep a significant minority stake."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-02-23",
+     "pub": "OC Business Journal",
+     "title": "Blackstone to Acquire Irvine's Champions Group",
+     "url": "https://www.ocbj.com/oc-homepage/blackstone-to-acquire-irvines-champions-group/"
+    },
+    {
+     "date": "2026-02-17",
+     "pub": "William Blair",
+     "title": "Champions Group Has Agreed to be Acquired by Blackstone",
+     "url": "https://www.williamblair.com/News/Champions-Group-and-Blackstone-Transaction"
+    },
+    {
+     "date": "2026-02-17",
+     "pub": "Latham & Watkins",
+     "title": "Latham & Watkins Advises Odyssey Investment Partners in Sale of Champions Group to Blackstone",
+     "url": "https://www.lw.com/en/news/2026/02/latham-watkins-advises-odyssey-investment-partners-in-sale-of-champions-group-to-blackstone"
+    }
+   ],
+   "stage": "money",
+   "status": "Watch: unclear if he still owns shares",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-02-17",
+   "wealth": "Founded Champions Group (HVAC, plumbing, electrical), now being bought by Blackstone",
+   "whyLead": "Founder of Champions Group, which Blackstone agreed to buy for about $2.5B in Feb 2026; potential founder liquidity.",
+   "id": "smith-champions"
+  },
+  {
+   "about": "Anheuser-Busch agreed to buy the distribution rights of Straub Distributing Company in Anaheim, a beer distributor family-owned for nearly 80 years; Straub approached Anheuser-Busch, and closing is expected early next year. Terms were not disclosed.",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Anaheim",
+   "closedVia": [],
+   "confidence": "High",
+   "creLink": "none",
+   "eventDate": "2026-11",
+   "eventSize": null,
+   "flags": [
+    "Sale announced; closing expected early 2027 per the source.",
+    "Terms not disclosed; the owning family is not named in the open source."
+   ],
+   "formed": "Family-owned for nearly 80 years",
+   "gatekeepers": [],
+   "headline": "Straub Family — Anheuser-Busch Distributor Sale",
+   "hook": "Nearly 80-year family distributor selling to Anheuser-Busch",
+   "name": "Straub Distributing owners (family-owned)",
+   "office": null,
+   "people": "Owning family not named in source",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Anaheim (approx.)",
+     "lat": 33.8366,
+     "lon": -117.9143
+    }
+   ],
+   "principals": "Mark Danner (president & CEO, Straub Distributing)",
+   "principalsShort": "Mark Danner (CEO)",
+   "profile": "established",
+   "signals": [
+    {
+     "date": "2026-11-17",
+     "kind": "exit",
+     "src": "https://www.inc.com/lucia-auerbach/anheuser-busch-buying-nearly-80-year-old-california-beer-distributor/91437174",
+     "text": "Anheuser-Busch agreed to buy Straub Distributing's distribution rights; closing expected early next year."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2026-11-17",
+     "pub": "Inc.",
+     "title": "Anheuser-Busch Is Buying a Nearly 80-Year-Old California Beer Distributor. Craft Brewers Fear What Comes Next",
+     "url": "https://www.inc.com/lucia-auerbach/anheuser-busch-buying-nearly-80-year-old-california-beer-distributor/91437174"
+    }
+   ],
+   "stage": "money",
+   "status": "Family business sale pending",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-11",
+   "wealth": "Sale of family-owned Straub Distributing to Anheuser-Busch (announced Nov 2026)",
+   "whyLead": "The family-owned Straub Distributing in Anaheim agreed in Nov 2026 to sell to Anheuser-Busch; new family liquidity once it closes in early 2027.",
+   "id": "straub-distributing-family"
+  },
+  {
+   "about": "Sukut Real Properties bought the 5&52 Business Park at 5965 and 5975 Santa Fe St in San Diego (71,597 SF) for $26.5M from Parallel Capital Partners and Long Wharf Capital.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-11-05",
+     "price": 26500000,
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-26-5-million-sale-5-52-business-park-san-diego",
+     "what": "5&52 Business Park, 71,597 SF",
+     "where": "San Diego"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Diego",
+   "confidence": "High",
+   "creLink": "confirmed",
+   "domain": "sukut.com",
+   "eventDate": "2026-11-05",
+   "eventSize": 26500000,
+   "flags": [
+    "The release does not describe the buyer type; private or family ownership is not confirmed."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Hunter Rowe, Matt Carlson, Mike Longo and Matt Pourcho",
+     "role": "Represented the sellers",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-26-5-million-sale-5-52-business-park-san-diego"
+    }
+   ],
+   "headline": "Sukut Real Properties — $26.5M Business Park",
+   "hook": "Named buyer adding central San Diego flex; trace the LLC",
+   "name": "Sukut Real Properties",
+   "office": null,
+   "people": "Buying entity named in CBRE release",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 32.83196,
+     "lon": -117.23178
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-11-05",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-26-5-million-sale-5-52-business-park-san-diego",
+     "text": "Sukut Real Properties bought the 5&52 Business Park at 5965 and 5975 Santa Fe St in San Diego (71,597 SF) for $26.5M from Parallel Capital Partners and Long Wharf Capital."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-11-05",
+     "pub": "CBRE",
+     "title": "CBRE Arranges $26.5 Million Sale of the 5&52 Business Park in San Diego",
+     "url": "https://www.cbre.com/press-releases/cbre-arranges-26-5-million-sale-5-52-business-park-san-diego"
+    }
+   ],
+   "stage": "buying",
+   "status": "Named buyer",
+   "strategy": "Business park / flex in central San Diego ($26.5M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-11-05",
+   "unmask": "Look up Sukut Real Properties on California Secretary of State bizfile Online for officers and agent; check the San Diego County grant deed for 5965 Santa Fe St (November 2026).",
+   "wealth": "Not public",
+   "whyLead": "Paid $26.5M for a central San Diego business park in Nov 2026; a named buyer of flex/industrial.",
+   "id": "sukut-real-properties"
+  },
+  {
+   "about": "A 1031 exchange buyer acquired Enterprise Business Center in Temecula (five small industrial buildings at 41735-65 Rider Way and 27462 Enterprise Circle Way) from a private investor. Price not disclosed.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": true,
+   "area": "IE",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-11-02",
+     "price": null,
+     "src": "https://www.matthews.com/press-release/matthews-secures-temecula-industrial-business-park-for-1031-exchange-buyer",
+     "what": "Enterprise Business Center, five industrial buildings",
+     "where": "Temecula"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Temecula",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-11-02",
+   "eventSize": null,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Matthews (San Diego)",
+     "name": "Chris Nelson",
+     "role": "Represented the 1031 buyer",
+     "src": "https://www.matthews.com/press-release/matthews-secures-temecula-industrial-business-park-for-1031-exchange-buyer"
+    },
+    {
+     "firm": "Matthews (San Diego)",
+     "name": "Jack DeLine",
+     "role": "Represented the 1031 buyer",
+     "src": "https://www.matthews.com/press-release/matthews-secures-temecula-industrial-business-park-for-1031-exchange-buyer"
+    }
+   ],
+   "headline": "Temecula 1031 Buyer — Industrial Park Acquisition",
+   "hook": "Fresh 1031 into a five-building small-bay industrial park",
+   "name": "Temecula 1031 exchange buyer (Enterprise Business Center)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.51609,
+     "lon": -117.1654
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-11-02",
+     "kind": "buy",
+     "src": "https://www.matthews.com/press-release/matthews-secures-temecula-industrial-business-park-for-1031-exchange-buyer",
+     "text": "A 1031 exchange buyer acquired Enterprise Business Center in Temecula (five small industrial buildings at 41735-65 Rider Way and 27462 Enterprise Circle Way) from a private investor. Price not disclosed."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-11-02",
+     "pub": "Matthews",
+     "title": "Matthews Secures Temecula Industrial Business Park for 1031 Exchange Buyer",
+     "url": "https://www.matthews.com/press-release/matthews-secures-temecula-industrial-business-park-for-1031-exchange-buyer"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Small-bay multi-building industrial in southwest Riverside County.",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-11-02",
+   "unmask": "1) Riverside County recorder: grant deed for 41735-65 Rider Way, Temecula, recorded on or about November 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "1031 exchange proceeds",
+   "whyLead": "Closed a 1031 into a five-building Temecula industrial park in Nov 2026; exchange buyers often have a next leg.",
+   "id": "temecula-1031-buyer"
+  },
+  {
+   "about": "A private investor bought 588 Crenshaw Blvd in Torrance (265,418 SF Class A industrial) from Link Logistics for $123M in an off-market deal.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "LA",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-01-20",
+     "price": 123000000,
+     "src": "https://labusinessjournal.com/featured/exclusive-link-offloads-major-asset-for-123-million",
+     "what": "588 Crenshaw Blvd, 265,418 SF industrial",
+     "where": "Torrance"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Torrance",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-01-20",
+   "eventSize": 123000000,
+   "flags": [
+    "Deal size is well above the typical $5M-$30M range; likely a larger private capital pool."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "The Klabin Co.",
+     "name": "Tyler Rollema",
+     "role": "Represented the buyer",
+     "src": "https://labusinessjournal.com/featured/exclusive-link-offloads-major-asset-for-123-million"
+    }
+   ],
+   "headline": "Torrance Private Investor — $123M Industrial",
+   "hook": "Deep private capital buying institutional South Bay industrial",
+   "name": "Torrance industrial buyer ($123M, private investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.84233,
+     "lon": -118.32862
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-01-20",
+     "kind": "buy",
+     "src": "https://labusinessjournal.com/featured/exclusive-link-offloads-major-asset-for-123-million",
+     "text": "A private investor bought 588 Crenshaw Blvd in Torrance (265,418 SF Class A industrial) from Link Logistics for $123M in an off-market deal."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-01-20",
+     "pub": "Los Angeles Business Journal",
+     "title": "Exclusive: Link Offloads Major Asset for $123 Million",
+     "url": "https://labusinessjournal.com/featured/exclusive-link-offloads-major-asset-for-123-million"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer · large check",
+   "strategy": "Large Class A South Bay industrial ($123M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-01-20",
+   "unmask": "1) Los Angeles County recorder: grant deed for 588 Crenshaw Blvd, Torrance, recorded on or about January 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private investor",
+   "whyLead": "Private investor paid $123M for Link Logistics' Torrance industrial in Jan 2026; very deep private capital.",
+   "id": "torrance-industrial-buyer"
+  },
+  {
+   "about": "A private investor bought Summit III at 27240 West Turnberry Lane in Valencia (59,168 SF Class A office) for $10.8M from Summit at Valencia Property LLC.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "LA",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2026-09-28",
+     "price": 10800000,
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-10-8-million-sale-of-summit-iii-at-valencia",
+     "what": "Summit III, 59,168 SF office",
+     "where": "Valencia"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Valencia",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-09-28",
+   "eventSize": 10800000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Mark Shaffer, Gerard Poutier and Anthony DeLorenzo (with Sean Sullivan, Mike Longo, Melissa Moock)",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-10-8-million-sale-of-summit-iii-at-valencia"
+    }
+   ],
+   "headline": "Valencia Office Buyer — $10.8M Class A",
+   "hook": "Bought Class A office near $183/SF",
+   "name": "Valencia office buyer (Summit III, private investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Valencia (approx.)",
+     "lat": 34.43,
+     "lon": -118.58
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-09-28",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-arranges-10-8-million-sale-of-summit-iii-at-valencia",
+     "text": "A private investor bought Summit III at 27240 West Turnberry Lane in Valencia (59,168 SF Class A office) for $10.8M from Summit at Valencia Property LLC."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-09-28",
+     "pub": "CBRE",
+     "title": "CBRE Arranges $10.8 Million Sale of Summit III at Valencia",
+     "url": "https://www.cbre.com/press-releases/cbre-arranges-10-8-million-sale-of-summit-iii-at-valencia"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Class A suburban office in the Santa Clarita Valley ($10.8M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-09-28",
+   "unmask": "1) Los Angeles County recorder: grant deed for 27240 W Turnberry Ln, Valencia, recorded on or about September 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private investor",
+   "whyLead": "Bought Class A Valencia office for $10.8M (about $183/SF) in Sep 2026; buying Class A office at a low basis.",
+   "id": "valencia-office-buyer"
+  },
+  {
+   "about": "A single private investor bought three industrial buildings at 2438, 2440 and 2446 Cades Way in Vista (33,573 SF total) for $9.1M in an off-market deal.",
+   "added": "2026-12-01T15:00:00Z",
+   "addedNew": false,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-07-01",
+     "price": 9100000,
+     "src": "https://rebusinessonline.com/lee-associates-brokers-9-1m-sale-of-three-building-industrial-portfolio-in-vista-california/",
+     "what": "2438-2446 Cades Way, three buildings, 33,573 SF",
+     "where": "Vista"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Vista",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-07-01",
+   "eventSize": 9100000,
+   "flags": [],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Lee & Associates (Williams Roth Group)",
+     "name": "Rusty Williams, Chris Roth and Jack Rubendall",
+     "role": "Represented both buyer and seller",
+     "src": "https://rebusinessonline.com/lee-associates-brokers-9-1m-sale-of-three-building-industrial-portfolio-in-vista-california/"
+    }
+   ],
+   "headline": "Vista Private Investor — $9.1M Industrial Trio",
+   "hook": "Bought three small-bay buildings off-market in one deal",
+   "name": "Vista industrial buyer (single private investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.15338,
+     "lon": -117.22204
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2026-07-01",
+     "kind": "buy",
+     "src": "https://rebusinessonline.com/lee-associates-brokers-9-1m-sale-of-three-building-industrial-portfolio-in-vista-california/",
+     "text": "A single private investor bought three industrial buildings at 2438, 2440 and 2446 Cades Way in Vista (33,573 SF total) for $9.1M in an off-market deal."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-07-01",
+     "pub": "REBusinessOnline",
+     "title": "Lee & Associates Brokers $9.1M Sale of Three-Building Industrial Portfolio in Vista, California",
+     "url": "https://rebusinessonline.com/lee-associates-brokers-9-1m-sale-of-three-building-industrial-portfolio-in-vista-california/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Small-bay industrial in North County San Diego ($9.1M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-07-01",
+   "unmask": "1) San Diego County recorder: grant deed for 2438 Cades Way, Vista, recorded on or about July 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private investor",
+   "whyLead": "One private investor bought three Vista industrial buildings off-market for $9.1M in Jul 2026; buys small-bay in bulk.",
+   "id": "vista-industrial-buyer"
+  },
+  {
+   "about": "San Diego family office. In August 2026 it listed a vacant 59,184 SF industrial building in Chula Vista for sale at $16.87M.",
+   "added": "2026-11-25T20:00:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Diego County",
+   "confidence": "High",
+   "contact": "Needs Lookup",
+   "creLink": "confirmed",
+   "eventDate": "2026-08-19",
+   "eventSize": null,
+   "formed": "Family office; founding year not public",
+   "gatekeepers": [],
+   "headline": "Wallach Family Office — $16.87M Industrial Listing",
+   "hook": "SD family office selling; may need a 1031 replacement",
+   "name": "Wallach Family Office",
+   "office": null,
+   "people": "Principals not named in source",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Listed Chula Vista industrial · $16.87M ask",
+     "lat": 32.64,
+     "lon": -117
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "established",
+   "signals": [
+    {
+     "date": "2026-08-19",
+     "kind": "news",
+     "src": "https://theregistrysocal.com/wallach-family-office-lists-59000-sqft-chula-vista-industrial-building-for-16-87mm/",
+     "text": "Wallach Family Office listed a vacant 59,184 SF industrial building in Chula Vista for $16.87M, pitched to owner-users."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2026-08-19",
+     "pub": "The Registry SoCal",
+     "title": "Wallach Family Office Lists 59,000 SQFT Chula Vista Industrial Building for $16.87MM",
+     "url": "https://theregistrysocal.com/wallach-family-office-lists-59000-sqft-chula-vista-industrial-building-for-16-87mm/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Family office (selling an industrial building)",
+   "strategy": "Owns industrial in San Diego County; currently selling one building.",
+   "teamSize": "Not public",
+   "trigger": "disposition",
+   "triggerDate": "2026-08-19",
+   "unmask": "The family office is named but its principals are not. 1) Search \"Wallach\" on California Secretary of State bizfile Online for San Diego-area entities and their managers. 2) San Diego County Assessor/Recorder/County Clerk: find the owner of record of the listed vacant 59,184 SF Chula Vista industrial building (the street address is not confirmed in our source) to get the holding LLC name, then search that LLC on bizfile.",
+   "wealth": "San Diego family office that owns industrial property",
+   "whyLead": "San Diego family office listed a $16.87M Chula Vista industrial building in Aug 2026; a sale may need a 1031 replacement.",
+   "id": "wallach-family-office"
+  },
+  {
+   "about": "A private buyer (not named publicly) that paid $24.25M for Woodbridge Square Medical, a 36,104 SF medical office building in Irvine, in August 2025.",
+   "added": "2026-11-25T18:00:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "medical"
+   ],
+   "buys": [
+    {
+     "date": "2025-08-20",
+     "price": 24250000,
+     "src": "https://wolfmediausa.com/2025/08/21/news-release-woodbridge-square-medical-sells-for-24-25m-in-orange-countys-high-demand-healthcare-submarket/",
+     "what": "Woodbridge Square Medical, 36,104 SF",
+     "where": "Irvine"
+    }
+   ],
+   "category": "family",
+   "city": "Orange County",
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2025-08-20",
+   "eventSize": null,
+   "flags": [
+    "Sources describe the buyer only as a private investor; a post-exit founder or family origin is not confirmed."
+   ],
+   "formed": "Private buyer",
+   "gatekeepers": [
+    {
+     "firm": "Madison Street",
+     "name": "John Bucher",
+     "role": "Represented the buyer",
+     "src": "https://wolfmediausa.com/2025/08/21/news-release-woodbridge-square-medical-sells-for-24-25m-in-orange-countys-high-demand-healthcare-submarket/"
+    }
+   ],
+   "headline": "Irvine Medical Buyer — $24.25M MOB",
+   "hook": "Private buyer of Irvine medical office; trace the deed",
+   "name": "Private buyer of Woodbridge Square Medical",
+   "office": null,
+   "people": "Name not public; represented by John Bucher, Madison Street",
+   "pins": [
+    {
+     "approx": true,
+     "label": "4980 Barranca Pkwy · $24.25M",
+     "lat": 33.685,
+     "lon": -117.8
+    }
+   ],
+   "principals": "Not public (buyer broker: John Bucher, Madison Street)",
+   "profile": "postexit",
+   "signals": [
+    {
+     "date": "2025-08-20",
+     "kind": "buy",
+     "src": "https://wolfmediausa.com/2025/08/21/news-release-woodbridge-square-medical-sells-for-24-25m-in-orange-countys-high-demand-healthcare-submarket/",
+     "text": "A private buyer paid $24.25M for Woodbridge Square Medical, 4980 Barranca Pkwy, Irvine (36,104 SF) from Anchor Health Properties. Colliers represented the seller; John Bucher of Madison Street represented the buyer."
+    }
+   ],
+   "sourceChecked": "2026-12-01",
+   "sources": [
+    {
+     "date": "2025-08-20",
+     "pub": "wolfmediausa.com",
+     "title": "Source article",
+     "url": "https://wolfmediausa.com/2025/08/21/news-release-woodbridge-square-medical-sells-for-24-25m-in-orange-countys-high-demand-healthcare-submarket/"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private investor",
+   "strategy": "Direct buyer of medical office ($24.25M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2025-08-20",
+   "unmask": "1) Orange County Clerk-Recorder: grant deed for 4980 Barranca Pkwy, Irvine, recorded around August 2025 (grantor: an Anchor Health Properties entity); note the grantee. 2) Search the grantee on California Secretary of State bizfile Online for managers and agent.",
+   "wealth": "Private money buying medical office",
+   "whyLead": "Private buyer paid $24.25M for Irvine medical office in Aug 2025; owner can be traced through the county deed.",
+   "id": "woodbridge-medical-buyer"
+  },
+  {
+   "about": "A private investor bought Fresenius Woodland Hills, a 21,080 SF single-tenant dialysis clinic at 20931 Burbank Blvd in Woodland Hills, from Adler Realty Investments. The tenant has about 13 years of lease term remaining; the price was not disclosed.",
+   "added": "2026-12-02T20:00:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "medical"
+   ],
+   "buys": [
+    {
+     "date": "2026-08-12",
+     "price": null,
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-sale-fresenius-woodland-hills-newly-delivered-dialysis-clinic-affluent-los-angeles",
+     "what": "Fresenius Woodland Hills, 21,080 SF medical outpatient building",
+     "where": "Woodland Hills"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Woodland Hills",
+   "closedVia": [
+    "Chris Bodnar +5, CBRE",
+    "Toby Scrivner, Scott Briggs & Kelly Largent, Northmarq"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-08-12",
+   "eventSize": null,
+   "flags": [
+    "Sources describe the buyer only as a private investor; a post-exit founder or family origin is not confirmed.",
+    "Price not disclosed."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "CBRE",
+     "name": "Chris Bodnar, Brannan Knott, Zack Holderman, Anthony Sardo, Cole Reethof and Jesse Greshin",
+     "role": "Exclusive advisors to the seller, Adler Realty Investments",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-sale-fresenius-woodland-hills-newly-delivered-dialysis-clinic-affluent-los-angeles"
+    },
+    {
+     "firm": "Northmarq",
+     "name": "Toby Scrivner, Scott Briggs and Kelly Largent",
+     "role": "Exclusive advisors to the seller, Adler Realty Investments",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-sale-fresenius-woodland-hills-newly-delivered-dialysis-clinic-affluent-los-angeles"
+    }
+   ],
+   "headline": "Woodland Hills Investor — Dialysis Clinic MOB Buy",
+   "hook": "Private buyer of net-leased Fresenius clinic in Warner Center",
+   "name": "Woodland Hills medical buyer (private investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 34.17336,
+     "lon": -118.58921
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-08-12",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-sale-fresenius-woodland-hills-newly-delivered-dialysis-clinic-affluent-los-angeles",
+     "text": "Private investor bought Fresenius Woodland Hills (21,080 SF MOB) at 20931 Burbank Blvd."
+    }
+   ],
+   "sourceChecked": "2026-12-02",
+   "sources": [
+    {
+     "date": "2026-08-12",
+     "pub": "CBRE",
+     "title": "CBRE Facilitates Sale of Fresenius Woodland Hills, a Newly Delivered Dialysis Clinic in Affluent Los Angeles Submarket",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-sale-fresenius-woodland-hills-newly-delivered-dialysis-clinic-affluent-los-angeles"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Single-tenant net-leased medical outpatient property in the San Fernando Valley.",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-08-12",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: grant deed for 20931 Burbank Blvd, Woodland Hills, recorded on or about August 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private investor capital (source)",
+   "whyLead": "A private investor bought a 21,080 SF Fresenius-leased dialysis clinic in Woodland Hills in Aug 2026, with about 13 years of lease left.",
+   "id": "woodland-hills-medical-buyer"
+  }
+ ]
+}
