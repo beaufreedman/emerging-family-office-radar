@@ -332,6 +332,7 @@ dialog::backdrop{background:var(--scrim)}
 
 /* ---------- quick tour ---------- */
 .hbtn.guide{border-radius:999px;padding:6px 12px;color:#cbd5e1;border-color:#334155;background:transparent;font-weight:650}
+.hbtn.guide{display:inline-flex;align-items:center;gap:6px}.hbtn.guide .gq{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;border:1.5px solid currentColor;font-size:10.5px;font-weight:800;line-height:1}
 .hbtn.guide:hover{color:#fff;border-color:#818cf8}
 .tour-spot{position:fixed;z-index:70;border-radius:12px;pointer-events:none;box-shadow:0 0 0 3px #34d399,0 0 0 9px rgba(52,211,153,.22),0 0 0 9999px rgba(2,6,23,.62);transition:left .25s ease,top .25s ease,width .25s ease,height .25s ease,opacity .2s;opacity:0}
 .tour-spot.on{opacity:1}
@@ -365,7 +366,7 @@ dialog::backdrop{background:var(--scrim)}
     <div class="grow"><h1>SoCal Emerging Family Office &amp; Private Capital Tracker</h1>
       <div class="sub tagl">Real-time intelligence on newly liquid founders, 1031 exchangers, and private family capital targeting $5M–$30M+ SoCal commercial assets.</div>
       <div class="sub" id="upd"></div></div>
-    <button class="hbtn guide" id="guide" type="button" title="Reopen the quick tour" aria-label="Open the quick tour guide">?<span class="gtx"> Guide</span></button>
+    <button class="hbtn guide" id="guide" type="button" title="Reopen the quick tour" aria-label="Open the quick tour guide"><span class="gtx">Guide</span><span class="gq" aria-hidden="true">?</span></button>
     <div class="menu"><button class="hbtn" id="mbtn" data-tour="data-menu" aria-haspopup="true" aria-expanded="false">Data ▾</button>
       <div class="pop" id="mpop" role="menu">
         <button data-act="add" role="menuitem">Add a lead (this browser)</button>
