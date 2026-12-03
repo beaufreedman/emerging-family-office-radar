@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Verified newly liquid founders, 1031 exchangers and private family capital targeting $5M–$30M Southern California commercial property.">
+<meta name="description" content="Verified newly liquid founders, 1031 exchangers and private family capital targeting $5M–$30M+ Southern California commercial property.">
+<meta name="theme-color" content="#0B1120">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoCal Private Capital Tracker">
+<meta property="og:title" content="SoCal Emerging Family Office & Private Capital Tracker">
+<meta property="og:description" content="Verified newly liquid founders, 1031 exchangers and private family capital targeting $5M–$30M+ Southern California industrial, office and medical office assets.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SoCal Emerging Family Office & Private Capital Tracker">
+<meta name="twitter:description" content="Verified newly liquid founders, 1031 exchangers and private family capital targeting $5M–$30M+ SoCal commercial assets.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1120'/%3E%3Ctext x='32' y='41' font-family='Arial' font-size='26' font-weight='700' fill='%2334d399' text-anchor='middle'%3ESC%3C/text%3E%3C/svg%3E">
 <title>SoCal Private Capital Tracker</title>
 <style>
@@ -44,14 +52,17 @@ header.top{background:var(--h-bg);color:var(--h-ink);border-bottom:1px solid var
 .hd .sub{color:var(--h-mut);font-size:12.5px;margin-top:2px}
 .hd .tagl{font-style:italic;color:#a5b4c8;font-size:13px;line-height:1.45;margin-top:3px;max-width:760px}
 .hd #upd{font-size:11.5px;color:#7c8aa0}
-.lub{display:inline-block;margin-top:5px;border:1px solid #334155;background:rgba(15,23,42,.7);color:#cbd5e1;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:650;letter-spacing:.01em;font-style:normal}
-.untap{border:1px solid #34d399;background:rgba(16,185,129,.12);color:#6ee7b7;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
+.lub{display:inline-flex;align-items:center;gap:6px;margin-top:5px;border:1px solid #334155;background:rgba(15,23,42,.7);color:#cbd5e1;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:650;letter-spacing:.01em;font-style:normal;font-variant-numeric:tabular-nums}
+.lub::before{content:"";width:6px;height:6px;border-radius:50%;background:#34d399;box-shadow:0 0 6px #34d399}
+.untap{border:1px solid rgba(16,185,129,.5);background:transparent;color:#34d399;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
 .untap::before{content:"";width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 8px #34d399}
-.untap:hover{background:rgba(16,185,129,.22);color:#fff}
-.untap[aria-pressed="true"]{background:#10b981;color:#022c22;border-color:#10b981}.untap[aria-pressed="true"]::before{background:#022c22;box-shadow:none}
+.untap:hover{border-color:#10b981;color:#6ee7b7}
+.untap[aria-pressed="true"]{background:#059669;color:#fff;border-color:#059669;box-shadow:0 0 0 3px rgba(16,185,129,.25)}.untap[aria-pressed="true"]::before{background:#fff;box-shadow:none}
 .pill.p-ck{color:var(--ck-ink);background:var(--ck-bg);border-color:var(--ck-ln);font-variant-numeric:tabular-nums}
 .pill.p-ck.est{color:var(--mut);background:var(--panel);border-style:dashed}
 .cvia.nocv{color:var(--fresh)}.cvia.nocv.gray{color:var(--mut);font-weight:550}
+.rng{font-size:11px;font-weight:700;color:var(--am);letter-spacing:.02em;margin-bottom:-6px}
+.rng .rcb{color:var(--sl)}
 .cvia .side{color:var(--mut);font-weight:600}
 .grow{flex:1;min-width:0}
 .hbtn{border:1px solid var(--h-ln);background:var(--h-ctl);color:var(--h-ink);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px;font-weight:550;white-space:nowrap}
@@ -110,6 +121,7 @@ html,body{overflow-x:hidden}
 .c-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .call{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:650;color:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:4px 9px;text-decoration:none;white-space:nowrap;background:var(--panel)}
 .call:hover{border-color:var(--in);color:var(--in)}
+.call .cl{font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);border-right:1px solid var(--line2);padding-right:6px}
 .call .cn{color:var(--mut);font-weight:600;max-width:150px;overflow:hidden;text-overflow:ellipsis}
 .lg{flex:none;width:36px;height:36px;display:block;border-radius:8px;box-shadow:0 0 0 1px rgba(15,23,42,.08)}
 .lg svg{display:block;width:100%;height:100%}
@@ -121,6 +133,7 @@ html,body{overflow-x:hidden}
 .c-logo{display:flex;align-items:center}
 .x1031{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;border-radius:10px;padding:2px 8px;max-width:100%;line-height:1.4}
 .x1031.amb{color:var(--amb-ink);background:var(--amb-bg);border:1px solid var(--amb-ln)}
+.x1031.done{color:var(--sl);background:var(--sl-bg);border:1px solid var(--sl-ln)}
 .x1031.ros{color:var(--ros-ink);background:var(--ros-bg);border:1px solid var(--ros-ln)}
 .gtop{display:flex;gap:10px;align-items:flex-start}
 .script{border:1px solid var(--line2);border-radius:10px;padding:10px 12px;margin-top:10px;background:var(--hover)}
@@ -312,14 +325,41 @@ dialog::backdrop{background:var(--scrim)}
 }
 @media (max-width:480px){.cmeta .lgn{display:none}.cmeta .sht{display:inline}.cmeta{flex-wrap:wrap;overflow:visible;row-gap:6px}.cmeta>:last-child{overflow:visible}}
 @media (max-width:420px){.mb{grid-template-columns:1fr}.kv{grid-template-columns:96px 1fr}.mid{grid-template-columns:1fr;gap:8px}}
+
+/* ---------- quick tour ---------- */
+.hbtn.guide{border-radius:999px;padding:6px 12px;color:#cbd5e1;border-color:#334155;background:transparent;font-weight:650}
+.hbtn.guide:hover{color:#fff;border-color:#818cf8}
+.tour-spot{position:fixed;z-index:70;border-radius:12px;pointer-events:none;box-shadow:0 0 0 3px #34d399,0 0 0 9px rgba(52,211,153,.22),0 0 0 9999px rgba(2,6,23,.62);transition:left .25s ease,top .25s ease,width .25s ease,height .25s ease,opacity .2s;opacity:0}
+.tour-spot.on{opacity:1}
+.tour-dim{position:fixed;inset:0;z-index:69;background:transparent}
+.tour{position:fixed;z-index:71;left:50%;top:58%;transform:translate(-50%,-50%);width:min(460px,calc(100% - 32px));background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 25px 50px -12px rgba(2,6,23,.55);padding:22px 22px 18px;opacity:0;visibility:hidden;transition:opacity .18s,visibility 0s .18s}
+.tour.on{opacity:1;visibility:visible;transition:opacity .18s,visibility 0s}
+.tour .tk{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.tour .tk .tn{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#0b1120;color:#34d399;font-size:12px;letter-spacing:0}
+.tour h3{margin:10px 0 6px;font-size:18px;line-height:1.3;letter-spacing:-.012em}
+.tour p{margin:0;color:var(--ink2);font-size:14px;line-height:1.55}
+.tour .tf{display:flex;align-items:center;gap:10px;margin-top:18px}
+.tour .dots{display:flex;gap:6px;flex:1}
+.tour .dots i{width:7px;height:7px;border-radius:99px;background:var(--line2);transition:width .2s,background .2s}
+.tour .dots i.on{width:20px;background:#10b981}
+.tour .skip{border:0;background:none;color:var(--mut);font-size:13px;font-weight:600;cursor:pointer;padding:6px 4px}
+.tour .skip:hover{color:var(--ink)}
+.tour .go{border:0;background:#0b1120;color:#fff;border-radius:9px;padding:9px 15px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.tour .go:hover{background:#1e293b}
+.tour .go.launch{background:#10b981;color:#022c22}
+.tour .go.launch:hover{background:#34d399}
+@media (max-width:640px){.hbtn.guide{padding:6px 11px}.hbtn.guide .gtx{display:none}.lub{white-space:nowrap;font-size:10.5px}.hd{gap:10px}
+  .tour{top:auto;bottom:16px;transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tour-spot{transition:none}}
 </style>
 
 <header class="top"><div class="wrap">
   <div class="hd">
     <div class="logo">SC</div>
     <div class="grow"><h1>SoCal Emerging Family Office &amp; Private Capital Tracker</h1>
-      <div class="sub tagl">Real-time intelligence on newly liquid founders, 1031 exchangers, and private family capital targeting $5M–$30M SoCal commercial assets.</div>
+      <div class="sub tagl">Real-time intelligence on newly liquid founders, 1031 exchangers, and private family capital targeting $5M–$30M+ SoCal commercial assets.</div>
       <div class="sub" id="upd"></div></div>
+    <button class="hbtn guide" id="guide" type="button" title="Reopen the quick tour" aria-label="Open the quick tour guide">?<span class="gtx"> Guide</span></button>
     <div class="menu"><button class="hbtn" id="mbtn" aria-haspopup="true" aria-expanded="false">Data ▾</button>
       <div class="pop" id="mpop" role="menu">
         <button data-act="add" role="menuitem">Add a lead (this browser)</button>
@@ -369,6 +409,13 @@ dialog::backdrop{background:var(--scrim)}
 </main>
 
 <div class="scrim" id="scrim"></div>
+<div class="tour-dim" id="tour-dim" hidden></div>
+<div class="tour-spot" id="tour-spot" aria-hidden="true"></div>
+<div class="tour" id="tour" role="dialog" aria-modal="true" aria-labelledby="tour-h" aria-hidden="true">
+  <div class="tk"><span class="tn" id="tour-n">1</span><span id="tour-k">Step 1 of 4</span></div>
+  <h3 id="tour-h"></h3><p id="tour-p"></p>
+  <div class="tf"><div class="dots" id="tour-dots"><i></i><i></i><i></i><i></i></div><button class="skip" id="tour-skip" type="button">Skip</button><button class="go" id="tour-go" type="button">Next →</button></div>
+</div>
 <aside class="dr" id="dr" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dr-t">
   <div class="mnav"><button class="nbtn" id="dr-prev" type="button" aria-label="Previous lead">← Previous</button><button class="nbtn" id="dr-next" type="button" aria-label="Next lead">Next →</button><span class="npos" id="dr-pos"></span><span class="sp"></span><span class="kbd" title="Press Esc to close">Esc</span><button class="x" id="dr-x" aria-label="Close">✕</button></div>
   <div class="drh"><span id="dr-lg"></span><div class="t"><h3 id="dr-t"></h3><div class="pills" id="dr-p"></div></div></div>
@@ -429,6 +476,9 @@ const gkPhone=g=>g&&g.contact&&g.contact.phone;
 const tel=p=>'tel:'+String(p).replace(/[^\d+]/g,'');
 function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return'source'}}
 function primarySrc(f){const s=(f.sources||[])[0];if(s&&safeUrl(s.url))return{url:s.url};const g=(f.signals||[]).find(x=>safeUrl(x.src));return g?{url:g.src}:null}
+/* "Last Updated: Dec 2, 2026 · 3:07 PM PT" from an ISO timestamp */
+function stampHTML(iso,label){const d=new Date(iso);if(isNaN(d))return'';const tz={timeZone:'America/Los_Angeles'};
+  return`<span class="lub" title="${esc(d.toISOString())}">${label||'Last Updated'}: ${d.toLocaleDateString('en-US',{...tz,month:'short',day:'numeric',year:'numeric'})} · ${d.toLocaleTimeString('en-US',{...tz,hour:'numeric',minute:'2-digit'})} PT</span>`}
 function why(f){if(f.whyLead)return f.whyLead;const a='';return`${trig(f)} · ${size(f)} · ${fmtDate(f)}${a?'. '+a:''}`}
 function bucket(f){const now=Date.now(),d=tdate(f),added=f.added?Date.parse(f.added):0;
   if((f.addedNew&&added&&now-added<=7*DAY&&(!d||now-d<=45*DAY))||(d&&now-d<=7*DAY))return'new';
@@ -477,7 +527,7 @@ document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&
 function logoHTML(name,fallbackLabel,k,small){const b=brandOf(name);const cls=`lg ${small==='xs'?'xs':small?'sm':''}`;
   const src=logoOf(name);
   if(src){const under=b?badgeSVG(b.label,b.bg,b.fg):badgeSVG(mono(fallbackLabel||name),null,'#ffffff',KC[k]||KC.sl);
-    return`<span class="${cls} has-img" aria-hidden="true" title="${esc(name)}">${under}<img class="lgi" src="${src}" alt=""></span>`}
+    return`<span class="${cls} has-img" title="${esc(name)}">${under}<img class="lgi" src="${src}" alt="${esc(String(name).split(',')[0].replace(/\s*\(.*?\)\s*/g,' ').replace(/\s+(corporate headquarters|headquarters|main line|office)\b.*$/i,'').trim())} logo"></span>`}
   if(b)return`<span class="${cls}" aria-hidden="true" title="${esc(name)}">${badgeSVG(b.label,b.bg,b.fg)}</span>`;
   if(small==='xs')return'';
   const t=fallbackLabel==='1031'?'1031':mono(fallbackLabel||name);return`<span class="${cls}" aria-hidden="true">${badgeSVG(t,null,'#ffffff',KC[k]||KC.sl)}</span>`}
@@ -486,10 +536,11 @@ function entityLogo(f,small){const k=kind(f);if(logoOf(f.name)||brandOf(f.name))
 function x1031(f,short){if(!is1031(f))return'';const d=tdate(f);if(!d)return'';const n=Math.max(0,Math.floor((Date.now()-d)/DAY));
   const tip='Counted from the reported closing date. The exchanger\'s real 45/180-day deadlines run from their earlier sale, which is not public.';
   if(short){const t=n<=45?`${45-n}d to ID`:n<=180?`${180-n}d to close`:'past 180d';const full=n<=45?`Day ${n} · ${45-n} days left in the 45-day ID window`:n<=180?`Day ${n} · ${180-n} days left in the 180-day close window`:`Day ${n} · past the 180-day close window`;
-    return`<span class="x1031 ${n<=180?'amb':'ros'}" title="1031 ${full}. ${tip}">1031 · ${t}</span>`}
+    if(n>180)return'';
+    return`<span class="x1031 amb" title="1031 ${full}. ${tip}">1031 · ${t}</span>`}
   if(n<=45)return`<span class="x1031 amb" title="${tip}">1031 · Day ${n} · ${45-n}d left in 45-Day ID Window</span>`;
   if(n<=180)return`<span class="x1031 amb" title="${tip}">1031 · Day ${n} · ${180-n}d left in 180-Day Close Window</span>`;
-  return`<span class="x1031 ros" title="${tip}">1031 · Day ${n} · past 180-Day Close Window</span>`}
+  return`<span class="x1031 done" title="${tip}">Recent Buyer (Closed 1031) · bought ${n} days ago</span>`}
 function firstName(g){if(!g)return'there';const n=String(g.name||'').trim();if(!n||n===g.firm||/[&\/]/.test(n)||n.split(/\s+/).length<2)return'there';return n.split(/\s+/)[0]}
 function scripts(f){const r=route(f),c=contactOf(f),gs=advisors(f);const g=gs.find(gkPhone);
   const act=((f.headline||'').split('—')[1]||trig(f)).trim().replace(/\b(Acquisition|Buy|Exit|Industrial|Office|Office-Flex|Park|Sale|Listing|Control|Business|Class|Industrial Trio|MOB|Medical|Buyer|Benchmark)\b/g,w=>w==='MOB'?w:w.toLowerCase());const ent=(f.headline||f.name).split('—')[0].trim();
@@ -525,25 +576,31 @@ function closedVia(f){const bk=brokers(f);
 const cvShort=c=>(c.ppl.length?(c.ppl.length>2?c.ppl[0]+' +'+(c.ppl.length-1):c.ppl.join(' & '))+', ':'')+c.firm;
 const cvSide=c=>c.side?` <span class="side">(${c.side})</span>`:'';
 function checkTag(f){const cs=String(f.checkSize||'');if(cs&&!/undisclosed|not public|needs/i.test(cs))return`<span class="pill p-ck" title="Check size stated in the source">Check: ${esc(cs)}</span>`;
-  if(f.trigger==='acquisition'&&size(f)!=='Undisclosed')return`<span class="pill p-ck" title="Reported transaction price">Deal Size: ${esc(size(f))}</span>`;
-  return'<span class="pill p-ck est" title="Tracker target range for this lead type; the source does not state a check size">Est. Check: $5M–$30M</span>'}
+  if(f.trigger==='acquisition')return size(f)!=='Undisclosed'?`<span class="pill p-ck" title="Reported transaction price">Deal Size: ${esc(size(f))}</span>`:'<span class="pill p-ck est" title="The source does not disclose the price">Price Undisclosed</span>';
+  if(f.trigger==='liquidity')return f.proceedsUnconfirmed?'<span class="pill p-ck est" title="The source does not confirm that this person received sale proceeds">Proceeds Unconfirmed</span>':'<span class="pill p-ck" title="Company sale or recapitalization; the person\'s own proceeds are not public unless stated in the profile">Liquidity Event</span>';
+  return'<span class="pill p-ck est" title="The source does not state a check size">Check: Undisclosed</span>'}
+/* core range is $5M–$30M; acquisitions outside it get a quiet note */
+function closed1031(f){if(!is1031(f))return false;const d=tdate(f);return!!d&&(Date.now()-d)/DAY>180}
+function rangeNote(f){if(f.trigger!=='acquisition')return'';const n=dealNum(f);if(!n)return'';return n>30e6?'Above Core Range':n<5e6?'Below Core Range':''}
 function cardHTML(f){
   const af=assetFocus(f),k=kind(f),c=contactOf(f),cv=closedVia(f);
-  const call=c?`<a class="call" href="${tel(c.phone)}" ${stop} title="${esc(c.name+(c.firm?' · '+c.firm:''))}">${logoHTML(c.logoKey||c.firm||'',null,'sl','xs')}<span class="cn">${esc(c.name)}</span>${esc(c.phone)}</a>`
+  const call=c?(c.firm?`<a class="call adv" href="${tel(c.phone)}" ${stop} title="${esc('Deal Advisor (M&A / Legal): '+c.name+' · '+c.firm+' — firm/office line, not a direct line to the principal')}">${logoHTML(c.logoKey||c.firm||'',null,'sl','xs')}<span class="cl">Deal Advisor</span><span class="cn">${esc(String(c.firm).replace(/\s*\(.*?\)\s*/g,' ').trim())}</span>${esc(c.phone)}</a>`
+      :`<a class="call" href="${tel(c.phone)}" ${stop} title="${esc('Direct office line: '+c.name)}">${logoHTML(c.logoKey||'',null,'sl','xs')}<span class="cl">Direct</span><span class="cn">${esc(c.name)}</span>${esc(c.phone)}</a>`)
     :`<button class="call trace" data-trace="1" type="button">Via County Deed / SOS Trace</button>`;
   return`<article class="card ${k}" tabindex="0" role="button" data-id="${esc(f.id)}" aria-label="${esc(f.headline||f.name)}: more details">
   <div class="ctop">${entityLogo(f)}<div class="c-main"><div class="nm">${isNew(f)&&SORT!=='newest'?'<span class="newb">NEW</span>':''}${esc(f.headline||f.name)}</div><div class="hook">${esc(f.hook||why(f))}</div></div></div>
   <div class="cmeta">${checkTag(f)}<span class="pill p-sl" title="${esc(AREA[f.area]||f.area||'')}"><span class="lgn">${esc(AREA[f.area]||f.area||'')}</span><span class="sht">${esc(f.area||'')}</span></span>${af?`<span class="pill ${k==='em'?'p-em':'p-in'}">${esc(af)}</span>`:`<span class="pill ${k==='em'?'p-em':'p-in'}">${esc(trig(f))}</span>`}${x1031(f,1)}</div>
+  ${(()=>{const n=[];const rn=rangeNote(f);if(rn)n.push(`<span title="Core range is $5M–$30M">${rn}</span>`);if(closed1031(f))n.push('<span class="rcb" title="Bought in a 1031 exchange more than 180 days ago; both exchange windows have passed">Recent Buyer (Closed 1031)</span>');return n.length?`<div class="rng">${n.join(' · ')}</div>`:''})()}
   ${cv.length?`<div class="cvia" title="${esc(cv.map(c=>(c.ppl.join(', ')||'')+(c.ppl.length?' — ':'')+c.firm+(c.side?' ('+c.side+')':'')).join(' · '))}">Closed via ${cv.map(c=>'<b>'+esc(cvShort(c))+'</b>'+cvSide(c)).join(' · ')}</div>`:f.trigger==='liquidity'&&!isLegacy(f)?'<div class="cvia nocv">Fresh Post-Exit Liquidity · No CRE Rep on Record</div>':'<div class="cvia nocv gray">No closing brokerage named in source</div>'}
   <div class="cfoot">${call}<span class="sp"></span><span class="more">More Details →</span></div>
   </article>`}
 
 /* ---------- sorting ---------- */
 const byDate=(a,b)=>(tdate(b)||0)-(tdate(a)||0);
-function dealNum(f){const n=+f.eventSize;if(n>0)return n;const p=+((f.buys||[]).find(b=>b.price)||{}).price;return p>0?p:0}
+function dealNum(f){if(f.trigger==='liquidity'){if(+f.cashComponent>0)return +f.cashComponent;if(f.proceedsUnconfirmed)return 0}const n=+f.eventSize;if(n>0)return n;const p=+((f.buys||[]).find(b=>b.price)||{}).price;return p>0?p:0}
 function ageDays(f){const d=tdate(f);return d?Math.floor((Date.now()-d)/DAY):1e9}
 /* priority: untapped post-exit founders, live 1031 windows, then leads with a direct or advisor line */
-function score(f){let s=0;if(untapped(f))s+=100;if(is1031(f)){const n=ageDays(f);if(n<=45)s+=80;else if(n<=180)s+=35}const r=route(f);if(r==='direct')s+=30;else if(r==='gatekeeper')s+=25;if(isNew(f))s+=10;return s}
+function score(f){let s=0;if(untapped(f))s+=100;if(is1031(f)){const n=ageDays(f);if(n<=45)s+=80;else if(n<=180)s+=35}const r=route(f);if(r==='direct')s+=30;else if(r==='gatekeeper')s+=25;if(isNew(f))s+=10;if(+f.cashComponent>0)s+=15;if(f.proceedsUnconfirmed)s-=60;return s}
 const SORTS={priority:(a,b)=>score(b)-score(a)||byDate(a,b),newest:byDate,size:(a,b)=>dealNum(b)-dealNum(a)||byDate(a,b),
   loc:(a,b)=>(AREA[a.area]||'~').localeCompare(AREA[b.area]||'~')||String(a.city||'').localeCompare(String(b.city||''))||byDate(a,b)};
 const SORT_LABEL={priority:'Highest Priority First',size:'Largest Deals First'};
@@ -559,6 +616,7 @@ function render(){
   const base=VIEW==='legacy'?lg:em,list=base.filter(f=>matches(f)).sort(SORTS[SORT]||byDate);
   $('#cnt').textContent=filtered?`${list.length} of ${base.length} shown`:(VIEW==='legacy'?`${base.length} legacy benchmarks`:`${base.length} active leads in the last 18 months`);
   if(!loaded)return;
+  if(typeof tourAuto==='function')setTimeout(tourAuto,0);
   if(VIEW==='map'){renderMap(list);return}
   const feed=$('#feed');
   if(!list.length){feed.innerHTML=`<div class="empty" style="margin-top:16px">${base.length?'No leads match these filters.':'No leads yet.'}</div>`;return}
@@ -755,7 +813,7 @@ function openDrawer(id,toTrace,keepNav){const f=ALL.find(x=>x.id===id);if(!f)ret
   if(o&&(o.phone||o.address||o.website))cards.push(`<div class="gcard"><div class="gtop">${entityLogo(f,1)}<div><div class="n">${esc(f.name)}</div><div class="f">Direct · published business office</div></div></div>
     <div class="c">${o.phone?`<a class="ph" href="${tel(o.phone)}">${esc(o.phone)}</a>`:'<span class="need">Phone: Needs Lookup</span>'}${safeUrl(o.website)?`<a class="srcl" href="${esc(o.website)}" target="_blank" rel="noopener noreferrer">Website ↗</a>`:''}</div>
     ${o.address?`<div class="r">${esc(o.address)}</div>`:''}${safeUrl(o.src)?`<div class="r"><a class="srcl" href="${esc(o.src)}" target="_blank" rel="noopener noreferrer">Where this is published ↗</a></div>`:''}</div>`);
-  advisors(f).forEach(g=>{const p=gkPhone(g);cards.push(`<div class="gcard"><div class="gtop">${logoHTML((g.contact&&g.contact.office&&logoOf(g.contact.office)?g.contact.office:g.firm)||g.name,g.firm||g.name,'sl',1)}<div><div class="n">${esc(g.name)}</div><div class="f">${esc(g.firm)}</div></div></div><div class="r">${esc(g.role)}</div>
+  advisors(f).forEach(g=>{const p=gkPhone(g);cards.push(`<div class="gcard"><div class="gtop">${logoHTML((g.contact&&g.contact.office&&logoOf(g.contact.office)?g.contact.office:g.firm)||g.name,g.firm||g.name,'sl',1)}<div><div class="n">${esc(g.name)}</div><div class="f">${esc(g.firm)} · <b>Deal Advisor (M&amp;A / Legal)</b></div></div></div><div class="r">${esc(g.role)}. The number below is the firm or office line, not a direct line to the principal.</div>
     <div class="c">${p?`<a class="ph" href="${tel(p)}">${esc(p)}</a>${g.contact.office?`<span style="color:var(--mut)">${esc(g.contact.office)}</span>`:''}`:'<span class="need">Phone: Needs Lookup</span>'}${g.contact&&/^[^@\s]+@[^@\s]+\.[a-z]+$/i.test(g.contact.email||'')?`<a class="ph" href="mailto:${esc(g.contact.email)}">${esc(g.contact.email)}</a>`:''}${g.contact&&safeUrl(g.contact.src)?`<a class="srcl" href="${esc(g.contact.src)}" target="_blank" rel="noopener noreferrer">Phone source ↗</a>`:''}${safeUrl(g.src)?`<a class="srcl" href="${esc(g.src)}" target="_blank" rel="noopener noreferrer">Named here ↗</a>`:''}</div></div>`)});
   if(!cards.length)cards.push('<div class="gcard"><div class="n">No direct line or advisor published</div><div class="r">Use the ownership trace below to reach the owner directly.</div></div>');
   const bk=brokers(f);const ctx=bk.length?`<div class="dctx"><div class="dct">Deal context · brokers on the transaction</div>${bk.map(g=>`<div class="dcr"><b>${esc(g.name)}</b> · ${esc(g.firm)} — ${esc(g.role)}${safeUrl(g.src)?` · <a class="srcl" href="${esc(g.src)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}</div>`).join('')}</div>`:'';
@@ -846,6 +904,30 @@ $('#impf').addEventListener('change',async e=>{const file=e.target.files[0];e.ta
 
 
 
+
+/* ---------- quick tour (first visit; reopen with "? Guide") ---------- */
+const TOUR=[
+ {h:'Untapped Post-Exit Liquidity',p:'Tap <b>Untapped Post-Exit</b> to isolate newly liquid founders with fresh capital and no CRE broker on record yet.',t:()=>$('#untap')},
+ {h:'Interactive SoCal Map + List',p:'<b>Map + List View</b> plots the capital across LA, OC, the Inland Empire and San Diego. Click a county to filter the deal list directly below the map.',t:()=>document.querySelector('.seg button[data-view="map"]')},
+ {h:'Active 1031 Windows & Deal Pedigree',p:'Amber badges flag buyers still inside their <b>45-day ID</b> or <b>180-day close</b> 1031 windows, counted from the reported closing date. <b>Closed via</b> shows which firm closed the deal and the side it represented.',t:()=>{const c=[...document.querySelectorAll('#feed .card')];return c.find(x=>x.querySelector('.x1031')&&x.querySelector('.cvia:not(.nocv)'))||c.find(x=>x.querySelector('.x1031'))||c[0]}},
+ {h:'Advisor Contacts & Deed Trace',p:'Click any card to open its profile: verified <b>Deal Advisor (M&amp;A / Legal)</b> firm lines where published, or step-by-step <b>County Recorder &amp; CA Secretary of State</b> instructions to trace the LLC behind a deal.',t:()=>{const c=[...document.querySelectorAll('#feed .card')];return c.find(x=>x.querySelector('a.call'))||c[0]}}];
+let TSTEP=-1,tourChecked=false;
+function tourSeen(){try{return localStorage.getItem('fo_radar_tour_seen')==='1'}catch(e){return false}}
+function tourPlace(){if(TSTEP<0)return;const el=TOUR[TSTEP].t(),sp=$('#tour-spot');if(!el||!el.offsetParent){sp.classList.remove('on');return}
+  const r=el.getBoundingClientRect(),pad=6;sp.style.left=(r.left-pad)+'px';sp.style.top=(r.top-pad)+'px';sp.style.width=(r.width+pad*2)+'px';sp.style.height=(r.height+pad*2)+'px';sp.classList.add('on')}
+function tourShow(i){TSTEP=i;const st=TOUR[i];$('#tour-n').textContent=i+1;$('#tour-k').textContent=`Step ${i+1} of ${TOUR.length}`;$('#tour-h').textContent=st.h;$('#tour-p').innerHTML=st.p;
+  [...$('#tour-dots').children].forEach((d,j)=>d.classList.toggle('on',j===i));
+  const last=i===TOUR.length-1,go=$('#tour-go');go.textContent=last?'Launch Tracker':'Next →';go.classList.toggle('launch',last);$('#tour-skip').hidden=last;
+  const el=st.t();if(el){const inHeader=!!el.closest('header');if(inHeader)scrollTo({top:0,behavior:'smooth'});else{const y=el.getBoundingClientRect().top+scrollY-(innerWidth<=640?90:110);scrollTo({top:Math.max(0,y),behavior:'smooth'})}}
+  tourPlace();[200,450,750,1100].forEach(t=>setTimeout(tourPlace,t));go.focus()}
+function tourOpen(){if(OPEN)closeDrawer();if(VIEW!=='feed')setView('feed');$('#tour-dim').hidden=false;$('#tour').classList.add('on');$('#tour').setAttribute('aria-hidden','false');tourShow(0)}
+function tourClose(){TSTEP=-1;try{localStorage.setItem('fo_radar_tour_seen','1')}catch(e){}$('#tour').classList.remove('on');$('#tour').setAttribute('aria-hidden','true');$('#tour-spot').classList.remove('on');$('#tour-dim').hidden=true;$('#guide').focus()}
+$('#tour-go').onclick=()=>{TSTEP>=TOUR.length-1?(tourClose(),scrollTo({top:0,behavior:'smooth'})):tourShow(TSTEP+1)};
+$('#tour-skip').onclick=tourClose;$('#tour-dim').onclick=tourClose;$('#guide').onclick=tourOpen;
+document.addEventListener('keydown',e=>{if(TSTEP<0)return;if(e.key==='Escape'){e.stopImmediatePropagation();tourClose()}else if(e.key==='ArrowRight'&&TSTEP<TOUR.length-1){e.preventDefault();tourShow(TSTEP+1)}else if(e.key==='ArrowLeft'&&TSTEP>0){e.preventDefault();tourShow(TSTEP-1)}},true);
+addEventListener('scroll',()=>{if(TSTEP>=0)tourPlace()},{passive:true});addEventListener('resize',()=>{if(TSTEP>=0)tourPlace()});
+function tourAuto(){if(tourChecked||!loaded)return;tourChecked=true;if(!tourSeen()&&ALL.length)setTimeout(()=>{if(TSTEP<0&&!OPEN)tourOpen()},700)}
+
 /* ---------- data (standalone: leads.json + leads added in this browser) ---------- */
 const LOCAL_KEY='manualLeads';
 function localLeads(){try{const o=JSON.parse(localStorage.getItem(LOCAL_KEY)||'{}');return o&&typeof o==='object'&&!Array.isArray(o)?o:{}}catch(e){return{}}}
@@ -857,8 +939,7 @@ db={doc:p=>({set:async v=>{const id=String(p).split('/').pop();const o=localLead
   const timer=setTimeout(()=>{if(!loaded)$('#feed').innerHTML='<div class="empty" style="margin-top:16px">Still loading. Check your connection or reload the page.</div>'},10000);
   try{const r=await fetch('leads.json',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();clearTimeout(timer);
     BASE=(Array.isArray(j.leads)?j.leads:[]).filter(f=>f&&typeof f.id==='string');
-    const lu=j.lastUpdated||j.updated;const d=lu?new Date(lu+'T12:00:00'):null;
-    if(d&&!isNaN(d))$('#upd').innerHTML='<span class="lub">Last Updated: '+d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+'</span>';
+    const lu=j.lastUpdated||j.updated;if(lu)$('#upd').innerHTML=stampHTML(/T/.test(lu)?lu:lu+'T12:00:00-08:00');
     publishLeads()}
   catch(e){clearTimeout(timer);$('#feed').innerHTML='<div class="empty" style="margin-top:16px">Could not load the lead data. Reload the page to try again.</div>'}
 })();

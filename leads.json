@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02",
+ "lastUpdated": "2026-12-03T00:15:40Z",
  "updated": "2026-12-02",
  "count": 45,
  "leads": [
@@ -28,8 +28,8 @@
    ],
    "formed": "Partial sale of MobileX, Aug 2026",
    "gatekeepers": [],
-   "headline": "Peter Adderton — ~$200M MobileX Control Sale",
-   "hook": "Fresh OC founder liquidity; no real estate activity yet",
+   "headline": "Peter Adderton — MobileX Control Sale (~$200M Value)",
+   "hook": "Sold control of MobileX to CONX; FCC approval was pending",
    "name": "Peter Adderton (MobileX)",
    "office": null,
    "people": "Peter Adderton, founder and CEO of MobileX",
@@ -68,7 +68,7 @@
    "trigger": "liquidity",
    "triggerDate": "2026-08-17",
    "wealth": "Sold control of MobileX to Charlie Ergen's CONX",
-   "whyLead": "MobileX founder sold control at about a $200M valuation in Aug 2026; new first-generation liquidity in Orange County.",
+   "whyLead": "MobileX founder agreed in Aug 2026 to sell a controlling stake to CONX at about a $200M valuation (FCC approval pending); his proceeds aren't public.",
    "id": "adderton-mobilex"
   },
   {
@@ -1545,6 +1545,7 @@
    "area": "OC",
    "assets": [],
    "buys": [],
+   "cashComponent": 200000000,
    "category": "family",
    "checkSize": "Undisclosed",
    "checks": {
@@ -1559,6 +1560,9 @@
    "creLink": "none",
    "eventDate": "2026-07-06",
    "eventSize": 876000000,
+   "flags": [
+    "The $200M is the deal's cash component; McCue's personal share is not public."
+   ],
    "formed": "Company sale announced Jul 2026; personal share not public",
    "gatekeepers": [
     {
@@ -1587,7 +1591,7 @@
     }
    ],
    "headline": "Matt McCue — $876M Dzyne Exit",
-   "hook": "Fresh OC liquidity, $200M cash; reach via Baird",
+   "hook": "Dzyne sold for $876M ($200M cash + stock); advisor Baird",
    "name": "Matt McCue (Dzyne founder)",
    "office": null,
    "people": "Matt McCue, co-founder and CEO of Dzyne Technologies",
@@ -1638,7 +1642,7 @@
    "trigger": "liquidity",
    "triggerDate": "2026-07-06",
    "wealth": "Sold Dzyne Technologies (Irvine drone maker) to Ondas",
-   "whyLead": "Sold Dzyne for $876M ($200M cash) in Jul 2026; new founder liquidity reachable through Baird.",
+   "whyLead": "Ondas agreed to buy Dzyne for $876M ($200M cash plus stock) in Jul 2026; McCue's personal share isn't public.",
    "id": "mccue-dzyne"
   },
   {
@@ -1852,8 +1856,8 @@
      "src": "https://www.goodwinlaw.com/en/news-and-events/news/2026/04/announcements-lifesciences-goodwin-advises-cathworks"
     }
    ],
-   "headline": "Ramin Mousavi — $585M CathWorks Exit",
-   "hook": "Post-exit founder now running NovoMed; reach via Goodwin",
+   "headline": "Ramin Mousavi — Up to $585M CathWorks Exit",
+   "hook": "Ex-CathWorks CEO now building NovoMed; advisor Goodwin",
    "name": "Ramin Mousavi (NovoMed Partners)",
    "office": null,
    "people": "Ramin Mousavi, former CathWorks CEO",
@@ -1904,7 +1908,7 @@
    "trigger": "liquidity",
    "triggerDate": "2026-04-24",
    "wealth": "Led CathWorks through its sale to Medtronic (up to $585M)",
-   "whyLead": "CathWorks CEO after a sale of up to $585M to Medtronic (Apr 2026); now runs NovoMed Partners.",
+   "whyLead": "Led CathWorks through its sale to Medtronic for up to $585M (Apr 2026); his personal proceeds aren't public. Now runs NovoMed Partners.",
    "id": "mousavi-novomed"
   },
   {
@@ -2111,7 +2115,7 @@
     }
    ],
    "headline": "Obagi Family — $1.5B ZO Skin Exit",
-   "hook": "New founder liquidity, no family office yet; reach via Mintz",
+   "hook": "Founders selling to Galderma; no family office yet; advisor Mintz",
    "hot": true,
    "name": "Obagi family",
    "office": null,
@@ -2157,7 +2161,7 @@
    "trigger": "liquidity",
    "triggerDate": "2026-10-14",
    "wealth": "Sold ZO Skin Health (Irvine skincare brand) to Galderma",
-   "whyLead": "ZO Skin Health founders are selling to Galderma for $1.5B (Oct 2026); new liquidity with no family office announced yet.",
+   "whyLead": "ZO Skin Health's founders agreed to sell the company to Galderma for $1.5B (Oct 2026); no family office has been announced yet.",
    "id": "obagi-family"
   },
   {
@@ -3048,8 +3052,8 @@
      "src": "https://www.lw.com/en/news/2026/02/latham-watkins-advises-odyssey-investment-partners-in-sale-of-champions-group-to-blackstone"
     }
    ],
-   "headline": "Leland Smith — ~$2.5B Champions Exit",
-   "hook": "Founder liquidity from Blackstone deal; reach via William Blair",
+   "headline": "Leland Smith — Champions Group Sold to Blackstone",
+   "hook": "Odyssey-owned company sold; founder's proceeds unconfirmed",
    "name": "Leland Smith (Champions Group founder)",
    "office": null,
    "people": "Leland Smith, founder of Champions Group",
@@ -3063,6 +3067,7 @@
    ],
    "principals": "Leland Smith (founder, Champions Group)",
    "principalsShort": "Leland Smith (founder, Champions Group)",
+   "proceedsUnconfirmed": true,
    "profile": "emerging",
    "signals": [
     {
@@ -3099,8 +3104,8 @@
    "teamSize": "Not public",
    "trigger": "liquidity",
    "triggerDate": "2026-02-17",
-   "wealth": "Founded Champions Group (HVAC, plumbing, electrical), now being bought by Blackstone",
-   "whyLead": "Founder of Champions Group, which Blackstone agreed to buy for about $2.5B in Feb 2026; potential founder liquidity.",
+   "wealth": "Founded Champions Group (HVAC, plumbing, electrical); Odyssey Investment Partners was the seller to Blackstone",
+   "whyLead": "Blackstone agreed in Feb 2026 to buy Champions Group (reported at about $2.5B) from Odyssey Investment Partners; founder Leland Smith's proceeds are not confirmed.",
    "id": "smith-champions"
   },
   {
