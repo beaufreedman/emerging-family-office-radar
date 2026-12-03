@@ -1,10 +1,10 @@
 {
- "lastUpdated": "2026-12-03T00:15:40Z",
+ "lastUpdated": "2026-12-03T00:35:00Z",
  "updated": "2026-12-02",
  "count": 45,
  "leads": [
   {
-   "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; Adderton keeps running the company.",
+   "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; an Aug 21 FCC transfer-of-control filing shows CONX taking 60.93% and Adderton keeping 19.42%. Adderton keeps running the company.",
    "added": "2026-11-17T12:00:00Z",
    "area": "OC",
    "assets": [],
@@ -24,7 +24,8 @@
    "eventDate": "2026-08-17",
    "eventSize": 200000000,
    "flags": [
-    "Partial sale; FCC approval was still pending as of the source date"
+    "Partial sale; requires FCC approval.",
+    "Valuation of about $200M was reported by the Wall Street Journal and not confirmed by the companies."
    ],
    "formed": "Partial sale of MobileX, Aug 2026",
    "gatekeepers": [],
@@ -50,6 +51,12 @@
      "kind": "exit",
      "src": "https://www.lightreading.com/5g/charlie-ergen-s-spac-scoops-up-mobilex",
      "text": "CONX is buying a controlling stake in MobileX at about a $200M value. Adderton will keep leading the company."
+    },
+    {
+     "date": "2026-08-24",
+     "kind": "filing",
+     "src": "https://www.lightreading.com/5g/fcc-filing-details-charlie-ergen-s-bid-for-mobilex",
+     "text": "FCC transfer-of-control filing (Aug 21): CONX Wireless Holdings to hold 60.93%, Adderton 19.42%, other shareholders 19.65%."
     }
    ],
    "sourceChecked": "2026-12-01",
@@ -59,9 +66,16 @@
      "pub": "Light Reading",
      "title": "Charlie Ergen's SPAC scoops up MobileX",
      "url": "https://www.lightreading.com/5g/charlie-ergen-s-spac-scoops-up-mobilex"
+    },
+    {
+     "date": "2026-08-24",
+     "pub": "Light Reading",
+     "title": "Charlie Ergen's bid for MobileX hits the FCC",
+     "url": "https://www.lightreading.com/5g/fcc-filing-details-charlie-ergen-s-bid-for-mobilex"
     }
    ],
    "stage": "money",
+   "stageTag": "$200M Valuation · Retained 19.4% Stake (Pending FCC)",
    "status": "Watch: smaller, partial sale",
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Not public",
@@ -888,6 +902,7 @@
     }
    ],
    "stage": "money",
+   "stageTag": "Closed Jul 2026 · Terms Undisclosed",
    "status": "Founder exit",
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Not public",
@@ -1262,7 +1277,7 @@
      "src": "https://www.cbre.com/press-releases/cbre-brokers-12-38-million-sale-of-fully-leased-office-portfolio"
     }
    ],
-   "headline": "La Palma 1031 Investor — $12.38M Office-Flex",
+   "headline": "La Palma 1031 Investor (24-26 Centerpointe) — $12.38M",
    "hook": "Yield-driven exchange buyer at a 7.6% cap",
    "name": "La Palma 1031 investor (24-26 Centerpointe)",
    "office": null,
@@ -1340,7 +1355,7 @@
      "src": "https://rebusinessonline.com/cbre-brokers-14-3m-sale-of-office-property-in-la-palma-california/"
     }
    ],
-   "headline": "La Palma Investor — $14.3M Office Buy",
+   "headline": "La Palma Investor (20 Centerpointe) — $14.3M",
    "hook": "Local private money buying North OC suburban office",
    "name": "La Palma private investor",
    "office": null,
@@ -1561,7 +1576,8 @@
    "eventDate": "2026-07-06",
    "eventSize": 876000000,
    "flags": [
-    "The $200M is the deal's cash component; McCue's personal share is not public."
+    "The $200M is the deal's cash component; McCue's personal share is not public.",
+    "Dzyne was a portfolio company of Dallas private equity firm Highlander Partners, its majority owner, which took most of its consideration in Ondas stock."
    ],
    "formed": "Company sale announced Jul 2026; personal share not public",
    "gatekeepers": [
@@ -1636,6 +1652,7 @@
     }
    ],
    "stage": "money",
+   "stageTag": "$876M Exit ($200M Deal Cash + Stock) · PE-Backed",
    "status": "No family office found yet",
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Not public",
@@ -1836,7 +1853,7 @@
    "confidence": "Medium",
    "contact": "Needs Lookup",
    "creLink": "none",
-   "eventDate": "2026-11-16",
+   "eventDate": "2026-04-20",
    "eventSize": 585000000,
    "flags": [
     "NovoMed Partners is a medtech company-building platform launched after the CathWorks exit; it is not described as a family office, and no real estate activity is reported"
@@ -1874,20 +1891,32 @@
    "profile": "postexit",
    "signals": [
     {
+     "date": "2026-04-20",
+     "kind": "exit",
+     "src": "https://news.medtronic.com/2026-04-20-Medtronic-completes-acquisition-of-CathWorks,-expanding-its-leadership-in-transforming-care-for-patients-with-cardiovascular-disease",
+     "text": "Medtronic completed its acquisition of CathWorks, valued at $585M plus potential undisclosed earn-outs; Ramin Mousavi was CathWorks' president and CEO."
+    },
+    {
      "date": "2026-11-16",
-     "kind": "setup",
+     "kind": "news",
      "src": "https://www.ocbj.com/oc-500/2026/oc500-2026-ramin-mousavi/",
      "text": "OC500 profile: he co-founded NovoMed Partners with three former CathWorks executives, three months after Medtronic's purchase of CathWorks (up to $585M) closed."
     },
     {
      "date": "2026-04-24",
-     "kind": "exit",
+     "kind": "news",
      "src": "https://www.goodwinlaw.com/en/news-and-events/news/2026/04/announcements-lifesciences-goodwin-advises-cathworks",
      "text": "Goodwin advised CathWorks on its acquisition by Medtronic, valued at $585 million with potential earn-outs; the team was led by Yasin Akbari."
     }
    ],
    "sourceChecked": "2026-12-01",
    "sources": [
+    {
+     "date": "2026-04-20",
+     "pub": "Medtronic",
+     "title": "Medtronic completes acquisition of CathWorks, expanding its leadership in transforming care for patients with cardiovascular disease",
+     "url": "https://news.medtronic.com/2026-04-20-Medtronic-completes-acquisition-of-CathWorks,-expanding-its-leadership-in-transforming-care-for-patients-with-cardiovascular-disease"
+    },
     {
      "date": "2026-11-16",
      "pub": "OC Business Journal",
@@ -1902,13 +1931,14 @@
     }
    ],
    "stage": "organizing",
+   "stageTag": "Closed Apr 20, 2026 · Up to $585M Exit",
    "status": "New investment firm",
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Co-founded with three former CathWorks executives",
    "trigger": "liquidity",
-   "triggerDate": "2026-04-24",
+   "triggerDate": "2026-04-20",
    "wealth": "Led CathWorks through its sale to Medtronic (up to $585M)",
-   "whyLead": "Led CathWorks through its sale to Medtronic for up to $585M (Apr 2026); his personal proceeds aren't public. Now runs NovoMed Partners.",
+   "whyLead": "Led CathWorks through its sale to Medtronic, valued at $585M plus potential earn-outs, which closed Apr 20, 2026; his personal proceeds aren't public. Now runs NovoMed Partners.",
    "id": "mousavi-novomed"
   },
   {
@@ -2080,7 +2110,7 @@
    "id": "nick-wilson-palm-springs"
   },
   {
-   "about": "Family of dermatologist Dr. Zein Obagi, co-owners of Irvine skincare brand ZO Skin Health, which Galderma agreed to buy for $1.5B in October 2026. No family office has been publicly announced yet.",
+   "about": "Family of dermatologist Dr. Zein Obagi, founder of Irvine skincare brand ZO Skin Health. Galderma agreed in October 2026 to buy ZO for $1.5B in cash from investors including Blackstone, which bought a majority stake in 2020, and the Obagi family; closing is expected in Q4 2026 or early 2027. No family office has been publicly announced.",
    "added": "2026-11-17T12:00:00Z",
    "area": "OC",
    "assets": [],
@@ -2099,6 +2129,10 @@
    "creLink": "none",
    "eventDate": "2026-10-14",
    "eventSize": 1500000000,
+   "flags": [
+    "Blackstone has held a majority stake since 2020; the Obagi family's remaining share and proceeds are not public.",
+    "Sale pending; expected to close in Q4 2026 or early 2027, subject to regulatory approvals."
+   ],
    "formed": "Company sale announced Oct 2026; no family office found yet",
    "gatekeepers": [
     {
@@ -2155,6 +2189,7 @@
     }
    ],
    "stage": "money",
+   "stageTag": "Pending Close (Q4 2026/Early 2027) · Minority Stake",
    "status": "No family office found yet",
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Not public",
@@ -3099,6 +3134,7 @@
     }
    ],
    "stage": "money",
+   "stageTag": "PE-Owned Sale · Founder Proceeds Unconfirmed",
    "status": "Watch: unclear if he still owns shares",
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Not public",
@@ -3169,6 +3205,7 @@
     }
    ],
    "stage": "money",
+   "stageTag": "Pending Close (Early 2027) · Terms Undisclosed",
    "status": "Family business sale pending",
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Not public",
@@ -3615,6 +3652,7 @@
    "added": "2026-11-25T20:00:00Z",
    "addedNew": true,
    "area": "SD",
+   "askingPrice": 16870000,
    "assets": [
     "industrial"
    ],
@@ -3637,6 +3675,7 @@
    "gatekeepers": [],
    "headline": "Wallach Family Office — $16.87M Industrial Listing",
    "hook": "SD family office selling; may need a 1031 replacement",
+   "listingStatus": "Active Listing",
    "name": "Wallach Family Office",
    "office": null,
    "people": "Principals not named in source",

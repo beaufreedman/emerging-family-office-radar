@@ -54,15 +54,17 @@ header.top{background:var(--h-bg);color:var(--h-ink);border-bottom:1px solid var
 .hd #upd{font-size:11.5px;color:#7c8aa0}
 .lub{display:inline-flex;align-items:center;gap:6px;margin-top:5px;border:1px solid #334155;background:rgba(15,23,42,.7);color:#cbd5e1;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:650;letter-spacing:.01em;font-style:normal;font-variant-numeric:tabular-nums}
 .lub::before{content:"";width:6px;height:6px;border-radius:50%;background:#34d399;box-shadow:0 0 6px #34d399}
-.untap{border:1px solid rgba(16,185,129,.5);background:transparent;color:#34d399;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
+.untap.sell{border-color:rgba(129,140,248,.6);color:#a5b4fc}.untap.sell::before{background:#818cf8;box-shadow:0 0 8px #818cf8}.untap.sell:hover{border-color:#818cf8;color:#c7d2fe}
+.untap.sell[aria-pressed="true"]{background:#4f46e5;border-color:#4f46e5;color:#fff;box-shadow:0 0 0 3px rgba(129,140,248,.25)}
+.untap{border:1px solid rgba(16,185,129,.6);background:transparent;color:#34d399;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
 .untap::before{content:"";width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 8px #34d399}
 .untap:hover{border-color:#10b981;color:#6ee7b7}
 .untap[aria-pressed="true"]{background:#059669;color:#fff;border-color:#059669;box-shadow:0 0 0 3px rgba(16,185,129,.25)}.untap[aria-pressed="true"]::before{background:#fff;box-shadow:none}
 .pill.p-ck{color:var(--ck-ink);background:var(--ck-bg);border-color:var(--ck-ln);font-variant-numeric:tabular-nums}
 .pill.p-ck.est{color:var(--mut);background:var(--panel);border-style:dashed}
-.cvia.nocv{color:var(--fresh)}.cvia.nocv.gray{color:var(--mut);font-weight:550}
+.cvia.nocv{color:var(--fresh)}.cvia.nocv.warn{color:var(--am)}.cvia.nocv.gray{color:var(--mut);font-weight:550}
 .rng{font-size:11px;font-weight:700;color:var(--am);letter-spacing:.02em;margin-bottom:-6px}
-.rng .rcb{color:var(--sl)}
+.rng .x1031{display:inline;padding:0;border:0;background:none;color:var(--sl);font-size:11px}
 .cvia .side{color:var(--mut);font-weight:600}
 .grow{flex:1;min-width:0}
 .hbtn{border:1px solid var(--h-ln);background:var(--h-ctl);color:var(--h-ink);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px;font-weight:550;white-space:nowrap}
@@ -273,6 +275,8 @@ aside.dr.open{transform:translate(-50%,-50%) scale(1);opacity:1;visibility:visib
 .kv{display:grid;grid-template-columns:120px 1fr;gap:6px 12px;font-size:13px}
 .kv dt{color:var(--mut)}
 .kv dd{margin:0;overflow-wrap:anywhere}
+.stg{margin:0 0 10px;font-size:13px;color:var(--fresh)}.stg.warn{color:var(--am)}
+abbr[title]{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
 .note{font-size:12.5px;color:var(--ink2);background:var(--am-bg);border-radius:8px;padding:8px 10px;margin-top:10px}
 .gcard{border:1px solid var(--line2);border-radius:10px;padding:12px 14px;margin-bottom:8px}
 .gcard .n{font-weight:650}
@@ -346,9 +350,11 @@ dialog::backdrop{background:var(--scrim)}
 .tour .skip:hover{color:var(--ink)}
 .tour .go{border:0;background:#0b1120;color:#fff;border-radius:9px;padding:9px 15px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
 .tour .go:hover{background:#1e293b}
+.tour .show{border:1px solid var(--line2);background:var(--panel);color:var(--ink);border-radius:9px;padding:8px 13px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}.tour .show:hover{border-color:#10b981;color:#047857}
 .tour .go.launch{background:#10b981;color:#022c22}
 .tour .go.launch:hover{background:#34d399}
-@media (max-width:640px){.hbtn.guide{padding:6px 11px}.hbtn.guide .gtx{display:none}.lub{white-space:nowrap;font-size:10.5px}.hd{gap:10px}
+@media (max-width:640px){.hbtn,.hctl select,.search input,.untap,.seg button,.call,.onmap,.nbtn,.x,.rail button,.tour .go,.tour .skip,.tour .show,.mreset,.clear,.pop button{min-height:40px}.more{display:inline-flex;align-items:center;min-height:40px}.mzc button{width:40px;height:40px}
+  .hbtn.guide{padding:6px 11px}.hbtn.guide .gtx{display:none}.lub{white-space:nowrap;font-size:10.5px}.hd{gap:10px}
   .tour{top:auto;bottom:16px;transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.tour-spot{transition:none}}
 </style>
@@ -360,7 +366,7 @@ dialog::backdrop{background:var(--scrim)}
       <div class="sub tagl">Real-time intelligence on newly liquid founders, 1031 exchangers, and private family capital targeting $5M–$30M+ SoCal commercial assets.</div>
       <div class="sub" id="upd"></div></div>
     <button class="hbtn guide" id="guide" type="button" title="Reopen the quick tour" aria-label="Open the quick tour guide">?<span class="gtx"> Guide</span></button>
-    <div class="menu"><button class="hbtn" id="mbtn" aria-haspopup="true" aria-expanded="false">Data ▾</button>
+    <div class="menu"><button class="hbtn" id="mbtn" data-tour="data-menu" aria-haspopup="true" aria-expanded="false">Data ▾</button>
       <div class="pop" id="mpop" role="menu">
         <button data-act="add" role="menuitem">Add a lead (this browser)</button>
         <button data-act="csv" role="menuitem">Export CSV</button>
@@ -379,14 +385,15 @@ dialog::backdrop{background:var(--scrim)}
     <select id="f-sub" aria-label="Submarket"><option value="">All submarkets</option><option value="LA">Los Angeles</option><option value="OC">Orange County</option><option value="IE">Inland Empire</option><option value="SD">San Diego</option><option value="VC">Ventura</option></select>
     <select id="f-asset" aria-label="Asset focus"><option value="">All asset types</option><option>Industrial</option><option>Medical Office</option><option>Office</option><option>Multi-Asset</option></select>
     <select id="f-route" aria-label="Access route"><option value="">All Access Routes</option><option value="direct">Direct Principal Line</option><option value="gatekeeper">M&amp;A / Legal Advisor</option><option value="trace">Deed / SOS Trace Needed</option></select>
-    <select id="f-sort" aria-label="Sort by"><option value="priority">Sort: Best Rated / Highest Priority</option><option value="newest">Sort: Newest Date</option><option value="size">Sort: Deal Size (High → Low)</option><option value="loc">Sort: Location (A–Z by Submarket)</option></select>
-    <button class="untap" id="untap" type="button" aria-pressed="false" title="Founders with fresh exit liquidity and no commercial real estate broker named in any source on file">Untapped Post-Exit</button>
+    <select id="f-sort" aria-label="Sort by"><option value="priority">Sort: Best Rated / Highest Priority</option><option value="newest">Sort: Newest Date</option><option value="size">Sort: Headline Deal Size (High → Low)</option><option value="loc">Sort: Location (A–Z by Submarket)</option></select>
+    <button class="untap sell" id="sellers" type="button" aria-pressed="false" title="Owners listing property for sale: when they sell, they become the next 1031 buyers">Active Sellers / Incoming 1031</button>
+    <button class="untap" id="untap" data-tour="untapped-filter" type="button" aria-pressed="false" title="Founders with fresh exit liquidity and no commercial real estate broker named in any source on file">Untapped Post-Exit</button>
     <button class="clear" id="clr" hidden>Clear</button>
   </div>
 </div></header>
 
 <main class="wrap">
-  <div class="count" id="cnt"></div>
+  <div class="count" id="cnt" data-tour="lead-count"></div>
   <div id="feed"><div class="loading">Loading leads…</div></div>
   <div id="mapv" hidden>
     <div class="mapwrap">
@@ -412,9 +419,9 @@ dialog::backdrop{background:var(--scrim)}
 <div class="tour-dim" id="tour-dim" hidden></div>
 <div class="tour-spot" id="tour-spot" aria-hidden="true"></div>
 <div class="tour" id="tour" role="dialog" aria-modal="true" aria-labelledby="tour-h" aria-hidden="true">
-  <div class="tk"><span class="tn" id="tour-n">1</span><span id="tour-k">Step 1 of 4</span></div>
+  <div class="tk"><span class="tn" id="tour-n">1</span><span id="tour-k">Step 1 of 5</span></div>
   <h3 id="tour-h"></h3><p id="tour-p"></p>
-  <div class="tf"><div class="dots" id="tour-dots"><i></i><i></i><i></i><i></i></div><button class="skip" id="tour-skip" type="button">Skip</button><button class="go" id="tour-go" type="button">Next →</button></div>
+  <div class="tf"><div class="dots" id="tour-dots"></div><button class="skip" id="tour-skip" type="button">Skip</button><button class="show" id="tour-show" type="button" hidden>Show me</button><button class="go" id="tour-go" type="button">Next →</button></div>
 </div>
 <aside class="dr" id="dr" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dr-t">
   <div class="mnav"><button class="nbtn" id="dr-prev" type="button" aria-label="Previous lead">← Previous</button><button class="nbtn" id="dr-next" type="button" aria-label="Next lead">Next →</button><span class="npos" id="dr-pos"></span><span class="sp"></span><span class="kbd" title="Press Esc to close">Esc</span><button class="x" id="dr-x" aria-label="Close">✕</button></div>
@@ -479,6 +486,9 @@ function primarySrc(f){const s=(f.sources||[])[0];if(s&&safeUrl(s.url))return{ur
 /* "Last Updated: Dec 2, 2026 · 3:07 PM PT" from an ISO timestamp */
 function stampHTML(iso,label){const d=new Date(iso);if(isNaN(d))return'';const tz={timeZone:'America/Los_Angeles'};
   return`<span class="lub" title="${esc(d.toISOString())}">${label||'Last Updated'}: ${d.toLocaleDateString('en-US',{...tz,month:'short',day:'numeric',year:'numeric'})} · ${d.toLocaleTimeString('en-US',{...tz,hour:'numeric',minute:'2-digit'})} PT</span>`}
+/* plain-English hover definitions for industry shorthand (input must already be escaped) */
+const JARGON=[[/\bMOB\b/g,'Medical Office Building'],[/\bSOS\b/g,'California Secretary of State (business filings database)'],[/\bHNW\b/g,'High-Net-Worth'],[/\bPE\b/g,'Private Equity'],[/\bLLC\b/g,'Limited Liability Company, often a holding entity'],[/\bCRE\b/g,'Commercial Real Estate'],[/\bFCC\b/g,'Federal Communications Commission'],[/M&amp;A/g,'Mergers &amp; Acquisitions'],[/\b1031\b/g,'1031 exchange: a tax-deferred swap of one investment property for another']];
+function jargon(h){return JARGON.reduce((t,[re,d])=>t.replace(re,m=>`<abbr title="${d}">${m}</abbr>`),String(h))}
 function why(f){if(f.whyLead)return f.whyLead;const a='';return`${trig(f)} · ${size(f)} · ${fmtDate(f)}${a?'. '+a:''}`}
 function bucket(f){const now=Date.now(),d=tdate(f),added=f.added?Date.parse(f.added):0;
   if((f.addedNew&&added&&now-added<=7*DAY&&(!d||now-d<=45*DAY))||(d&&now-d<=7*DAY))return'new';
@@ -494,10 +504,12 @@ function routeBlock(f){const r=route(f);
   const g=(f.gatekeepers||[])[0];
   return`<div class="rt">Ownership trace</div><div class="sm">County deed → CA bizfile${g?' · or ask '+esc(g.firm):''}</div>`}
 
-let UNTAP=false;
+let UNTAP=false,SELL=false;
+function activeSeller(f){return f.trigger==='disposition'&&!isLegacy(f)}
 function untapped(f){return f.trigger==='liquidity'&&!isLegacy(f)&&!brokers(f).length}
 function matches(f,ignoreSub){
   if(UNTAP&&!untapped(f))return false;
+  if(SELL&&!activeSeller(f))return false;
   const q=$('#q').value.trim().toLowerCase(),sub=$('#f-sub').value,as=$('#f-asset').value,rt=$('#f-route').value;
   if(!ignoreSub&&sub&&f.area!==sub)return false;
   if(as&&assetFocus(f)!==as)return false;
@@ -533,14 +545,8 @@ function logoHTML(name,fallbackLabel,k,small){const b=brandOf(name);const cls=`l
   const t=fallbackLabel==='1031'?'1031':mono(fallbackLabel||name);return`<span class="${cls}" aria-hidden="true">${badgeSVG(t,null,'#ffffff',KC[k]||KC.sl)}</span>`}
 function entityLogo(f,small){const k=kind(f);if(logoOf(f.name)||brandOf(f.name))return logoHTML(f.name,(f.headline||f.name).split('—')[0],k,small);
   return logoHTML('',is1031(f)?'1031':(f.headline||f.name).split('—')[0],k,small)}
-function x1031(f,short){if(!is1031(f))return'';const d=tdate(f);if(!d)return'';const n=Math.max(0,Math.floor((Date.now()-d)/DAY));
-  const tip='Counted from the reported closing date. The exchanger\'s real 45/180-day deadlines run from their earlier sale, which is not public.';
-  if(short){const t=n<=45?`${45-n}d to ID`:n<=180?`${180-n}d to close`:'past 180d';const full=n<=45?`Day ${n} · ${45-n} days left in the 45-day ID window`:n<=180?`Day ${n} · ${180-n} days left in the 180-day close window`:`Day ${n} · past the 180-day close window`;
-    if(n>180)return'';
-    return`<span class="x1031 amb" title="1031 ${full}. ${tip}">1031 · ${t}</span>`}
-  if(n<=45)return`<span class="x1031 amb" title="${tip}">1031 · Day ${n} · ${45-n}d left in 45-Day ID Window</span>`;
-  if(n<=180)return`<span class="x1031 amb" title="${tip}">1031 · Day ${n} · ${180-n}d left in 180-Day Close Window</span>`;
-  return`<span class="x1031 done" title="${tip}">Recent Buyer (Closed 1031) · bought ${n} days ago</span>`}
+function x1031(f){if(!is1031(f)||f.trigger!=='acquisition')return'';const d=tdate(f);if(!d)return'';
+  return`<span class="x1031 done" title="This purchase is the buyer's replacement property, so it completed their 1031 exchange; no exchange window is open.">Closed 1031 Buy · ${d.toLocaleDateString('en-US',{month:'short',year:'numeric'})}</span>`}
 function firstName(g){if(!g)return'there';const n=String(g.name||'').trim();if(!n||n===g.firm||/[&\/]/.test(n)||n.split(/\s+/).length<2)return'there';return n.split(/\s+/)[0]}
 function scripts(f){const r=route(f),c=contactOf(f),gs=advisors(f);const g=gs.find(gkPhone);
   const act=((f.headline||'').split('—')[1]||trig(f)).trim().replace(/\b(Acquisition|Buy|Exit|Industrial|Office|Office-Flex|Park|Sale|Listing|Control|Business|Class|Industrial Trio|MOB|Medical|Buyer|Benchmark)\b/g,w=>w==='MOB'?w:w.toLowerCase());const ent=(f.headline||f.name).split('—')[0].trim();
@@ -577,40 +583,42 @@ const cvShort=c=>(c.ppl.length?(c.ppl.length>2?c.ppl[0]+' +'+(c.ppl.length-1):c.
 const cvSide=c=>c.side?` <span class="side">(${c.side})</span>`:'';
 function checkTag(f){const cs=String(f.checkSize||'');if(cs&&!/undisclosed|not public|needs/i.test(cs))return`<span class="pill p-ck" title="Check size stated in the source">Check: ${esc(cs)}</span>`;
   if(f.trigger==='acquisition')return size(f)!=='Undisclosed'?`<span class="pill p-ck" title="Reported transaction price">Deal Size: ${esc(size(f))}</span>`:'<span class="pill p-ck est" title="The source does not disclose the price">Price Undisclosed</span>';
+  if(f.askingPrice)return`<span class="pill p-ck" title="Asking price as reported ${esc(fmtDate(f))}">Asking Price: ${esc(money(f.askingPrice))}${f.listingStatus?' · '+esc(f.listingStatus):''}</span>`;
   if(f.trigger==='liquidity')return f.proceedsUnconfirmed?'<span class="pill p-ck est" title="The source does not confirm that this person received sale proceeds">Proceeds Unconfirmed</span>':'<span class="pill p-ck" title="Company sale or recapitalization; the person\'s own proceeds are not public unless stated in the profile">Liquidity Event</span>';
   return'<span class="pill p-ck est" title="The source does not state a check size">Check: Undisclosed</span>'}
 /* core range is $5M–$30M; acquisitions outside it get a quiet note */
-function closed1031(f){if(!is1031(f))return false;const d=tdate(f);return!!d&&(Date.now()-d)/DAY>180}
 function rangeNote(f){if(f.trigger!=='acquisition')return'';const n=dealNum(f);if(!n)return'';return n>30e6?'Above Core Range':n<5e6?'Below Core Range':''}
 function cardHTML(f){
   const af=assetFocus(f),k=kind(f),c=contactOf(f),cv=closedVia(f);
   const call=c?(c.firm?`<a class="call adv" href="${tel(c.phone)}" ${stop} title="${esc('Deal Advisor (M&A / Legal): '+c.name+' · '+c.firm+' — firm/office line, not a direct line to the principal')}">${logoHTML(c.logoKey||c.firm||'',null,'sl','xs')}<span class="cl">Deal Advisor</span><span class="cn">${esc(String(c.firm).replace(/\s*\(.*?\)\s*/g,' ').trim())}</span>${esc(c.phone)}</a>`
       :`<a class="call" href="${tel(c.phone)}" ${stop} title="${esc('Direct office line: '+c.name)}">${logoHTML(c.logoKey||'',null,'sl','xs')}<span class="cl">Direct</span><span class="cn">${esc(c.name)}</span>${esc(c.phone)}</a>`)
-    :`<button class="call trace" data-trace="1" type="button">Via County Deed / SOS Trace</button>`;
+    :`<button class="call trace" data-trace="1" type="button" title="Look up the owner in county deed records and the California Secretary of State (SOS) business database">Via County Deed / <abbr title="California Secretary of State">SOS</abbr> Trace</button>`;
   return`<article class="card ${k}" tabindex="0" role="button" data-id="${esc(f.id)}" aria-label="${esc(f.headline||f.name)}: more details">
-  <div class="ctop">${entityLogo(f)}<div class="c-main"><div class="nm">${isNew(f)&&SORT!=='newest'?'<span class="newb">NEW</span>':''}${esc(f.headline||f.name)}</div><div class="hook">${esc(f.hook||why(f))}</div></div></div>
-  <div class="cmeta">${checkTag(f)}<span class="pill p-sl" title="${esc(AREA[f.area]||f.area||'')}"><span class="lgn">${esc(AREA[f.area]||f.area||'')}</span><span class="sht">${esc(f.area||'')}</span></span>${af?`<span class="pill ${k==='em'?'p-em':'p-in'}">${esc(af)}</span>`:`<span class="pill ${k==='em'?'p-em':'p-in'}">${esc(trig(f))}</span>`}${x1031(f,1)}</div>
-  ${(()=>{const n=[];const rn=rangeNote(f);if(rn)n.push(`<span title="Core range is $5M–$30M">${rn}</span>`);if(closed1031(f))n.push('<span class="rcb" title="Bought in a 1031 exchange more than 180 days ago; both exchange windows have passed">Recent Buyer (Closed 1031)</span>');return n.length?`<div class="rng">${n.join(' · ')}</div>`:''})()}
-  ${cv.length?`<div class="cvia" title="${esc(cv.map(c=>(c.ppl.join(', ')||'')+(c.ppl.length?' — ':'')+c.firm+(c.side?' ('+c.side+')':'')).join(' · '))}">Closed via ${cv.map(c=>'<b>'+esc(cvShort(c))+'</b>'+cvSide(c)).join(' · ')}</div>`:f.trigger==='liquidity'&&!isLegacy(f)?'<div class="cvia nocv">Fresh Post-Exit Liquidity · No CRE Rep on Record</div>':'<div class="cvia nocv gray">No closing brokerage named in source</div>'}
+  <div class="ctop">${entityLogo(f)}<div class="c-main"><div class="nm">${isNew(f)&&SORT!=='newest'?'<span class="newb">NEW</span>':''}${jargon(esc(f.headline||f.name))}</div><div class="hook">${jargon(esc(f.hook||why(f)))}</div></div></div>
+  <div class="cmeta">${checkTag(f)}<span class="pill p-sl" title="${esc(AREA[f.area]||f.area||'')}"><span class="lgn">${esc(AREA[f.area]||f.area||'')}</span><span class="sht">${esc(f.area||'')}</span></span>${af?`<span class="pill ${k==='em'?'p-em':'p-in'}">${esc(af)}</span>`:`<span class="pill ${k==='em'?'p-em':'p-in'}">${esc(trig(f))}</span>`}</div>
+  ${(()=>{const n=[];const rn=rangeNote(f);if(rn)n.push(`<span title="Core range is $5M–$30M">${rn}</span>`);if(x1031(f))n.push(x1031(f));return n.length?`<div class="rng">${n.join(' · ')}</div>`:''})()}
+  ${cv.length?`<div class="cvia" title="${esc(cv.map(c=>(c.ppl.join(', ')||'')+(c.ppl.length?' — ':'')+c.firm+(c.side?' ('+c.side+')':'')).join(' · '))}">Closed via ${cv.map(c=>'<b>'+esc(cvShort(c))+'</b>'+cvSide(c)).join(' · ')}</div>`:f.stageTag?`<div class="cvia nocv ${/pending|unconfirmed/i.test(f.stageTag)?'warn':''}" title="${esc(f.stageTag)}">${jargon(esc(f.stageTag))}${untapped(f)?' · No CRE rep on record':''}</div>`:f.trigger==='liquidity'&&!isLegacy(f)?'<div class="cvia nocv">Founder Exit · No CRE Rep on Record</div>':'<div class="cvia nocv gray">No closing brokerage named in source</div>'}
   <div class="cfoot">${call}<span class="sp"></span><span class="more">More Details →</span></div>
   </article>`}
 
 /* ---------- sorting ---------- */
 const byDate=(a,b)=>(tdate(b)||0)-(tdate(a)||0);
-function dealNum(f){if(f.trigger==='liquidity'){if(+f.cashComponent>0)return +f.cashComponent;if(f.proceedsUnconfirmed)return 0}const n=+f.eventSize;if(n>0)return n;const p=+((f.buys||[]).find(b=>b.price)||{}).price;return p>0?p:0}
+function dealNum(f){const n=+f.eventSize;if(n>0)return n;if(+f.askingPrice>0)return +f.askingPrice;const p=+((f.buys||[]).find(b=>b.price)||{}).price;return p>0?p:0}
 function ageDays(f){const d=tdate(f);return d?Math.floor((Date.now()-d)/DAY):1e9}
 /* priority: untapped post-exit founders, live 1031 windows, then leads with a direct or advisor line */
-function score(f){let s=0;if(untapped(f))s+=100;if(is1031(f)){const n=ageDays(f);if(n<=45)s+=80;else if(n<=180)s+=35}const r=route(f);if(r==='direct')s+=30;else if(r==='gatekeeper')s+=25;if(isNew(f))s+=10;if(+f.cashComponent>0)s+=15;if(f.proceedsUnconfirmed)s-=60;return s}
+function score(f){let s=0;if(untapped(f))s+=100;if(activeSeller(f))s+=80;const r=route(f);if(r==='direct')s+=30;else if(r==='gatekeeper')s+=25;if(isNew(f))s+=10;if(+f.cashComponent>0)s+=15;if(f.proceedsUnconfirmed)s-=60;return s}
 const SORTS={priority:(a,b)=>score(b)-score(a)||byDate(a,b),newest:byDate,size:(a,b)=>dealNum(b)-dealNum(a)||byDate(a,b),
   loc:(a,b)=>(AREA[a.area]||'~').localeCompare(AREA[b.area]||'~')||String(a.city||'').localeCompare(String(b.city||''))||byDate(a,b)};
-const SORT_LABEL={priority:'Highest Priority First',size:'Largest Deals First'};
+const SORT_LABEL={priority:'Highest Priority First',size:'Largest Headline Deal Size First'};
 let SORT='priority';try{const v=localStorage.getItem('sort');if(SORTS[v])SORT=v}catch(e){}
 function emerging(){return ALL.filter(f=>!isLegacy(f)&&inWindow(f))}
 function render(){
   const em=emerging(),lg=ALL.filter(isLegacy);
   $('#n-lg').textContent='('+lg.length+')';
-  const filtered=UNTAP||$('#q').value||$('#f-sub').value||$('#f-asset').value||$('#f-route').value;
-  {const u=$('#untap');u.textContent=`Untapped Post-Exit (${em.filter(untapped).length})`;u.setAttribute('aria-pressed',UNTAP)}
+  const filtered=UNTAP||SELL||$('#q').value||$('#f-sub').value||$('#f-asset').value||$('#f-route').value;
+  {const u=$('#untap');u.textContent=`Untapped Post-Exit (${em.filter(untapped).length})`;u.setAttribute('aria-pressed',UNTAP);const sl=$('#sellers');sl.textContent=`Active Sellers / Incoming 1031 (${em.filter(activeSeller).length})`;sl.setAttribute('aria-pressed',SELL)}
+  {const vc=em.some(f=>f.area==='VC'),sel=$('#f-sub'),o=sel.querySelector('option[value="VC"]');
+   if(!vc&&o&&sel.value!=='VC')o.remove();else if(vc&&!o){const n=document.createElement('option');n.value='VC';n.textContent='Ventura';sel.appendChild(n)}}
   $('#clr').hidden=!filtered;
   $('#feed').hidden=VIEW==='map';$('#mapv').hidden=VIEW!=='map';
   const base=VIEW==='legacy'?lg:em,list=base.filter(f=>matches(f)).sort(SORTS[SORT]||byDate);
@@ -623,7 +631,7 @@ function render(){
   if(VIEW==='legacy'){feed.innerHTML=`<section class="grp"><div class="gh" style="flex-direction:column;align-items:flex-start;gap:4px"><h2>Legacy Benchmarks</h2><span class="c" style="font-size:13px;color:var(--ink2)">Established multi-generational SoCal family offices tracked as institutional market benchmarks—separated from newly liquid emerging capital.</span></div><div class="grid">${list.map(cardHTML).join('')}</div></section>`;return}
   const grid=rows=>`<div class="grid">${rows.map(cardHTML).join('')}</div>`;
   if(SORT==='loc'){const areas=[...new Set(list.map(f=>f.area))];feed.innerHTML=areas.map(a=>{const rows=list.filter(f=>f.area===a);return`<section class="grp"><div class="gh"><h2>${esc(AREA[a]||'Other')}</h2><span class="c">${rows.length} lead${rows.length===1?'':'s'}</span></div>${grid(rows)}</section>`}).join('');return}
-  if(SORT!=='newest'){feed.innerHTML=`<section class="grp"><div class="gh"><h2>${SORT_LABEL[SORT]}</h2><span class="c">${list.length} lead${list.length===1?'':'s'}${SORT==='priority'?' · untapped founders, live 1031 windows and direct or advisor lines rank first':''}</span></div>${grid(list)}</section>`;return}
+  if(SORT!=='newest'){feed.innerHTML=`<section class="grp"><div class="gh"><h2>${SORT_LABEL[SORT]}</h2><span class="c">${list.length} lead${list.length===1?'':'s'}${SORT==='priority'?' · untapped founders, active sellers and direct or advisor lines rank first':''}</span></div>${grid(list)}</section>`;return}
   const G=[['new','New This Week',1,'Added in the last 7 days'],['30','Last 30 Days',0,'Trigger in the last 30 days'],['18','Last 18 Months',0,'Earlier triggers still in window']];
   feed.innerHTML=G.map(([k,t,dot,cap])=>{const rows=list.filter(f=>bucket(f)===k);if(!rows.length)return'';
     return`<section class="grp"><div class="gh">${dot?'<span class="dot"></span>':''}<h2>${t}</h2><span class="c">${rows.length} · ${cap}</span></div>${rows.length?`<div class="grid">${rows.map(cardHTML).join('')}</div>`:`<div class="empty">${k==='new'?'Nothing new this week yet. The weekday 6:30 AM scan adds new verified deals here.':'None in this window.'}</div>`}</section>`}).join('')}
@@ -779,7 +787,7 @@ function renderMap(list){buildMap();renderMapList(list);
   setVB(vb,mapShown);mapShown=true;
   /* rail */
   const em=emerging().filter(f=>matches(f,true));const cnt=a=>em.filter(f=>!a||f.area===a).length;const max=Math.max(1,...['LA','OC','IE','SD','VC'].map(cnt));
-  $('#rail').innerHTML='<h3>Submarkets</h3>'+[['','All submarkets'],...Object.entries(AREA)].map(([a,t])=>`<button data-area="${a}" aria-pressed="${sub===a}"${a&&!cnt(a)&&sub!==a?' disabled style="opacity:.45;cursor:default"':''}>${t}<span class="rn">${cnt(a)}</span></button>${a?`<div class="bar" style="width:calc(${(cnt(a)/max*100).toFixed(0)}% - 20px)"></div>`:''}`).join('')+
+  $('#rail').innerHTML='<h3>Submarkets</h3>'+[['','All submarkets'],...Object.entries(AREA).filter(([a])=>cnt(a)||sub===a)].map(([a,t])=>`<button data-area="${a}" aria-pressed="${sub===a}"${a&&!cnt(a)&&sub!==a?' disabled style="opacity:.45;cursor:default"':''}>${t}<span class="rn">${cnt(a)}</span></button>${a?`<div class="bar" style="width:calc(${(cnt(a)/max*100).toFixed(0)}% - 20px)"></div>`:''}`).join('')+
    `<div class="legend"><span><i class="ld" style="background:var(--pin-em);box-shadow:0 0 6px var(--pin-em)"></i>Founder exit / family office</span><span><i class="ld" style="background:var(--pin-in);box-shadow:0 0 6px var(--pin-in)"></i>1031 / property acquisition</span><span><i class="ld" style="border:2px dashed #94a3b8"></i>Dashed = approximate location</span><span><i class="ld" style="background:#1e293b;border:2px solid #a5b4fc"></i>Group bubble, click to zoom (or Split All Pins)</span><span><i class="ld" style="border:2px solid #34d399;background:none"></i>Pulsing = new this week</span><span style="color:#64748b">${items.length} of ${list.length} leads have a map location</span></div>`;
   if(FOCUS){const g=document.querySelector(`#pins .pin[data-id="${CSS.escape(FOCUS)}"]`);if(g){setTimeout(()=>{const g2=document.querySelector(`#pins .pin[data-id="${CSS.escape(FOCUS||'')}"]`);if(!g2)return;if($('#canvas').offsetWidth<520){const f=ALL.find(x=>x.id===FOCUS);f&&toast(placeOf(f))}else showTip(g2)},520)}}
 }
@@ -822,8 +830,8 @@ function openDrawer(id,toTrace,keepNav){const f=ALL.find(x=>x.id===id);if(!f)ret
   [...(f.signals||[]),...(f.buys||[])].forEach(s=>{if(safeUrl(s.src)&&!seen.has(s.src)){seen.add(s.src);cites.push({t:host(s.src),m:s.date||'',u:s.src})}});
   const buys=(f.buys||[]).map(b=>`<div>${esc(b.what)}${b.where?' · '+esc(b.where):''}${b.price?' · <b>'+esc(money(b.price))+'</b>':''}</div>`).join('');
   $('#dr-b').innerHTML=`
-  <div class="sec"><h4><b>A</b>Trigger &amp; wealth origin</h4><p class="lead">${esc(why(f))}</p>${x1031(f)?`<p style="margin:-4px 0 10px">${x1031(f)}<br><span style="font-size:11.5px;color:var(--mut)">Counted from the reported closing date; the exchanger's actual 45/180-day deadlines run from their earlier sale, which isn't public.</span></p>`:''}${f.localTie?`<p class="tie"><b>Warm / Local Tie:</b> ${esc(f.localTie)}${safeUrl(f.localTieSrc)?` · <a class="srcl" href="${esc(f.localTieSrc)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}</p>`:''}<p>${esc(f.about||'')}</p>
-    <dl class="kv"><dt>Trigger</dt><dd>${esc(trig(f))} · ${fmtDate(f)}</dd><dt>Deal size</dt><dd>${esc(size(f))}</dd>
+  <div class="sec"><h4><b>A</b>Trigger &amp; wealth origin</h4><p class="lead">${esc(why(f))}</p>${f.stageTag?`<p class="stg ${/pending|unconfirmed/i.test(f.stageTag)?'warn':''}"><b>Status:</b> ${jargon(esc(f.stageTag))}</p>`:''}${x1031(f)?`<p style="margin:-4px 0 10px">${x1031(f)}<br><span style="font-size:11.5px;color:var(--mut)">Buying the property completed this buyer's 1031 exchange, so no exchange window is open. Active sellers are where new 1031 money comes from.</span></p>`:''}${f.localTie?`<p class="tie"><b>Warm / Local Tie:</b> ${esc(f.localTie)}${safeUrl(f.localTieSrc)?` · <a class="srcl" href="${esc(f.localTieSrc)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}</p>`:''}<p>${esc(f.about||'')}</p>
+    <dl class="kv"><dt>Trigger</dt><dd>${esc(trig(f))} · ${fmtDate(f)}</dd>${f.askingPrice?`<dt>Asking price</dt><dd>${esc(money(f.askingPrice))}${f.listingStatus?' · '+esc(f.listingStatus):''} <span style="color:var(--mut)">(as reported ${fmtDate(f)})</span></dd>`:`<dt>Deal size</dt><dd>${esc(size(f))}</dd>`}
     <dt>Wealth origin</dt><dd>${esc(f.wealth||'Not public')}</dd><dt>Principals</dt><dd>${esc(f.principals&&f.principals!=='Not named in source'?f.principals:(f.principalsShort||'Needs Lookup'))}</dd>
     ${buys?`<dt>Property</dt><dd>${buys}</dd>`:''}<dt>Strategy</dt><dd>${esc(f.strategy||'Not public')}</dd><dt>Check size</dt><dd>${esc(f.checkSize||'Undisclosed')}</dd></dl>
     ${(f.flags||[]).length?`<div class="note">${f.flags.map(esc).join(' ')}</div>`:''}</div>
@@ -834,7 +842,7 @@ function openDrawer(id,toTrace,keepNav){const f=ALL.find(x=>x.id===id);if(!f)ret
   const wasOpen=$('#dr').classList.contains('open');$('#dr').classList.add('open');$('#scrim').classList.add('open');$('#dr').setAttribute('aria-hidden','false');if(!wasOpen)$('#dr-x').focus();
   $('#dr-b').scrollTop=0;if(toTrace){const t=$('#trace');t&&setTimeout(()=>t.scrollIntoView({block:'start',behavior:'smooth'}),60)}}
 function closeDrawer(){$('#dr').classList.remove('open');$('#scrim').classList.remove('open');$('#dr').setAttribute('aria-hidden','true');
-  const sel=OPEN&&CSS.escape(OPEN);const el=sel&&[...document.querySelectorAll(`.card[data-id="${sel}"],.pin[data-id="${sel}"]`)].find(x=>x.offsetParent);OPEN=null;el&&el.focus()}
+  const sel=OPEN&&CSS.escape(OPEN);const el=sel&&[...document.querySelectorAll(`.card[data-id="${sel}"],.pin[data-id="${sel}"]`)].find(x=>x.offsetParent);OPEN=null;el&&el.focus();if(typeof tourResumeAfterDrawer==='function')tourResumeAfterDrawer()}
 $('#dr-x').onclick=closeDrawer;$('#scrim').onclick=closeDrawer;
 document.addEventListener('keydown',e=>{if(!OPEN)return;if(e.key==='Escape')closeDrawer();
   else if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&!(e.target&&e.target.closest&&e.target.closest('input,select,textarea'))){e.preventDefault();navGo(e.key==='ArrowRight'?1:-1)}});
@@ -859,8 +867,9 @@ $('#feed').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.t
 /* ---------- filters & views ---------- */
 ['#q','#f-sub','#f-asset','#f-route'].forEach(s=>$(s).addEventListener('input',render));
 $('#f-sort').value=SORT;$('#f-sort').addEventListener('input',()=>{SORT=$('#f-sort').value;try{localStorage.setItem('sort',SORT)}catch(e){};render()});
-$('#untap').onclick=()=>{UNTAP=!UNTAP;if(typeof ZOOM!=='undefined'){ZOOM=null;MVB=null;FOCUS=null}if(UNTAP&&VIEW==='legacy')setView('feed');else render()};
-$('#clr').onclick=()=>{UNTAP=false;$('#q').value='';['#f-sub','#f-asset','#f-route'].forEach(s=>$(s).value='');render()};
+$('#sellers').onclick=()=>{SELL=!SELL;if(SELL)UNTAP=false;if(typeof ZOOM!=='undefined'){ZOOM=null;MVB=null;FOCUS=null}if(SELL&&VIEW==='legacy')setView('feed');else render()};
+$('#untap').onclick=()=>{UNTAP=!UNTAP;if(UNTAP)SELL=false;if(typeof ZOOM!=='undefined'){ZOOM=null;MVB=null;FOCUS=null}if(UNTAP&&VIEW==='legacy')setView('feed');else render()};
+$('#clr').onclick=()=>{UNTAP=false;SELL=false;$('#q').value='';['#f-sub','#f-asset','#f-route'].forEach(s=>$(s).value='');render()};
 function setView(v){if(v!=='map'){mapShown=false;ZOOM=null;MVB=null;FOCUS=null}VIEW=v;document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));try{localStorage.setItem('view',v)}catch(e){};hideTip();render()}
 document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>setView(b.dataset.view));
 try{const v=localStorage.getItem('view');if(['feed','map','legacy'].includes(v))setView(v)}catch(e){}
@@ -905,27 +914,43 @@ $('#impf').addEventListener('change',async e=>{const file=e.target.files[0];e.ta
 
 
 
-/* ---------- quick tour (first visit; reopen with "? Guide") ---------- */
+/* ---------- workflow guide (first visit; reopen with "?" / Guide) ---------- */
+const feedCards=()=>[...document.querySelectorAll('#feed .card')].filter(c=>c.offsetParent);
+function tagAnchor(name,el){document.querySelectorAll(`[data-tour="${name}"]`).forEach(x=>{if(x!==el&&!x.matches('#cnt,#untap,#mbtn'))x.removeAttribute('data-tour')});if(el)el.setAttribute('data-tour',name);return el}
 const TOUR=[
- {h:'Untapped Post-Exit Liquidity',p:'Tap <b>Untapped Post-Exit</b> to isolate newly liquid founders with fresh capital and no CRE broker on record yet.',t:()=>$('#untap')},
- {h:'Interactive SoCal Map + List',p:'<b>Map + List View</b> plots the capital across LA, OC, the Inland Empire and San Diego. Click a county to filter the deal list directly below the map.',t:()=>document.querySelector('.seg button[data-view="map"]')},
- {h:'Active 1031 Windows & Deal Pedigree',p:'Amber badges flag buyers still inside their <b>45-day ID</b> or <b>180-day close</b> 1031 windows, counted from the reported closing date. <b>Closed via</b> shows which firm closed the deal and the side it represented.',t:()=>{const c=[...document.querySelectorAll('#feed .card')];return c.find(x=>x.querySelector('.x1031')&&x.querySelector('.cvia:not(.nocv)'))||c.find(x=>x.querySelector('.x1031'))||c[0]}},
- {h:'Advisor Contacts & Deed Trace',p:'Click any card to open its profile: verified <b>Deal Advisor (M&amp;A / Legal)</b> firm lines where published, or step-by-step <b>County Recorder &amp; CA Secretary of State</b> instructions to trace the LLC behind a deal.',t:()=>{const c=[...document.querySelectorAll('#feed .card')];return c.find(x=>x.querySelector('a.call'))||c[0]}}];
-let TSTEP=-1,tourChecked=false;
+ {key:'lead-count',h:'Who’s on this list',p:'Three kinds of private buyers for $5M–$30M SoCal commercial property: founders who just sold a company, investors doing 1031 exchanges, and family offices. Every lead links to the news article or deal record it came from.',t:()=>document.querySelector('[data-tour="lead-count"]')},
+ {key:'untapped-filter',h:'Start with the strongest leads',p:'These founders sold a company and have no commercial real estate broker on record yet. Check the status tag before you reach out. ‘Pending close’ and ‘mostly stock’ mean the money hasn’t landed yet.',t:()=>document.querySelector('[data-tour="untapped-filter"]'),
+  show:{label:()=>UNTAP?'Filter is on ✓':'Show me',run:()=>{if(!UNTAP)$('#untap').click();return'stay'}}},
+ {key:'more-details-btn',h:'Read the profile before you call',p:'Each profile shows what triggered the lead, where the money came from, who advised on the deal, and what’s still unconfirmed. Read the yellow ‘unconfirmed’ box first.',t:()=>{const c=feedCards()[0];return tagAnchor('more-details-btn',c&&c.querySelector('.more'))},
+  show:{label:()=>'Show me',run:()=>{const b=document.querySelector('[data-tour="more-details-btn"]'),c=b&&b.closest('.card');if(c){const i=TSTEP;tourHide();TRESUME=i;openDrawer(c.dataset.id)}return'away'}}},
+ {key:'deed-trace-btn',h:'Find the real owner',p:'Many buyers hide behind an LLC (a holding company). This button walks you through looking it up in the county deed records and the Secretary of State’s business database to find the people behind it.',t:()=>{let b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean);if(!b&&(UNTAP||SELL)){UNTAP=false;SELL=false;render();b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean)}return tagAnchor('deed-trace-btn',b)}},
+ {key:'data-menu',h:'Track your outreach',p:'Export to a spreadsheet to log who you called. Leads you add only save in this browser, so export often.',t:()=>document.querySelector('[data-tour="data-menu"]')}];
+let TSTEP=-1,TRESUME=-1,TTOKEN=0,TSCROLL=false,tourChecked=false;
 function tourSeen(){try{return localStorage.getItem('fo_radar_tour_seen')==='1'}catch(e){return false}}
-function tourPlace(){if(TSTEP<0)return;const el=TOUR[TSTEP].t(),sp=$('#tour-spot');if(!el||!el.offsetParent){sp.classList.remove('on');return}
-  const r=el.getBoundingClientRect(),pad=6;sp.style.left=(r.left-pad)+'px';sp.style.top=(r.top-pad)+'px';sp.style.width=(r.width+pad*2)+'px';sp.style.height=(r.height+pad*2)+'px';sp.classList.add('on')}
-function tourShow(i){TSTEP=i;const st=TOUR[i];$('#tour-n').textContent=i+1;$('#tour-k').textContent=`Step ${i+1} of ${TOUR.length}`;$('#tour-h').textContent=st.h;$('#tour-p').innerHTML=st.p;
-  [...$('#tour-dots').children].forEach((d,j)=>d.classList.toggle('on',j===i));
-  const last=i===TOUR.length-1,go=$('#tour-go');go.textContent=last?'Launch Tracker':'Next →';go.classList.toggle('launch',last);$('#tour-skip').hidden=last;
-  const el=st.t();if(el){const inHeader=!!el.closest('header');if(inHeader)scrollTo({top:0,behavior:'smooth'});else{const y=el.getBoundingClientRect().top+scrollY-(innerWidth<=640?90:110);scrollTo({top:Math.max(0,y),behavior:'smooth'})}}
-  tourPlace();[200,450,750,1100].forEach(t=>setTimeout(tourPlace,t));go.focus()}
-function tourOpen(){if(OPEN)closeDrawer();if(VIEW!=='feed')setView('feed');$('#tour-dim').hidden=false;$('#tour').classList.add('on');$('#tour').setAttribute('aria-hidden','false');tourShow(0)}
-function tourClose(){TSTEP=-1;try{localStorage.setItem('fo_radar_tour_seen','1')}catch(e){}$('#tour').classList.remove('on');$('#tour').setAttribute('aria-hidden','true');$('#tour-spot').classList.remove('on');$('#tour-dim').hidden=true;$('#guide').focus()}
+/* wait until scrolling has fully stopped (3 still frames, max 1.2s) before measuring */
+function scrollSettled(){return new Promise(res=>{let last=-1,still=0;const t0=performance.now();const tick=()=>{const y=scrollY,dt=performance.now()-t0;still=y===last?still+1:0;last=y;if((still>=6&&dt>180)||dt>1600)res();else requestAnimationFrame(tick)};requestAnimationFrame(tick)})}
+function tourPlace(){if(TSTEP<0)return;const el=document.querySelector(`[data-tour="${TOUR[TSTEP].key}"]`),sp=$('#tour-spot');
+  if(!el||!el.offsetParent){sp.classList.remove('on');return}const r=el.getBoundingClientRect(),pad=6;
+  Object.assign(sp.style,{left:(r.left-pad)+'px',top:(r.top-pad)+'px',width:(r.width+pad*2)+'px',height:(r.height+pad*2)+'px'});sp.classList.add('on')}
+async function tourShow(i){TSTEP=i;const tok=++TTOKEN,st=TOUR[i],n=TOUR.length;
+  $('#tour-n').textContent=i+1;$('#tour-k').textContent=`Step ${i+1} of ${n}`;$('#tour-h').textContent=st.h;$('#tour-p').textContent=st.p;
+  $('#tour-dots').innerHTML=TOUR.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('');
+  const last=i===n-1,go=$('#tour-go'),sm=$('#tour-show');go.textContent=last?'Launch Tracker':'Next →';go.classList.toggle('launch',last);$('#tour-skip').hidden=last;
+  sm.hidden=!st.show;if(st.show)sm.textContent=st.show.label();
+  $('#tour').classList.add('on');$('#tour').setAttribute('aria-hidden','false');$('#tour-dim').hidden=false;
+  const sp=$('#tour-spot');sp.classList.remove('on');TSCROLL=true;
+  const el=st.t();if(el){if(el.closest('header'))scrollTo({top:0,behavior:'smooth'});
+    else{const y=el.getBoundingClientRect().top+scrollY-Math.round(innerHeight*(innerWidth<=640?0.16:0.2));scrollTo({top:Math.max(0,y),behavior:'smooth'})}}
+  await scrollSettled();await new Promise(r=>requestAnimationFrame(r));if(tok!==TTOKEN)return;TSCROLL=false;sp.style.transition='none';tourPlace();void sp.offsetWidth;sp.style.transition='';go.focus()}
+function tourHide(){$('#tour').classList.remove('on');$('#tour').setAttribute('aria-hidden','true');$('#tour-spot').classList.remove('on');$('#tour-dim').hidden=true;TSTEP=-1}
+function tourOpen(){TRESUME=-1;if(OPEN)closeDrawer();if(VIEW!=='feed')setView('feed');tourShow(0)}
+function tourClose(){TRESUME=-1;tourHide();try{localStorage.setItem('fo_radar_tour_seen','1')}catch(e){}$('#guide').focus()}
+function tourResumeAfterDrawer(){if(TRESUME<0)return;const i=TRESUME;TRESUME=-1;setTimeout(()=>tourShow(i),250)}
 $('#tour-go').onclick=()=>{TSTEP>=TOUR.length-1?(tourClose(),scrollTo({top:0,behavior:'smooth'})):tourShow(TSTEP+1)};
+$('#tour-show').onclick=()=>{const st=TOUR[TSTEP];if(!st||!st.show)return;const r=st.show.run();if(r==='stay'){$('#tour-show').textContent=st.show.label();tourShow(TSTEP)}};
 $('#tour-skip').onclick=tourClose;$('#tour-dim').onclick=tourClose;$('#guide').onclick=tourOpen;
 document.addEventListener('keydown',e=>{if(TSTEP<0)return;if(e.key==='Escape'){e.stopImmediatePropagation();tourClose()}else if(e.key==='ArrowRight'&&TSTEP<TOUR.length-1){e.preventDefault();tourShow(TSTEP+1)}else if(e.key==='ArrowLeft'&&TSTEP>0){e.preventDefault();tourShow(TSTEP-1)}},true);
-addEventListener('scroll',()=>{if(TSTEP>=0)tourPlace()},{passive:true});addEventListener('resize',()=>{if(TSTEP>=0)tourPlace()});
+addEventListener('scroll',()=>{if(TSTEP>=0&&!TSCROLL){const sp=$('#tour-spot');sp.style.transition='none';tourPlace();void sp.offsetWidth;sp.style.transition=''}},{passive:true});addEventListener('resize',()=>{if(TSTEP>=0&&!TSCROLL)tourPlace()});
 function tourAuto(){if(tourChecked||!loaded)return;tourChecked=true;if(!tourSeen()&&ALL.length)setTimeout(()=>{if(TSTEP<0&&!OPEN)tourOpen()},700)}
 
 /* ---------- data (standalone: leads.json + leads added in this browser) ---------- */
