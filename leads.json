@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-03T00:47:54Z",
- "updated": "2026-12-02",
- "count": 45,
+ "lastUpdated": "2026-12-03T15:20:03Z",
+ "updated": "2026-12-03",
+ "count": 46,
  "leads": [
   {
    "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; an Aug 21 FCC transfer-of-control filing shows CONX taking 60.93% and Adderton keeping 19.42%. Adderton keeps running the company.",
@@ -760,7 +760,7 @@
   {
    "about": "A family partnership (not named publicly) that bought Brickyard Industrial Park in Escondido, a 37,472 SF multi-tenant industrial property, through a 1031 exchange in October 2026.",
    "added": "2026-11-25T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "assets": [
     "industrial"
@@ -915,7 +915,7 @@
   {
    "about": "Newport Beach single family office rooted in the ready-mix concrete business, now in its third generation. Invests its own money directly in existing real estate of all property types.",
    "added": "2026-11-25T18:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "all"
@@ -1665,7 +1665,7 @@
   {
    "about": "Founder-owned real estate investor led by Michael Rademaker. Bought Orange City Square for $89M (December 2025) and Lakeview Center in Ontario for $24.75M (May 2026).",
    "added": "2026-11-25T18:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "IE",
    "assets": [
     "office"
@@ -2277,6 +2277,85 @@
    "id": "ontario-cash-buyer"
   },
   {
+   "about": "Irvine-based Iris Technology, a maker of radiation-hardened electronics for national security space that Ed O'Rourke founded in 1986, took a strategic investment from New York private equity firm OceanSound Partners, announced Oct. 28, 2026. Financial terms were not disclosed; O'Rourke retains a significant ownership stake and continues as CEO.",
+   "added": "2026-12-03T15:20:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Irvine",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "none",
+   "domain": "iristechnology.com",
+   "eventDate": "2026-10-28",
+   "eventSize": null,
+   "flags": [
+    "Financial terms were not disclosed; the source does not say whether O'Rourke sold shares or received proceeds.",
+    "The source does not say whether OceanSound took a majority or minority stake."
+   ],
+   "formed": "Company founded 1986; PE investment Oct 2026",
+   "gatekeepers": [],
+   "headline": "Ed O'Rourke — Iris Technology PE Recap",
+   "hook": "OceanSound Partners backs Irvine space-electronics maker; terms undisclosed",
+   "name": "Ed O'Rourke (Iris Technology founder)",
+   "office": {
+    "address": "2811 McGaw Avenue, Irvine, CA 92614-0101",
+    "note": "Company main office line as printed on the official contact page.",
+    "phone": "949-975-8410",
+    "src": "https://www.iristechnology.com/contact",
+    "website": "https://www.iristechnology.com"
+   },
+   "people": "Ed O'Rourke",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Irvine (approx.)",
+     "lat": 33.68457,
+     "lon": -117.8265
+    }
+   ],
+   "principals": "Ed O'Rourke (founder and CEO, Iris Technology)",
+   "principalsShort": "Ed O'Rourke (founder & CEO)",
+   "proceedsUnconfirmed": true,
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-10-28",
+     "kind": "exit",
+     "src": "https://www.ocbj.com/oc-homepage/iris-technology-lands-backing-from-oceansound/",
+     "text": "OceanSound Partners made a strategic investment in Iris Technology; terms not disclosed; founder retains a significant stake."
+    }
+   ],
+   "sourceChecked": "2026-12-03",
+   "sources": [
+    {
+     "date": "2026-11-09",
+     "pub": "Orange County Business Journal",
+     "title": "Iris Technology Lands Backing from OceanSound",
+     "url": "https://www.ocbj.com/oc-homepage/iris-technology-lands-backing-from-oceansound/"
+    }
+   ],
+   "stage": "money",
+   "stageTag": "Announced Oct 28, 2026 · Terms Undisclosed · Founder Retains Significant Stake",
+   "status": "Founder PE recap",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-10-28",
+   "wealth": "Private equity investment by OceanSound Partners in founder-owned Iris Technology (Oct 2026)",
+   "whyLead": "Founder Ed O'Rourke took private equity backing from OceanSound Partners for 40-year-old Iris Technology in Oct 2026 while keeping a significant stake.",
+   "id": "orourke-iris-technology"
+  },
+  {
    "about": "Peer Properties-2 LLC, a 1031 buyer, bought 12375 World Trade Drive in San Diego (46,936 SF freestanding industrial) for $13.7M from ALFA Partners LLC.",
    "added": "2026-12-01T15:00:00Z",
    "addedNew": false,
@@ -2533,7 +2612,7 @@
   {
    "about": "H&S Ventures, the family office of Broadcom co-founder Henry Samueli and Susan Samueli, founded in 1999. An active buyer of office buildings and apartments around Anaheim's Honda Center and OCVibe project.",
    "added": "2026-11-25T18:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "office",
@@ -3650,7 +3729,7 @@
   {
    "about": "San Diego family office. In August 2026 it listed a vacant 59,184 SF industrial building in Chula Vista for sale at $16.87M.",
    "added": "2026-11-25T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "askingPrice": 16870000,
    "assets": [
@@ -3721,7 +3800,7 @@
   {
    "about": "A private buyer (not named publicly) that paid $24.25M for Woodbridge Square Medical, a 36,104 SF medical office building in Irvine, in August 2025.",
    "added": "2026-11-25T18:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "medical"
