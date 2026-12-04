@@ -1,11 +1,12 @@
 {
- "lastUpdated": "2026-12-03T15:20:03Z",
- "updated": "2026-12-03",
+ "lastUpdated": "2026-12-04T22:02:15Z",
+ "updated": "2026-12-04",
  "count": 46,
  "leads": [
   {
    "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; an Aug 21 FCC transfer-of-control filing shows CONX taking 60.93% and Adderton keeping 19.42%. Adderton keeps running the company.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
@@ -88,6 +89,7 @@
   {
    "about": "Private investor focused only on healthcare real estate. Bought a three-building MemorialCare medical office portfolio in Orange County for $17.8M in March 2026.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "medical"
@@ -424,6 +426,7 @@
   {
    "about": "A 28,974 SF industrial building at 380 Cliffwood Park St in Brea sold for $10.15M in May 2026 (county sale records). One broker market report names the buyer as the Crisan Family Trust; that name could not be confirmed on a page we opened.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "industrial"
@@ -1076,6 +1079,7 @@
   {
    "about": "A Los Angeles-based 1031 exchange buyer that bought 82309 Market St in Indio, a 46,220 SF industrial building, for $7.24M in February 2026.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "IE",
    "assets": [
     "industrial"
@@ -1324,6 +1328,7 @@
   {
    "about": "A local private investor (not named publicly) that bought 20 Centerpointe Dr in La Palma, a 56,175 SF office building, for $14.3M in October 2026.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "office"
@@ -1484,6 +1489,7 @@
   {
    "about": "Homebuilding family behind William Lyon Homes (sold to Taylor Morrison in 2020). Bill H. Lyon directs a family real estate investment company, and his parents' estate is being settled.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "residential"
@@ -1557,6 +1563,7 @@
   {
    "about": "Co-founder and CEO of Irvine drone maker Dzyne Technologies, which Ondas agreed to buy for $876M in July 2026 ($200M cash plus stock). His personal share of the sale isn't public.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
@@ -1838,6 +1845,7 @@
   {
    "about": "Former CEO of CathWorks, which Medtronic bought for up to $585M. Three months after the sale he co-founded NovoMed Partners with three former CathWorks executives.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
@@ -1944,6 +1952,7 @@
   {
    "about": "The Whittier Comstock LLC, a subsidiary of MW Investment LLC owned by Matt Waken, bought Fairway Center II at 675 Placentia Ave in Brea (135,308 SF office, 70.5% leased) from an institutional seller. CBRE reports $27.85M; CommercialSearch reported $27.9M.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "office"
@@ -2112,6 +2121,7 @@
   {
    "about": "Family of dermatologist Dr. Zein Obagi, founder of Irvine skincare brand ZO Skin Health. Galderma agreed in October 2026 to buy ZO for $1.5B in cash from investors including Blackstone, which bought a majority stake in 2020, and the Obagi family; closing is expected in Q4 2026 or early 2027. No family office has been publicly announced.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
@@ -2202,6 +2212,7 @@
   {
    "about": "A private investor (not named publicly) that paid $7.75M in cash for 2319 E Locust Ct in Ontario, a 37,146 SF industrial building, in September 2026.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "IE",
    "assets": [
     "industrial"
@@ -3107,6 +3118,7 @@
   {
    "about": "Founded Irvine home-services company Champions Group in 2000. Blackstone agreed to buy Champions in February 2026 (reported at about $2.5B); whether Smith still holds shares isn't public.",
    "added": "2026-11-17T12:00:00Z",
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
