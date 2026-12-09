@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-04T22:02:15Z",
- "updated": "2026-12-04",
- "count": 46,
+ "lastUpdated": "2026-12-09T16:03:59Z",
+ "updated": "2026-12-09",
+ "count": 54,
  "leads": [
   {
    "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; an Aug 21 FCC transfer-of-control filing shows CONX taking 60.93% and Adderton keeping 19.42%. Adderton keeps running the company.",
@@ -845,8 +845,208 @@
    "id": "escondido-family-1031"
   },
   {
-   "about": "Sunrise Produce acquired Family Tree Produce, the wholesale produce distributor Fidel Guzman founded in 1975 and grew from a family-owned operation into a supplier to customers including Disneyland and Costco. Terms were not disclosed.",
-   "added": "2026-12-02T20:00:00Z",
+   "about": "A private entity bought 955 South Andreasen Drive in Escondido (about 18,900 SF industrial warehouse on about one acre) for $4.3M from 955 Andreasen LLC.",
+   "added": "2026-12-09T15:05:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-08-06",
+     "price": 4300000,
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-4-3-million-sale-of-industrial-property-in-escondido-california",
+     "what": "955 S Andreasen Dr, ~18,900 SF industrial",
+     "where": "Escondido"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Escondido",
+   "closedVia": [
+    "Matt Pourcho, Casey Sterk and Anthony DeLorenzo, CBRE"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-08-06",
+   "eventSize": 4300000,
+   "flags": [
+    "Sources describe the buyer only as a private entity; whether it is an investor or an owner-user, and any founder or family origin, are not confirmed.",
+    "Below the $5M–$30M core range.",
+    "The date is the release date; the closing date is not given."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "cbre.com",
+     "firm": "CBRE",
+     "name": "Matt Pourcho, Casey Sterk and Anthony DeLorenzo",
+     "role": "Represented the seller, 955 Andreasen LLC",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-4-3-million-sale-of-industrial-property-in-escondido-california"
+    },
+    {
+     "domain": "cbre.com",
+     "firm": "CBRE",
+     "name": "Brokerage team (individual not listed)",
+     "role": "Represented the buyer",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-4-3-million-sale-of-industrial-property-in-escondido-california"
+    }
+   ],
+   "headline": "Escondido Private Buyer — $4.3M Industrial",
+   "hook": "Private entity bought an 18,900 SF Andreasen Drive warehouse",
+   "name": "Escondido industrial buyer (private entity, 955 S Andreasen Dr)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.11343,
+     "lon": -117.11512
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-08-06",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-4-3-million-sale-of-industrial-property-in-escondido-california",
+     "text": "A private entity bought 955 South Andreasen Drive, Escondido (about 18,900 SF industrial) for $4.3M from 955 Andreasen LLC; CBRE represented both seller and buyer (buyer-side brokers not named)."
+    }
+   ],
+   "sourceChecked": "2026-12-09",
+   "sources": [
+    {
+     "date": "2026-08-06",
+     "pub": "CBRE",
+     "title": "CBRE Facilitates $4.3 Million Sale of Industrial Property in Escondido, California",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-4-3-million-sale-of-industrial-property-in-escondido-california"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Small industrial in North San Diego County ($4.3M, below the $5M–$30M core range).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-08-06",
+   "unmask": "1) San Diego County Assessor/Recorder/County Clerk: grant deed for 955 South Andreasen Drive, Escondido, recorded on or about July / early August 2026 (grantor: 955 Andreasen LLC); note the grantee. 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service, and check whether it occupies the building (owner-user) or leases it out.",
+   "wealth": "Private entity (source of funds not public)",
+   "whyLead": "A private entity paid $4.3M for an 18,900 SF Escondido industrial warehouse, announced Aug 2026.",
+   "id": "escondido-private-entity-andreasen"
+  },
+  {
+   "about": "A private investment trust bought 2040 W. Mission Road in Escondido, a 14,000 SF single-tenant industrial property leased to Caliber Collision on a long-term triple-net lease, for $5.8M (about $414/SF, 5.67% cap rate). The all-cash purchase was part of a 1031 exchange and closed just before Thanksgiving 2026.",
+   "added": "2026-12-06T21:45:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-11",
+     "price": 5800000,
+     "src": "https://voitco.com/press-releases/voit-directs-5-8m-trade-of-escondido-industrial-with-long-term-tenant/",
+     "what": "2040 W. Mission Rd, 14,000 SF single-tenant industrial",
+     "where": "Escondido"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Escondido",
+   "closedVia": [
+    "Isaac Little and Marko Dragovich, Lee & Associates",
+    "Brandon Keith and Alex Jize, Voit Real Estate Services"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-11",
+   "eventSize": 5800000,
+   "flags": [
+    "Source describes the buyer only as a private investment trust; a post-exit founder or family origin is not confirmed.",
+    "The release says the sale closed just before Thanksgiving; the exact closing date is not given."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "lee-associates.com",
+     "firm": "Lee & Associates (North County)",
+     "name": "Isaac Little and Marko Dragovich",
+     "role": "Represented the buyer",
+     "src": "https://voitco.com/press-releases/voit-directs-5-8m-trade-of-escondido-industrial-with-long-term-tenant/"
+    },
+    {
+     "domain": "voitco.com",
+     "firm": "Voit Real Estate Services (San Diego)",
+     "name": "Brandon Keith and Alex Jize",
+     "role": "Represented the seller",
+     "src": "https://voitco.com/press-releases/voit-directs-5-8m-trade-of-escondido-industrial-with-long-term-tenant/"
+    }
+   ],
+   "headline": "Escondido Trust Buyer — $5.8M 1031 Industrial",
+   "hook": "All-cash 1031 purchase of Caliber Collision-leased industrial at 5.67% cap",
+   "name": "Escondido 1031 buyer (private investment trust, 2040 W. Mission Rd)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Escondido (approx.)",
+     "lat": 33.1192,
+     "lon": -117.0864
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-12-03",
+     "kind": "buy",
+     "src": "https://voitco.com/press-releases/voit-directs-5-8m-trade-of-escondido-industrial-with-long-term-tenant/",
+     "text": "A private investment trust bought 2040 W. Mission Road, Escondido (14,000 SF industrial leased to Caliber Collision) for $5.8M, all cash, as part of a 1031 exchange."
+    }
+   ],
+   "sourceChecked": "2026-12-06",
+   "sources": [
+    {
+     "date": "2026-12-03",
+     "pub": "Voit Real Estate Services",
+     "title": "Voit Directs $5.8M Trade of Escondido Industrial with Long-Term Tenant",
+     "url": "https://voitco.com/press-releases/voit-directs-5-8m-trade-of-escondido-industrial-with-long-term-tenant/"
+    }
+   ],
+   "stage": "buying",
+   "status": "1031 buyer (private trust)",
+   "strategy": "Single-tenant net-leased industrial in North San Diego County ($5.8M, all cash).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-11",
+   "unmask": "1) San Diego County Assessor/Recorder/County Clerk: grant deed for 2040 W. Mission Road, Escondido, recorded on or about late November 2026 (reported as all cash); note the grantee (the trust, its trustee or a holding entity). 2) Search the grantee on California Secretary of State bizfile Online; if title is held by an LLC, note its managers and agent for service. A trust itself is not registered there, so the trustee named on the deed is the lead.",
+   "wealth": "1031 exchange proceeds; all-cash purchase",
+   "whyLead": "A private investment trust paid $5.8M all cash for net-leased Escondido industrial in a 1031 exchange that closed in late Nov 2026.",
+   "id": "escondido-trust-1031-mission-rd"
+  },
+  {
+   "about": "Sunrise Produce, a portfolio company of Investcorp, acquired Family Tree Produce, the family-owned Anaheim wholesale produce distributor Fidel Guzman founded in 1975. The sale closed June 30, 2026 and was announced July 1. Terms were not disclosed.",
+   "added": "2026-12-06T21:45:00Z",
    "addedNew": true,
    "area": "OC",
    "assets": [],
@@ -855,24 +1055,37 @@
    "checkSize": "Undisclosed",
    "checks": {
     "entity": true,
-    "location": false,
+    "location": true,
     "principal": true,
     "trigger": true
    },
-   "city": "Anaheim area",
+   "city": "Anaheim",
    "closedVia": [],
    "confidence": "High",
    "creLink": "none",
-   "eventDate": "2026-07-01",
+   "eventDate": "2026-06-30",
    "eventSize": null,
    "flags": [
-    "Terms not disclosed.",
-    "The source does not give Family Tree's own address; the pin uses Anaheim, where the source says the combined business is based."
+    "Terms not disclosed; the founder's proceeds are not public."
    ],
-   "formed": "Company founded 1975; sold Jul 2026",
-   "gatekeepers": [],
+   "formed": "Company founded 1975; sale closed Jun 30, 2026",
+   "gatekeepers": [
+    {
+     "contact": {
+      "address": "26610 Agoura Road, Suite 120, Calabasas, CA 91302",
+      "office": "Calabasas Capital main line",
+      "phone": "(818) 657-6130",
+      "src": "https://calabasascapital.com/calabasas-capital-advises-family-tree-produce-on-sale-to-sunrise-produce-an-affiliate-of-investcorp/"
+     },
+     "domain": "calabasascapital.com",
+     "firm": "Calabasas Capital",
+     "name": "David Bonrouhi",
+     "role": "Exclusive financial advisor to Family Tree Produce (Managing Director)",
+     "src": "https://calabasascapital.com/calabasas-capital-advises-family-tree-produce-on-sale-to-sunrise-produce-an-affiliate-of-investcorp/"
+    }
+   ],
    "headline": "Fidel Guzman — Family Tree Produce Exit",
-   "hook": "Founder-built produce distributor sold after five decades",
+   "hook": "Founder-built produce distributor sold after five decades; advisor Calabasas Capital",
    "name": "Fidel Guzman (Family Tree Produce founder)",
    "office": null,
    "people": "Fidel Guzman",
@@ -893,26 +1106,38 @@
      "kind": "exit",
      "src": "https://www.citybiz.co/article/868566/sunrise-produce-acquires-family-tree-produce-to-expand-southern-california-distribution-network/",
      "text": "Sunrise Produce acquired Family Tree Produce; terms not disclosed."
+    },
+    {
+     "date": "2026-06-30",
+     "kind": "exit",
+     "src": "https://calabasascapital.com/calabasas-capital-advises-family-tree-produce-on-sale-to-sunrise-produce-an-affiliate-of-investcorp/",
+     "text": "The sale closed June 30, 2026; Calabasas Capital was exclusive financial advisor to Family Tree Produce."
     }
    ],
-   "sourceChecked": "2026-12-02",
+   "sourceChecked": "2026-12-06",
    "sources": [
     {
      "date": "2026-07-01",
      "pub": "citybiz",
      "title": "Sunrise Produce Acquires Family Tree Produce to Expand Southern California Distribution Network",
      "url": "https://www.citybiz.co/article/868566/sunrise-produce-acquires-family-tree-produce-to-expand-southern-california-distribution-network/"
+    },
+    {
+     "date": null,
+     "pub": "Calabasas Capital",
+     "title": "Calabasas Capital Advises Family Tree Produce on Sale to Sunrise Produce, an Affiliate of Investcorp",
+     "url": "https://calabasascapital.com/calabasas-capital-advises-family-tree-produce-on-sale-to-sunrise-produce-an-affiliate-of-investcorp/"
     }
    ],
    "stage": "money",
-   "stageTag": "Closed Jul 2026 · Terms Undisclosed",
+   "stageTag": "Closed Jun 30, 2026 · Terms Undisclosed",
    "status": "Founder exit",
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Not public",
    "trigger": "liquidity",
    "triggerDate": "2026-07-01",
-   "wealth": "Sale of Family Tree Produce to Sunrise Produce (Jul 2026)",
-   "whyLead": "Founder Fidel Guzman sold Family Tree Produce to Sunrise Produce in Jul 2026, ending five decades of family ownership.",
+   "wealth": "Sale of Family Tree Produce to Sunrise Produce (closed Jun 30, 2026)",
+   "whyLead": "Founder Fidel Guzman's family-owned Family Tree Produce was sold to Investcorp-backed Sunrise Produce on Jun 30, 2026, after five decades in business.",
    "id": "family-tree-produce-guzman"
   },
   {
@@ -1075,6 +1300,99 @@
    "wealth": "Private buyer",
    "whyLead": "Private buyer paid $8.3M for Huntington Beach industrial in Aug 2025; investor vs. owner-user still to confirm.",
    "id": "huntington-beach-industrial-buyer"
+  },
+  {
+   "about": "A private investor bought Talbert Industrial Park at 7602 Talbert Ave in Huntington Beach (22,383 SF) for $8.2M from Dunleer, per Commercial Property Executive's weekly West transactions roundup (week of Nov 9, 2026).",
+   "added": "2026-12-09T15:05:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2026-11",
+     "price": 8200000,
+     "src": "https://www.commercialsearch.com/news/?p=1004814876",
+     "what": "Talbert Industrial Park, 7602 Talbert Ave, 22,383 SF",
+     "where": "Huntington Beach"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Huntington Beach",
+   "closedVia": [
+    "Brokerage team (individual not listed), Matthews Real Estate Investment Services"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-11",
+   "eventSize": 8200000,
+   "flags": [
+    "Sources describe the buyer only as a private investor; a post-exit founder or family origin is not confirmed.",
+    "Reported in a weekly roundup (week of Nov 9, 2026); the exact closing date is not given.",
+    "Address did not match in the Census geocoder; map pin is approximate."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "matthews.com",
+     "firm": "Matthews Real Estate Investment Services",
+     "name": "Brokerage team (individual not listed)",
+     "role": "Represented the seller",
+     "src": "https://www.commercialsearch.com/news/?p=1004814876"
+    }
+   ],
+   "headline": "Huntington Beach Investor — $8.2M Talbert Industrial Park",
+   "hook": "Private buyer took a 22,383 SF West OC industrial park",
+   "name": "Huntington Beach industrial buyer (Talbert Industrial Park, private investor)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Huntington Beach (approx.)",
+     "lat": 33.6595,
+     "lon": -117.9988
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-11",
+     "kind": "buy",
+     "src": "https://www.commercialsearch.com/news/?p=1004814876",
+     "text": "A private investor bought Talbert Industrial Park, 7602 Talbert Ave, Huntington Beach (22,383 SF) for $8.2M from Dunleer; Matthews represented the seller (week of Nov 9 roundup)."
+    }
+   ],
+   "sourceChecked": "2026-12-09",
+   "sources": [
+    {
+     "date": "2026-12-07",
+     "pub": "Commercial Property Executive (CommercialSearch)",
+     "title": "CRE Transactions in the West (Week of December 7)",
+     "url": "https://www.commercialsearch.com/news/?p=1004814876"
+    }
+   ],
+   "stage": "buying",
+   "status": "Private buyer",
+   "strategy": "Small multi-tenant industrial in West Orange County ($8.2M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-11",
+   "unmask": "1) Orange County Clerk-Recorder: grant deed for 7602 Talbert Ave, Huntington Beach, recorded on or about late October / early November 2026 (grantor: a Dunleer entity); note the grantee. 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Private investor",
+   "whyLead": "A private investor paid $8.2M for Talbert Industrial Park in Huntington Beach, reported in November 2026.",
+   "id": "huntington-beach-talbert-industrial-buyer"
   },
   {
    "about": "A Los Angeles-based 1031 exchange buyer that bought 82309 Market St in Indio, a 46,220 SF industrial building, for $7.24M in February 2026.",
@@ -1561,6 +1879,87 @@
    "id": "lyon-family"
   },
   {
+   "about": "Teamshares (Nasdaq: TMS) acquired 100% of Martin Furniture, the San Diego residential furniture importer Gil Martin started in 1980, as reported Nov. 27, 2026. Terms were not disclosed; Martin will retire after a short transition and Nico Gaviria stays on as CEO.",
+   "added": "2026-12-08T15:10:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "San Diego",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "none",
+   "domain": "martinfurniture.com",
+   "eventDate": "2026-11-27",
+   "eventSize": null,
+   "flags": [
+    "Terms were not disclosed, so the deal size is unknown.",
+    "The source does not state Martin's ownership share at the sale or his proceeds.",
+    "The date is the article's publication date; the closing date is not given."
+   ],
+   "formed": "Company started 1980; sale reported Nov 2026",
+   "gatekeepers": [],
+   "headline": "Gil Martin — Martin Furniture Sale",
+   "hook": "Founder retiring after 46 years; 100% sold to Teamshares",
+   "name": "Gil Martin (Martin Furniture founder)",
+   "office": {
+    "address": "2345 Britannia Blvd., San Diego, CA 92154",
+    "note": "Martin Furniture's company line, now a Teamshares business; not a personal line. The founder is retiring after a short transition.",
+    "phone": "1-619-671-5100",
+    "src": "https://www.martinfurniture.com/",
+    "website": "https://www.martinfurniture.com/"
+   },
+   "people": "Gil Martin",
+   "pins": [
+    {
+     "approx": true,
+     "label": "San Diego (approx.)",
+     "lat": 32.7157,
+     "lon": -117.1611
+    }
+   ],
+   "principals": "Gil Martin (founder, Martin Furniture)",
+   "principalsShort": "Gil Martin (founder)",
+   "proceedsUnconfirmed": true,
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-11-27",
+     "kind": "exit",
+     "src": "https://dealroom.co/news/176586-teamshares-buys-san-diego-s-martin-furniture-as-founder-retires-after-46/",
+     "text": "Teamshares acquired 100% of Martin Furniture; terms not disclosed. Founder Gil Martin will retire after a short transition."
+    }
+   ],
+   "sourceChecked": "2026-12-08",
+   "sources": [
+    {
+     "date": "2026-11-27",
+     "pub": "Dealroom",
+     "title": "Teamshares buys San Diego's Martin Furniture as founder retires after 46 years",
+     "url": "https://dealroom.co/news/176586-teamshares-buys-san-diego-s-martin-furniture-as-founder-retires-after-46/"
+    }
+   ],
+   "stage": "money",
+   "stageTag": "Acquired · Reported Nov 27, 2026 · Terms Undisclosed",
+   "status": "Founder exit",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-11-27",
+   "unmask": "1) Search Martin Furniture on California Secretary of State bizfile Online for its officers, agent for service and filing history around the November 2026 sale. 2) San Diego County Assessor/Recorder/County Clerk: search the company and its officers' entities as grantor or grantee for any commercial property holdings.",
+   "wealth": "Sale of Martin Furniture to Teamshares (reported Nov 2026)",
+   "whyLead": "Teamshares acquired 100% of Martin Furniture, the San Diego importer Gil Martin started in 1980, as reported Nov 27, 2026; his proceeds aren't public.",
+   "id": "martin-furniture-founder"
+  },
+  {
    "about": "Co-founder and CEO of Irvine drone maker Dzyne Technologies, which Ondas agreed to buy for $876M in July 2026 ($200M cash plus stock). His personal share of the sale isn't public.",
    "added": "2026-11-17T12:00:00Z",
    "addedNew": false,
@@ -1762,9 +2161,82 @@
    "id": "mgr-rademaker"
   },
   {
+   "about": "GreenArrow acquired MSL Electric, an Anaheim transportation electrical contractor founded in 2002 by Warren and Sally Moore, in a deal announced Sept. 2, 2026. Terms were not disclosed.",
+   "added": "2026-12-06T21:45:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Anaheim",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "none",
+   "eventDate": "2026-09-02",
+   "eventSize": null,
+   "flags": [
+    "Terms were not disclosed, so the deal size is unknown.",
+    "The release names the founders but does not state their ownership at the sale or their proceeds."
+   ],
+   "formed": "Company founded 2002; sale announced Sep 2026",
+   "gatekeepers": [],
+   "headline": "Warren & Sally Moore — MSL Electric Sale",
+   "hook": "Anaheim electrical contractor founded 2002, sold to GreenArrow; terms undisclosed",
+   "name": "Warren and Sally Moore (MSL Electric founders)",
+   "office": null,
+   "people": "Warren Moore and Sally Moore",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Anaheim (approx.)",
+     "lat": 33.8366,
+     "lon": -117.9143
+    }
+   ],
+   "principals": "Warren Moore (co-founder, MSL Electric); Sally Moore (co-founder, MSL Electric)",
+   "principalsShort": "Warren and Sally Moore (co-founders)",
+   "proceedsUnconfirmed": true,
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-09-02",
+     "kind": "exit",
+     "src": "https://www.prnewswire.com/news-releases/greenarrow-acquires-msl-electric-establishing-comprehensive-transportation-electrical-network-in-southern-california-302867210.html",
+     "text": "GreenArrow announced it has acquired MSL Electric, Inc. of Anaheim; terms not disclosed."
+    }
+   ],
+   "sourceChecked": "2026-12-06",
+   "sources": [
+    {
+     "date": "2026-09-02",
+     "pub": "PR Newswire",
+     "title": "GreenArrow Acquires MSL Electric, Establishing Comprehensive Transportation Electrical Network in Southern California",
+     "url": "https://www.prnewswire.com/news-releases/greenarrow-acquires-msl-electric-establishing-comprehensive-transportation-electrical-network-in-southern-california-302867210.html"
+    }
+   ],
+   "stage": "money",
+   "stageTag": "Acquired · Announced Sep 2, 2026 · Terms Undisclosed",
+   "status": "Founder exit",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-09-02",
+   "unmask": "The founders are named but no company phone is printed in the release. 1) Search MSL Electric, Inc. on California Secretary of State bizfile Online for its officers, agent for service and filing history around the September 2026 sale. 2) Orange County Clerk-Recorder: search MSL Electric and the officers' entities as grantor or grantee for any commercial property holdings.",
+   "wealth": "Sale of MSL Electric to GreenArrow (announced Sep 2026)",
+   "whyLead": "GreenArrow announced on Sep 2, 2026 that it acquired MSL Electric, the Anaheim contractor Warren and Sally Moore founded in 2002; their proceeds aren't public.",
+   "id": "moore-msl-electric"
+  },
+  {
    "about": "Multi-generational family office founded in 1984 and based in Santa Monica. Invests in real estate through equity in partnerships, joint ventures and developments, and makes trust deed and bridge loans through its affiliate Marbro Funding.",
    "added": "2026-12-01T18:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "LA",
    "assets": [
     "all"
@@ -2454,7 +2926,7 @@
   {
    "about": "A private investor completing a 1031 exchange out of a Los Angeles multifamily investment bought 555 Raven St in San Diego (36,643 SF net-leased office, occupied by Montbleau & Associates) for $10.2M from a Chicago-based institutional fund.",
    "added": "2026-12-01T15:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "assets": [
     "office"
@@ -2534,6 +3006,118 @@
    "wealth": "1031 proceeds from a Los Angeles multifamily sale",
    "whyLead": "An LA apartment owner just 1031'd into $10.2M of net-leased San Diego office (Nov 2026); a common move for LA multifamily owners.",
    "id": "raven-st-1031-investor"
+  },
+  {
+   "about": "Dallas-based Highlander Partners acquired Vernon-based hot sauce maker Tapatio Foods from the Saavedra family, announced Jan. 20, 2026. Jose-Luis Saavedra Sr. founded the company in Maywood in 1971; the family keeps a minority stake. The amount was not disclosed.",
+   "added": "2026-12-08T15:10:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Vernon",
+   "closedVia": [],
+   "confidence": "High",
+   "creLink": "none",
+   "eventDate": "2026-01-20",
+   "eventSize": null,
+   "flags": [
+    "Terms were not disclosed; the family's proceeds and the size of its retained stake are not public.",
+    "The sources give no closing date."
+   ],
+   "formed": "Company founded 1971; sale announced Jan 2026",
+   "gatekeepers": [
+    {
+     "contact": {
+      "address": "1900 Avenue of the Stars, 7th Floor, Los Angeles, CA 90067",
+      "office": "Los Angeles office main line",
+      "phone": "310.203.8080",
+      "src": "https://www.jeffer.com/contact-us.html"
+     },
+     "domain": "jeffer.com",
+     "firm": "JMBM (now Jeffer Mangels & Mitchell LLP)",
+     "name": "David Ma",
+     "role": "Led the legal team representing Tapatio Foods, LLC in the acquisition",
+     "src": "https://www.mondaq.com/pressrelease/186590/jmbm-represents-tapat%c3%ado-foods-in-acquisition-by-highlander-partners"
+    },
+    {
+     "domain": "stout.com",
+     "firm": "Stout",
+     "name": "Stout",
+     "role": "Exclusive financial advisor to Tapatio",
+     "src": "https://perishablenews.com/deli/highlander-partners-acquires-iconic-hot-sauce-brand-tapatio/"
+    },
+    {
+     "domain": "katten.com",
+     "firm": "Katten Muchin Rosenman",
+     "name": "Katten",
+     "role": "Legal advisor to Highlander Partners (the buyer)",
+     "src": "https://perishablenews.com/deli/highlander-partners-acquires-iconic-hot-sauce-brand-tapatio/"
+    }
+   ],
+   "headline": "Saavedra Family — Tapatio Hot Sauce Sale",
+   "hook": "Founding family sold to Highlander, kept minority stake; advisors Stout, JMBM",
+   "name": "Saavedra family (Tapatio Foods)",
+   "office": null,
+   "people": "Saavedra family; Luis Saavedra Jr.",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Vernon (approx.)",
+     "lat": 34.0039,
+     "lon": -118.2301
+    }
+   ],
+   "principals": "Jose-Luis Saavedra Sr. (founder, Tapatio); Luis Saavedra Jr. (former CEO, Tapatio)",
+   "principalsShort": "Luis Saavedra Jr. (former CEO)",
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-01-20",
+     "kind": "exit",
+     "src": "https://labusinessjournal.com/manufacturing/sauce-brand-tapatio-sells-to-private-equity-firm",
+     "text": "Highlander Partners announced it acquired Tapatio from the Saavedra family, which keeps a minority position; amount not disclosed."
+    }
+   ],
+   "sourceChecked": "2026-12-08",
+   "sources": [
+    {
+     "date": "2026-02-02",
+     "pub": "Los Angeles Business Journal",
+     "title": "Sauce Brand Tapatio Sells To Private Equity Firm",
+     "url": "https://labusinessjournal.com/manufacturing/sauce-brand-tapatio-sells-to-private-equity-firm"
+    },
+    {
+     "date": "2026-01-27",
+     "pub": "Perishable News",
+     "title": "Highlander Partners Acquires Iconic Hot Sauce Brand, Tapatio",
+     "url": "https://perishablenews.com/deli/highlander-partners-acquires-iconic-hot-sauce-brand-tapatio/"
+    },
+    {
+     "date": "2026-01-26",
+     "pub": "Mondaq",
+     "title": "JMBM Represents Tapatío Foods In Acquisition By Highlander Partners",
+     "url": "https://www.mondaq.com/pressrelease/186590/jmbm-represents-tapat%c3%ado-foods-in-acquisition-by-highlander-partners"
+    }
+   ],
+   "stage": "money",
+   "stageTag": "Announced Jan 20, 2026 · Terms Undisclosed · Family Retains Minority Stake",
+   "status": "Family business sale",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-01-20",
+   "unmask": "1) Search Tapatio Foods, LLC on California Secretary of State bizfile Online for its managers, agent for service and filing history around the January 2026 sale. 2) Los Angeles County Registrar-Recorder/County Clerk: search Tapatio Foods and its managers' entities as grantor or grantee for any commercial property holdings.",
+   "wealth": "Sale of Tapatio Foods to Highlander Partners (announced Jan 2026)",
+   "whyLead": "The Saavedra family sold Vernon-based Tapatio, founded in 1971, to Highlander Partners in a deal announced Jan 20, 2026, and kept a minority stake.",
+   "id": "saavedra-family-tapatio"
   },
   {
    "about": "SAC Beginnings LLC, described as a local 1031 exchange buyer, bought 9320 Chesapeake Drive in San Diego (23,650 SF multi-tenant office, 92.7% occupied) for $4.8M.",
@@ -2750,6 +3334,98 @@
    "id": "samueli-hs-ventures"
   },
   {
+   "about": "A local private 1031 investor bought Marbella Commerce Center at 30900-30950 Rancho Viejo Road in San Juan Capistrano (two-building office campus, 50,813 SF, 96% leased to 17 tenants) for $9.8M from a private seller.",
+   "added": "2026-12-09T15:05:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "office"
+   ],
+   "buys": [
+    {
+     "date": "2026-02-03",
+     "price": 9800000,
+     "src": "https://www.cbre.com/press-releases/cbre-negotiates-the-9-8-million-sale-of-marbella-commerce-center",
+     "what": "Marbella Commerce Center, 30900-30950 Rancho Viejo Rd, 50,813 SF office",
+     "where": "San Juan Capistrano"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Juan Capistrano",
+   "closedVia": [
+    "Anthony DeLorenzo, Matt Didier, Bryan Johnson and Jessie Tichelaar, CBRE"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-02-03",
+   "eventSize": 9800000,
+   "flags": [
+    "Sources describe the buyer only as a local private 1031 investor; a post-exit founder or family origin is not confirmed.",
+    "The date is the release date; the closing date is not given."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "cbre.com",
+     "firm": "CBRE",
+     "name": "Anthony DeLorenzo, Matt Didier, Bryan Johnson and Jessie Tichelaar",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-negotiates-the-9-8-million-sale-of-marbella-commerce-center"
+    }
+   ],
+   "headline": "SJC 1031 Investor — $9.8M Marbella Office Campus",
+   "hook": "Local 1031 buyer took a 96%-leased, 17-tenant office campus",
+   "name": "San Juan Capistrano 1031 investor (Marbella Commerce Center)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.51491,
+     "lon": -117.66246
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-02-03",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-negotiates-the-9-8-million-sale-of-marbella-commerce-center",
+     "text": "A local private 1031 investor bought Marbella Commerce Center (50,813 SF, two buildings) in San Juan Capistrano for $9.8M; the offering drew 11 offers."
+    }
+   ],
+   "sourceChecked": "2026-12-09",
+   "sources": [
+    {
+     "date": "2026-02-03",
+     "pub": "CBRE",
+     "title": "CBRE Negotiates the $9.8 Million Sale of Marbella Commerce Center",
+     "url": "https://www.cbre.com/press-releases/cbre-negotiates-the-9-8-million-sale-of-marbella-commerce-center"
+    }
+   ],
+   "stage": "buying",
+   "status": "1031 buyer",
+   "strategy": "Multi-tenant suburban office in South Orange County ($9.8M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2026-02-03",
+   "unmask": "1) Orange County Clerk-Recorder: grant deed for 30900-30950 Rancho Viejo Road, San Juan Capistrano, recorded on or about late January / early February 2026; note the grantee (buying entity). 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "1031 exchange proceeds (local private investor)",
+   "whyLead": "A local private 1031 investor paid $9.8M for a 96%-leased two-building San Juan Capistrano office campus, announced Feb 2026.",
+   "id": "san-juan-capistrano-1031-marbella"
+  },
+  {
    "about": "A private 1031 investor bought 1755 La Costa Meadows Drive in San Marcos (66,976 SF, leased to Fluid Components International) for $14.5M from La Costa Meadows LLC.",
    "added": "2026-12-01T15:00:00Z",
    "addedNew": false,
@@ -2844,6 +3520,113 @@
    "wealth": "1031 exchange proceeds",
    "whyLead": "Private 1031 investor paid $14.5M for leased San Marcos industrial in Jun 2026; wants single-tenant NNN.",
    "id": "san-marcos-1031-investor"
+  },
+  {
+   "about": "A private buyer completing a reverse 1031 exchange bought 920 Rancheros Drive in San Marcos (18,607 SF multi-tenant industrial, seven suites, 100% NNN leased) for $5.1M from 920 Rancheros Property LLC.",
+   "added": "2026-12-08T15:10:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [
+    "industrial"
+   ],
+   "buys": [
+    {
+     "date": "2025-10-13",
+     "price": 5100000,
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-5-1-million-sale-of-multi-tenant-industrial-property-in-san-marcos",
+     "what": "920 Rancheros Dr, 18,607 SF multi-tenant industrial",
+     "where": "San Marcos"
+    }
+   ],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "San Marcos",
+   "closedVia": [
+    "Weston Yahn, Dennis Visser, Matt Harris, Matt Pourcho and Anthony DeLorenzo, CBRE",
+    "Chris Nelson, Matthews"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2025-10-13",
+   "eventSize": 5100000,
+   "flags": [
+    "Sources describe the buyer only as a private buyer; a post-exit founder or family origin is not confirmed.",
+    "The date is the release date; the closing date is not given."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "cbre.com",
+     "firm": "CBRE",
+     "name": "Weston Yahn and Dennis Visser",
+     "role": "Represented the buyer",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-5-1-million-sale-of-multi-tenant-industrial-property-in-san-marcos"
+    },
+    {
+     "domain": "cbre.com",
+     "firm": "CBRE",
+     "name": "Matt Harris, Matt Pourcho and Anthony DeLorenzo",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-5-1-million-sale-of-multi-tenant-industrial-property-in-san-marcos"
+    },
+    {
+     "domain": "matthews.com",
+     "firm": "Matthews",
+     "name": "Chris Nelson",
+     "role": "Represented the seller",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-5-1-million-sale-of-multi-tenant-industrial-property-in-san-marcos"
+    }
+   ],
+   "headline": "San Marcos 1031 Buyer (920 Rancheros) — $5.1M",
+   "hook": "Reverse 1031 into seven-suite, fully NNN-leased industrial",
+   "name": "San Marcos reverse 1031 buyer (920 Rancheros Dr)",
+   "office": null,
+   "people": "Not named in source",
+   "pins": [
+    {
+     "approx": false,
+     "label": "Property",
+     "lat": 33.13852,
+     "lon": -117.13838
+    }
+   ],
+   "principals": "Not named in source",
+   "principalsShort": "Needs Lookup",
+   "profile": "postexit",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2025-10-13",
+     "kind": "buy",
+     "src": "https://www.cbre.com/press-releases/cbre-facilitates-5-1-million-sale-of-multi-tenant-industrial-property-in-san-marcos",
+     "text": "A private buyer completing a reverse 1031 exchange bought 920 Rancheros Drive, San Marcos (18,607 SF multi-tenant industrial) for $5.1M."
+    }
+   ],
+   "sourceChecked": "2026-12-08",
+   "sources": [
+    {
+     "date": "2025-10-13",
+     "pub": "CBRE",
+     "title": "CBRE Facilitates $5.1 Million Sale of Multi-Tenant Industrial Property in San Marcos",
+     "url": "https://www.cbre.com/press-releases/cbre-facilitates-5-1-million-sale-of-multi-tenant-industrial-property-in-san-marcos"
+    }
+   ],
+   "stage": "buying",
+   "status": "1031 buyer",
+   "strategy": "Fully leased multi-tenant industrial in North San Diego County ($5.1M).",
+   "teamSize": "Not public",
+   "trigger": "acquisition",
+   "triggerDate": "2025-10-13",
+   "unmask": "1) San Diego County Assessor/Recorder/County Clerk: grant deed for 920 Rancheros Drive, San Marcos, recorded on or about October 2025 (grantor: 920 Rancheros Property LLC); note the grantee. In a reverse exchange, title may first be held by an exchange accommodation titleholder, so also check for a later transfer. 2) Look the grantee up on California Secretary of State bizfile Online for its managers and agent for service.",
+   "wealth": "Reverse 1031 exchange",
+   "whyLead": "A private buyer paid $5.1M for fully leased San Marcos multi-tenant industrial in a reverse 1031 exchange announced Oct 2025.",
+   "id": "san-marcos-reverse-1031-rancheros"
   },
   {
    "about": "A 1031 exchange buyer bought Santa Fe Springs Business Park, three fully leased shallow-bay industrial buildings (53,300 SF, eight tenants) at 11721-11741 Telegraph Rd, for $14M from StarPoint Properties.",
@@ -3309,7 +4092,7 @@
   {
    "about": "Sukut Real Properties bought the 5&52 Business Park at 5965 and 5975 Santa Fe St in San Diego (71,597 SF) for $26.5M from Parallel Capital Partners and Long Wharf Capital.",
    "added": "2026-12-01T15:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "assets": [
     "industrial"
@@ -3397,7 +4180,7 @@
   {
    "about": "A 1031 exchange buyer acquired Enterprise Business Center in Temecula (five small industrial buildings at 41735-65 Rider Way and 27462 Enterprise Circle Way) from a private investor. Price not disclosed.",
    "added": "2026-12-01T15:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "IE",
    "assets": [
     "industrial"
