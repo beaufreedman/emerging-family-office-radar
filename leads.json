@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-09T16:04:23Z",
- "updated": "2026-12-09",
- "count": 54,
+ "lastUpdated": "2026-12-10T17:26:56Z",
+ "updated": "2026-12-10",
+ "count": 55,
  "leads": [
   {
    "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; an Aug 21 FCC transfer-of-control filing shows CONX taking 60.93% and Adderton keeping 19.42%. Adderton keeps running the company.",
@@ -343,7 +343,7 @@
   {
    "about": "Tustin-based commercial real estate investment and management firm Circle Vision bought the Indian Wells Medical & Professional Center in a 1031 exchange for $10.525M ($258/SF) from Kresher Capital.",
    "added": "2026-12-02T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "IE",
    "assets": [
     "medical",
@@ -506,7 +506,7 @@
   {
    "about": "Cucamonga Industrial Center, described as a private investor, bought the two-story medical office building at 10737 Laurel St in Rancho Cucamonga from MGR Real Estate for $7.1M ($226/SF).",
    "added": "2026-12-02T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "IE",
    "assets": [
     "medical"
@@ -1724,7 +1724,7 @@
   {
    "about": "A private investor bought a fully leased medical office building in La Quinta, in the Palm Springs area.",
    "added": "2026-12-02T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "IE",
    "assets": [
     "medical"
@@ -2511,7 +2511,7 @@
   {
    "about": "Investor P. Nick Wilson bought a two-story flex building at 3700 Tachevah Dr in the Gene Autry Trail Business Center, Palm Springs, from Bernard White & Sons for $6.4M ($151/SF). CoStar's headline reports the sale as a 1031 exchange.",
    "added": "2026-12-02T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "IE",
    "assets": [
     "industrial"
@@ -2922,6 +2922,88 @@
    "wealth": "1031 exchange proceeds",
    "whyLead": "1031 buyer paid $13.7M for I-15 industrial in Dec 2025; the '-2' entity name hints at a repeat buyer.",
    "id": "peer-properties-2"
+  },
+  {
+   "about": "San Clemente-based Sambazon acquired San Diego-based Pitaya Foods in November 2026, as OCBJ reported Nov. 16, 2026. Chuck Casano founded Pitaya in 2009 with co-founder Ben Hiddlestone; the price was undisclosed, and Casano was named executive vice president of sales of the combined company.",
+   "added": "2026-12-10T15:30:00Z",
+   "addedNew": true,
+   "area": "SD",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "San Diego",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "none",
+   "eventDate": "2026-11",
+   "eventSize": null,
+   "flags": [
+    "The acquisition price was undisclosed, so the deal size is unknown.",
+    "The source does not describe the founders' ownership at the sale or say who received proceeds.",
+    "The source says the deal happened in November 2026; the exact closing date is not given."
+   ],
+   "formed": "Company founded 2009; sold Nov 2026",
+   "gatekeepers": [
+    {
+     "domain": "whipstitchcapital.com",
+     "firm": "Whipstitch Capital",
+     "name": "Whipstitch Capital",
+     "role": "Exclusive financial advisor to Pitaya Foods",
+     "src": "https://www.ocbj.com/food/restaurants/sambazon-acquires-pitaya-foods/"
+    }
+   ],
+   "headline": "Chuck Casano — Pitaya Foods Sale to Sambazon",
+   "hook": "San Diego brand founded 2009 sold to Sambazon; advisor Whipstitch Capital",
+   "name": "Chuck Casano (Pitaya Foods founder)",
+   "office": null,
+   "people": "Chuck Casano; Ben Hiddlestone",
+   "pins": [
+    {
+     "approx": true,
+     "label": "San Diego (approx.)",
+     "lat": 32.7157,
+     "lon": -117.1611
+    }
+   ],
+   "principals": "Chuck Casano (founder, Pitaya Foods; named EVP of sales after the deal); Ben Hiddlestone (co-founder, Pitaya Foods)",
+   "principalsShort": "Chuck Casano (founder)",
+   "proceedsUnconfirmed": true,
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-11-16",
+     "kind": "exit",
+     "src": "https://www.ocbj.com/food/restaurants/sambazon-acquires-pitaya-foods/",
+     "text": "Sambazon acquired San Diego-based Pitaya Foods in November; price undisclosed; Whipstitch Capital was Pitaya's exclusive financial advisor."
+    }
+   ],
+   "sourceChecked": "2026-12-10",
+   "sources": [
+    {
+     "date": "2026-11-16",
+     "pub": "Orange County Business Journal",
+     "title": "Sambazon Acquires Pitaya Foods",
+     "url": "https://www.ocbj.com/food/restaurants/sambazon-acquires-pitaya-foods/"
+    }
+   ],
+   "stage": "money",
+   "stageTag": "Acquired Nov 2026 · Terms Undisclosed",
+   "status": "Founder exit",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-11",
+   "unmask": "No company or advisor phone was verified this run. 1) Search Pitaya Foods on California Secretary of State bizfile Online for its officers, agent for service and filing history around the November 2026 sale. 2) San Diego County Assessor/Recorder/County Clerk: search Pitaya Foods and its officers' entities as grantor or grantee for any commercial property holdings.",
+   "wealth": "Sale of Pitaya Foods to Sambazon (Nov 2026)",
+   "whyLead": "Sambazon acquired Pitaya Foods, the San Diego company Chuck Casano founded in 2009, in November 2026; terms were undisclosed and founder proceeds aren't public.",
+   "id": "pitaya-foods-casano"
   },
   {
    "about": "A private investor completing a 1031 exchange out of a Los Angeles multifamily investment bought 555 Raven St in San Diego (36,643 SF net-leased office, occupied by Montbleau & Associates) for $10.2M from a Chicago-based institutional fund.",
@@ -3631,7 +3713,7 @@
   {
    "about": "A 1031 exchange buyer bought Santa Fe Springs Business Park, three fully leased shallow-bay industrial buildings (53,300 SF, eight tenants) at 11721-11741 Telegraph Rd, for $14M from StarPoint Properties.",
    "added": "2026-12-02T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "LA",
    "assets": [
     "industrial"
@@ -3655,7 +3737,7 @@
    },
    "city": "Santa Fe Springs",
    "closedVia": [
-    "Mark Shaffer +3, CBRE"
+    "Mark Shaffer, Grant Goldman, Matt Harris and Anthony DeLorenzo, CBRE"
    ],
    "confidence": "Medium",
    "creLink": "confirmed",
@@ -3805,7 +3887,7 @@
   {
    "about": "An out-of-state high-net-worth buyer bought Signal Hill Commerce Center (2698 Junipero Ave, 2300 Walnut Ave, 2700 Rose Ave; 89,438 SF, 87% leased to 46 tenants) for $24M ($268/SF) from DRA.",
    "added": "2026-12-02T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "LA",
    "assets": [
     "industrial"
@@ -3829,7 +3911,7 @@
    },
    "city": "Signal Hill",
    "closedVia": [
-    "Michael Longo +5, CBRE"
+    "Michael Longo, Eric Cox, Grant Goldman, Mark Shaffer, Anthony DeLorenzo and Brian Held, CBRE"
    ],
    "confidence": "Medium",
    "creLink": "confirmed",
@@ -4021,7 +4103,7 @@
   {
    "about": "Anheuser-Busch agreed to buy the distribution rights of Straub Distributing Company in Anaheim, a beer distributor family-owned for nearly 80 years; Straub approached Anheuser-Busch, and closing is expected early next year. Terms were not disclosed.",
    "added": "2026-12-02T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
@@ -4673,7 +4755,7 @@
   {
    "about": "A private investor bought Fresenius Woodland Hills, a 21,080 SF single-tenant dialysis clinic at 20931 Burbank Blvd in Woodland Hills, from Adler Realty Investments. The tenant has about 13 years of lease term remaining; the price was not disclosed.",
    "added": "2026-12-02T20:00:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "LA",
    "assets": [
     "medical"
@@ -4697,8 +4779,8 @@
    },
    "city": "Woodland Hills",
    "closedVia": [
-    "Chris Bodnar +5, CBRE",
-    "Toby Scrivner, Scott Briggs & Kelly Largent, Northmarq"
+    "Chris Bodnar, Brannan Knott, Zack Holderman, Anthony Sardo, Cole Reethof and Jesse Greshin, CBRE",
+    "Toby Scrivner, Scott Briggs and Kelly Largent, Northmarq"
    ],
    "confidence": "Medium",
    "creLink": "confirmed",
