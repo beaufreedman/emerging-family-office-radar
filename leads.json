@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-10T17:26:56Z",
- "updated": "2026-12-10",
- "count": 55,
+ "lastUpdated": "2026-12-11T16:10:01Z",
+ "updated": "2026-12-11",
+ "count": 56,
  "leads": [
   {
    "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; an Aug 21 FCC transfer-of-control filing shows CONX taking 60.93% and Adderton keeping 19.42%. Adderton keeps running the company.",
@@ -759,6 +759,80 @@
    "wealth": "Pooled capital of local private investors",
    "whyLead": "A local investor group pooled $24M for a 150K SF El Cajon building in Sep 2026; may be building a portfolio.",
    "id": "el-cajon-investor-lp"
+  },
+  {
+   "about": "Falcon Gases, a New York-based packaged gas distributor backed by Odyssey Investment Partners, acquired Encore Gas & Supply, the Long Beach gas and welding supply distributor Ben Anderson co-founded in 2014, as reported Oct. 21, 2026. Terms were not disclosed; Encore runs a Signal Hill gas facility and showrooms in Long Beach, Ontario and Valencia.",
+   "added": "2026-12-11T15:20:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Long Beach",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "none",
+   "eventDate": "2026-10-21",
+   "eventSize": null,
+   "flags": [
+    "Terms were not disclosed, so the deal size is unknown.",
+    "The source names Anderson as a co-founder but does not state who owned the company, who sold, or whether he received proceeds.",
+    "The date is the article's publication date; the closing date is not given."
+   ],
+   "formed": "Company founded 2014; sold Oct 2026",
+   "gatekeepers": [],
+   "headline": "Ben Anderson — Encore Gas & Supply Sale",
+   "hook": "Long Beach gas distributor co-founded 2014 sold to Falcon Gases",
+   "name": "Ben Anderson (Encore Gas & Supply co-founder)",
+   "office": null,
+   "people": "Ben Anderson",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Long Beach (approx.)",
+     "lat": 33.77005,
+     "lon": -118.19374
+    }
+   ],
+   "principals": "Ben Anderson (president and co-founder, Encore Gas & Supply)",
+   "principalsShort": "Ben Anderson (co-founder)",
+   "proceedsUnconfirmed": true,
+   "profile": "emerging",
+   "signals": [
+    {
+     "date": "2026-10-21",
+     "kind": "exit",
+     "src": "https://labusinessjournal.com/energy-2/packaged-gas-firm-takes-local-bet/",
+     "text": "Falcon Gases (majority-backed by Odyssey Investment Partners) acquired Long Beach-based Encore Gas & Supply; terms not disclosed. Co-founder Ben Anderson is Encore's president."
+    }
+   ],
+   "sourceChecked": "2026-12-11",
+   "sources": [
+    {
+     "date": "2026-10-21",
+     "pub": "Los Angeles Business Journal",
+     "title": "Packaged Gas Firm Takes Local Bet",
+     "url": "https://labusinessjournal.com/energy-2/packaged-gas-firm-takes-local-bet/"
+    }
+   ],
+   "stage": "money",
+   "stageTag": "Acquired · Reported Oct 21, 2026 · Terms Undisclosed",
+   "status": "Founder exit",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-10-21",
+   "unmask": "No company phone was verified this run. 1) Search Encore Gas & Supply (and its predecessor name Encore Welding Supply) on California Secretary of State bizfile Online for its officers, agent for service and filing history around the October 2026 sale. 2) Los Angeles County Registrar-Recorder/County Clerk: search the company and its officers' entities as grantor or grantee for the Signal Hill facility and any other commercial property holdings.",
+   "wealth": "Sale of Encore Gas & Supply to Falcon Gases (reported Oct 2026)",
+   "whyLead": "PE-backed Falcon Gases acquired Encore Gas & Supply, the Long Beach distributor Ben Anderson co-founded in 2014, as reported Oct 21, 2026; terms undisclosed.",
+   "id": "encore-gas-anderson"
   },
   {
    "about": "A family partnership (not named publicly) that bought Brickyard Industrial Park in Escondido, a 37,472 SF multi-tenant industrial property, through a 1031 exchange in October 2026.",
@@ -2762,7 +2836,7 @@
   {
    "about": "Irvine-based Iris Technology, a maker of radiation-hardened electronics for national security space that Ed O'Rourke founded in 1986, took a strategic investment from New York private equity firm OceanSound Partners, announced Oct. 28, 2026. Financial terms were not disclosed; O'Rourke retains a significant ownership stake and continues as CEO.",
    "added": "2026-12-03T15:20:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
