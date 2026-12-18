@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-18T00:24:28Z",
+ "lastUpdated": "2026-12-18T00:32:07Z",
  "updated": "2026-12-17",
  "count": 33,
  "leads": [
@@ -432,17 +432,12 @@
    "formed": "Company founded 1975; sale closed Jun 30, 2026",
    "gatekeepers": [
     {
-     "contact": {
-      "address": "26610 Agoura Road, Suite 120, Calabasas, CA 91302",
-      "office": "Calabasas Capital main line",
-      "phone": "(818) 657-6130",
-      "src": "https://calabasascapital.com/calabasas-capital-advises-family-tree-produce-on-sale-to-sunrise-produce-an-affiliate-of-investcorp/"
-     },
      "domain": "calabasascapital.com",
      "firm": "Calabasas Capital",
      "name": "David Bonrouhi",
      "role": "Exclusive financial advisor to Family Tree Produce (Managing Director)",
-     "src": "https://calabasascapital.com/calabasas-capital-advises-family-tree-produce-on-sale-to-sunrise-produce-an-affiliate-of-investcorp/"
+     "src": "https://calabasascapital.com/calabasas-capital-advises-family-tree-produce-on-sale-to-sunrise-produce-an-affiliate-of-investcorp/",
+     "title": "Managing Director"
     }
    ],
    "headline": "Fidel Guzman — Family Tree Produce Exit",
@@ -544,10 +539,16 @@
    "people": "George Charles Gowland Separate Property Trust",
    "pins": [
     {
-     "lat": 33.0405,
-     "lon": -117.2925,
-     "label": "548-568 S Coast Hwy 101, Encinitas (approx.)",
-     "approx": true
+     "lat": 33.04473,
+     "lon": -117.29374,
+     "label": "548-568 S Coast Hwy 101 ($4.7M)",
+     "approx": false
+    },
+    {
+     "lat": 33.04499,
+     "lon": -117.29459,
+     "label": "571 2nd St ($3.6M)",
+     "approx": false
     }
    ],
    "principals": "George Charles Gowland Separate Property Trust",
@@ -613,9 +614,9 @@
    "name": "Horowitz Group",
    "office": {
     "address": "5030 Campus Drive, Suite A, Newport Beach, CA 92660",
-    "phone": "(949) 831-5158",
     "src": "https://horowitzgroup.com/contact/",
-    "website": "https://horowitzgroup.com/"
+    "website": "https://horowitzgroup.com/",
+    "note": "Main office and switchboard lines are not shown; only verified direct lines of named people are."
    },
    "people": "David Horowitz (Chairman), Adam Horowitz (CEO), Matt Cornue (CIO), Angela Kralovec (VP, Real Estate)",
    "pins": [
@@ -705,7 +706,37 @@
     {
      "lat": 34.01564,
      "lon": -118.34965,
-     "label": "3910 Coco Ave (one of six)",
+     "label": "3910 Coco Ave",
+     "approx": false
+    },
+    {
+     "lat": 34.01699,
+     "lon": -118.34717,
+     "label": "4601 Coliseum St",
+     "approx": false
+    },
+    {
+     "lat": 34.01452,
+     "lon": -118.35113,
+     "label": "4000 Nicolet Ave",
+     "approx": false
+    },
+    {
+     "lat": 34.01561,
+     "lon": -118.35351,
+     "label": "3942 Stevely Ave",
+     "approx": false
+    },
+    {
+     "lat": 34.02099,
+     "lon": -118.36714,
+     "label": "3600-3610 Carmona Ave",
+     "approx": false
+    },
+    {
+     "lat": 34.05183,
+     "lon": -118.37351,
+     "label": "6068 Alcott St",
      "approx": false
     }
    ],
@@ -764,6 +795,7 @@
    "eventDate": "2026-07-23",
    "eventSize": 5280000,
    "flags": [
+    "Long-term hold: the same family owned the building for several decades.",
     "The source names only the buyer-side brokers.",
     "The date is the press release date; the recorded closing date may be a few days earlier."
    ],
@@ -1087,8 +1119,7 @@
    "name": "Gil Martin (Martin Furniture founder)",
    "office": {
     "address": "2345 Britannia Blvd., San Diego, CA 92154",
-    "note": "Martin Furniture's company line, now a Teamshares business; not a personal line. The founder is retiring after a short transition.",
-    "phone": "1-619-671-5100",
+    "note": "Main office and switchboard lines are not shown; only verified direct lines of named people are.",
     "src": "https://www.martinfurniture.com/",
     "website": "https://www.martinfurniture.com/"
    },
@@ -1163,24 +1194,12 @@
    "formed": "Company sale announced Jul 2026; personal share not public",
    "gatekeepers": [
     {
-     "contact": {
-      "address": "777 East Wisconsin Avenue, Milwaukee, WI 53202",
-      "office": "Baird corporate headquarters (main line)",
-      "phone": "800-792-2473",
-      "src": "https://www.rwbaird.com/contact-us/"
-     },
      "firm": "Baird",
      "name": "Baird",
      "role": "Exclusive financial advisor to DZYNE on the sale to Ondas",
      "src": "https://www.rwbaird.com/transactions/investment-banking/dealcard/6748/"
     },
     {
-     "contact": {
-      "address": "10250 Constellation Boulevard, Suite 1850, Los Angeles, CA 90067",
-      "office": "Baker McKenzie Los Angeles office",
-      "phone": "+1 310 201 4728",
-      "src": "https://www.bakermckenzie.com/en/locations/north-america/united-states"
-     },
      "firm": "Baker McKenzie",
      "name": "Baker McKenzie",
      "role": "Legal counsel to Highlander Partners and DZYNE",
@@ -1280,8 +1299,7 @@
    "name": "MGR (Michael Rademaker)",
    "office": {
     "address": "3800 E. Concours St., Suite 350, Ontario, CA 91764",
-    "note": "Phone is the main line shown in the header of MGR's website.",
-    "phone": "(800) 777-7647",
+    "note": "Main office and switchboard lines are not shown; only verified direct lines of named people are.",
     "src": "https://mgrrealestate.realgeeks.com/about/michael-rademaker/",
     "website": "https://mgrrealestate.com/"
    },
@@ -1446,9 +1464,9 @@
    "name": "Moss Group",
    "office": {
     "address": "1622 Berkeley Street, Santa Monica, CA 90404",
-    "phone": "(818) 996-2000",
     "src": "http://www.mossgroup.com/contact",
-    "website": "http://www.mossgroup.com/"
+    "website": "http://www.mossgroup.com/",
+    "note": "Main office and switchboard lines are not shown; only verified direct lines of named people are."
    },
    "people": "Principals not named on the firm's site",
    "pins": [
@@ -1516,16 +1534,17 @@
    "formed": "NovoMed started 3 months after the CathWorks sale closed",
    "gatekeepers": [
     {
-     "contact": {
-      "address": null,
-      "office": "Goodwin, Boston office (Partner)",
-      "phone": "+1 (617) 570-1013",
-      "src": "https://www.goodwinlaw.com/en/people/a/akbari-yasin"
-     },
      "firm": "Goodwin",
      "name": "Yasin Akbari",
      "role": "Led Goodwin team advising CathWorks on the $585M sale to Medtronic",
-     "src": "https://www.goodwinlaw.com/en/news-and-events/news/2026/04/announcements-lifesciences-goodwin-advises-cathworks"
+     "src": "https://www.goodwinlaw.com/en/news-and-events/news/2026/04/announcements-lifesciences-goodwin-advises-cathworks",
+     "title": "Partner",
+     "contact": {
+      "phone": "+1 617 570 1013",
+      "direct": true,
+      "office": "Goodwin, Boston office (direct line on official bio)",
+      "src": "https://www.goodwinlaw.com/en/people/a/akbari-yasin"
+     }
     }
    ],
    "headline": "Ramin Mousavi — Up to $585M CathWorks Exit",
@@ -1624,16 +1643,17 @@
    "formed": "Company sale announced Oct 2026; no family office found yet",
    "gatekeepers": [
     {
-     "contact": {
-      "address": "525 Market Street, Suite 3000, San Francisco, CA 94105",
-      "office": "Mintz, San Francisco office",
-      "phone": "(415) 432-6000",
-      "src": "https://www.mintz.com/offices/san-francisco"
-     },
      "firm": "Mintz",
      "name": "Robert E. Burwell",
      "role": "Advised Dr. Zein Obagi and Samar Obagi on the ZO Skin Health sale",
-     "src": "https://www.mintz.com/insights-center/news-press/mintz-advises-zor-skin-health-founders-connection-its-sale-galderma"
+     "src": "https://www.mintz.com/insights-center/news-press/mintz-advises-zor-skin-health-founders-connection-its-sale-galderma",
+     "title": "Member",
+     "contact": {
+      "phone": "+1.415.432.6107",
+      "direct": true,
+      "office": "Mintz, San Francisco office (direct line on official bio)",
+      "src": "https://www.mintz.com/our-people/robert-e-burwell"
+     }
     }
    ],
    "headline": "Obagi Family — $1.5B ZO Skin Exit",
@@ -1720,8 +1740,7 @@
    "name": "Ed O'Rourke (Iris Technology founder)",
    "office": {
     "address": "2811 McGaw Avenue, Irvine, CA 92614-0101",
-    "note": "Company main office line as printed on the official contact page.",
-    "phone": "949-975-8410",
+    "note": "Main office and switchboard lines are not shown; only verified direct lines of named people are.",
     "src": "https://www.iristechnology.com/contact",
     "website": "https://www.iristechnology.com"
    },
@@ -2035,12 +2054,6 @@
    "formed": "Company founded 1971; sale announced Jan 2026",
    "gatekeepers": [
     {
-     "contact": {
-      "address": "1900 Avenue of the Stars, 7th Floor, Los Angeles, CA 90067",
-      "office": "Los Angeles office main line",
-      "phone": "310.203.8080",
-      "src": "https://www.jeffer.com/contact-us.html"
-     },
      "domain": "jeffer.com",
      "firm": "JMBM (now Jeffer Mangels & Mitchell LLP)",
      "name": "David Ma",
@@ -2354,36 +2367,18 @@
    "formed": "Champions sale to Blackstone announced Feb 2026; his stake not public",
    "gatekeepers": [
     {
-     "contact": {
-      "address": null,
-      "office": "William Blair corporate headquarters, Chicago",
-      "phone": "+1 312 236 1600",
-      "src": "https://www.williamblair.com/Contact-Us"
-     },
      "firm": "William Blair",
      "name": "William Blair",
      "role": "Lead financial advisor to Champions Group (Odyssey portfolio company)",
      "src": "https://www.williamblair.com/News/Champions-Group-and-Blackstone-Transaction"
     },
     {
-     "contact": {
-      "address": "777 East Wisconsin Avenue, Milwaukee, WI 53202",
-      "office": "Baird corporate headquarters (main line)",
-      "phone": "800-792-2473",
-      "src": "https://www.rwbaird.com/contact-us/"
-     },
      "firm": "Piper Sandler / Baird",
      "name": "Piper Sandler and Baird",
      "role": "Co-financial advisors to Champions Group",
      "src": "https://www.ocbj.com/oc-homepage/blackstone-to-acquire-irvines-champions-group/"
     },
     {
-     "contact": {
-      "address": "650 Town Center Drive, 20th Floor, Costa Mesa, CA 92626",
-      "office": "Latham & Watkins Orange County office (Costa Mesa)",
-      "phone": "+1.714.540.1235",
-      "src": "https://www.lw.com/en/offices"
-     },
      "firm": "Latham & Watkins",
      "name": "Latham & Watkins",
      "role": "Legal counsel to Odyssey Investment Partners (the seller)",
@@ -2495,10 +2490,10 @@
      "approx": false
     },
     {
-     "lat": 34.1535,
-     "lon": -118.4478,
-     "label": "4742 Sepulveda Blvd, Sherman Oaks ($6.98M, approx.)",
-     "approx": true
+     "lat": 34.15781,
+     "lon": -118.46609,
+     "label": "4742 Sepulveda Blvd, Sherman Oaks ($6.98M)",
+     "approx": false
     }
    ],
    "principals": "Southview Investment Company",
@@ -2726,7 +2721,13 @@
     {
      "lat": 34.08788,
      "lon": -118.38282,
-     "label": "884 N Palm Ave, West Hollywood",
+     "label": "884 N Palm Ave",
+     "approx": false
+    },
+    {
+     "lat": 34.0882,
+     "lon": -118.38295,
+     "label": "939 N Palm Ave",
      "approx": false
     }
    ],
@@ -2786,6 +2787,7 @@
    "eventSize": 81000000,
    "flags": [
     "Sale price is above the $5M–$30M core range.",
+    "Long-term hold: the family owned the campus for more than 30 years.",
     "The date is the press release date; the recorded closing date may be a few days earlier."
    ],
    "formed": "Not public",
@@ -2806,7 +2808,7 @@
     {
      "lat": 33.90608,
      "lon": -117.83738,
-     "label": "3700 Prospect Ave, Yorba Linda",
+     "label": "3700-3960 Prospect Ave, Yorba Linda",
      "approx": false
     }
    ],

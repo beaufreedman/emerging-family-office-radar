@@ -146,6 +146,9 @@ html,body{overflow-x:hidden}
 .dcr{font-size:12.5px;color:var(--ink2);margin-bottom:4px}
 .tie{font-size:12.5px;margin:0 0 10px;padding:7px 10px;border-radius:8px;background:var(--em-bg);color:var(--ink)}
 .hbtn.bb{border-color:#4f46e5;background:#1e1b4b}
+.call.enr{color:var(--in);border-color:var(--in-ln);background:var(--in-bg);cursor:default;white-space:normal}.call.enr .cn{max-width:220px}
+.enrb,.vbadge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.03em;border-radius:8px;padding:2px 8px}.enrb{color:var(--in);background:var(--in-bg);border:1px solid var(--in-ln)}.vbadge{color:var(--em);background:var(--em-bg);border:1px solid var(--em-ln)}
+.credit{text-align:center;font-size:11.5px;color:var(--mut);padding:22px 12px 30px;letter-spacing:.02em}
 .call.trace{color:var(--am);border-color:var(--am-bg);background:var(--am-bg);cursor:pointer}
 .more{font-weight:700;font-size:12.5px;color:var(--ink);white-space:nowrap;padding-left:2px}
 .onmap{border:1px solid var(--line2);background:var(--panel);color:var(--ink2);border-radius:7px;padding:4px 9px;font-size:12px;font-weight:650;cursor:pointer;white-space:nowrap}
@@ -385,7 +388,7 @@ dialog::backdrop{background:var(--scrim)}
       <input id="q" type="search" placeholder="Search entity, principal, or city…" aria-label="Search"></div>
     <select id="f-sub" aria-label="Submarket"><option value="">All submarkets</option><option value="LA">Los Angeles</option><option value="OC">Orange County</option><option value="IE">Inland Empire</option><option value="SD">San Diego</option><option value="VC">Ventura</option></select>
     <select id="f-asset" aria-label="Asset focus"><option value="">All asset types</option><option>Industrial</option><option>Medical Office</option><option>Office</option><option>Multifamily</option><option>Retail</option><option>Multi-Asset</option></select>
-    <select id="f-route" aria-label="Access route"><option value="">All Access Routes</option><option value="direct">Direct Principal Line</option><option value="gatekeeper">M&amp;A / Legal Advisor</option><option value="trace">Deed / SOS Trace Needed</option></select>
+    <select id="f-route" aria-label="Access route"><option value="">All Access Routes</option><option value="direct">Verified Direct Line</option><option value="named">Named Contact · Enrichment Needed</option><option value="trace">Deed / SOS Trace Needed</option></select>
     <select id="f-sort" aria-label="Sort by"><option value="priority">Sort: Best Rated / Highest Priority</option><option value="newest">Sort: Newest Date</option><option value="size">Sort: Headline Deal Size (High → Low)</option><option value="loc">Sort: Location (A–Z by Submarket)</option></select>
     <button class="untap" id="untap" data-tour="untapped-filter" type="button" aria-pressed="false" title="Founders and families who just sold a company: fresh liquidity looking for a home">Company Exits</button>
     <button class="untap sell" id="sellers" type="button" aria-pressed="false" title="Private and family owners who just sold a property: their proceeds often go into a 1031 exchange">Property Sellers (Incoming 1031)</button>
@@ -416,6 +419,7 @@ dialog::backdrop{background:var(--scrim)}
   </div>
   <footer>Every lead links to the public source it came from. Phone numbers are business lines printed by the firm itself; anything not published is marked Needs Lookup.</footer>
 </main>
+<footer class="credit">Built by Beau Freedman · Chapman University Real Estate</footer>
 
 <div class="scrim" id="scrim"></div>
 <div class="tour-dim" id="tour-dim" hidden></div>
@@ -444,7 +448,7 @@ dialog::backdrop{background:var(--scrim)}
     <label>Asset focus<select name="asset"><option value="industrial">Industrial</option><option value="medical">Medical Office</option><option value="office">Office</option><option value="all">Multi-Asset</option></select></label>
     <label>Gatekeeper / advisor<input name="gkName" placeholder="Name"></label>
     <label>Gatekeeper firm<input name="gkFirm"></label>
-    <label>Gatekeeper phone (business line)<input name="gkPhone" placeholder="Needs Lookup"></label>
+    <label>Gatekeeper direct line (named person, from an official bio)<input name="gkPhone" placeholder="Needs Lookup"></label>
     <label class="full">Why this is a lead (one sentence)<input name="whyLead"></label>
     <label class="full">What happened<textarea name="about" rows="2" required></textarea></label>
     <label>Source title<input name="srcTitle" required></label>
@@ -475,13 +479,22 @@ function assetFocus(f){const a=(f.assets||[]).filter(x=>x!=='residential');if(!a
 /* Competing brokerages stay out of primary contact slots; they appear only as deal context in the drawer. */
 const BROKER=/cbre|matthews|marcus & millichap|kidder|voit|cushman|klabin|lee & associates|northmarq|newmark|colliers|\bjll\b|pacifica capital|madison street|avison|daum|nai capital/i;
 const isBroker=g=>BROKER.test(String((g&&g.firm)||'')+' '+String((g&&g.role)||'').replace(/represented|seller|buyer/gi,''))&&!/advis|counsel|bank/i.test(String(g&&g.role||''));
-const advisors=f=>(f.gatekeepers||[]).filter(g=>!BROKER.test(String(g.firm||'')));
-const brokers=f=>(f.gatekeepers||[]).filter(g=>BROKER.test(String(g.firm||'')));
-function route(f){if(f.office&&f.office.phone)return'direct';if(advisors(f).some(gkPhone))return'gatekeeper';return'trace'}
-const ROUTE={direct:['Direct Principal Line','p-em'],gatekeeper:['M&A / Legal Advisor','p-in'],trace:['Deed / SOS Trace Needed','p-sl']};
+/* property brokers are deal context only: matched by firm, or by a buy/sell representation role for firms not on the list */
+const BROKER_ROLE=/represented (the )?(seller|buyer|both|owner)|procured the buyer|listing (broker|agent)|exclusive (listing|marketing)/i;
+const isBrk=g=>BROKER.test(String(g.firm||''))||BROKER_ROLE.test(String(g.role||''));
+const advisors=f=>(f.gatekeepers||[]).filter(g=>!isBrk(g));
+const brokers=f=>(f.gatekeepers||[]).filter(isBrk);
+function route(f){const n=namedContacts(f);if(n.some(c=>c.phone))return'direct';if(n.length)return'named';return'trace'}
+const ROUTE={direct:['Verified Direct Line','p-em'],named:['Named Contact · Enrichment Needed','p-in'],trace:['Deed / SOS Trace Needed','p-sl']};
 /* Emerald = company exit / family office; Indigo = property seller / listing */
 function kind(f){return/^(sale|disposition|acquisition)$/.test(f.trigger||'')?'in':'em'}
-const gkPhone=g=>g&&g.contact&&g.contact.phone;
+const gkPhone=g=>g&&g.contact&&g.contact.direct&&g.contact.phone;
+/* a gatekeeper counts as a named contact only when it is a specific person, not a firm or team */
+const isPerson=g=>{const n=String(g&&g.name||'').trim(),w=n.split(/\s+/);return!!n&&n!==String(g.firm||'').trim()&&!/[&\/;]| and |team|not listed|brokerage/i.test(n)&&w.length>=2&&w.length<=4};
+/* Only a verified direct line of a named person is ever shown; switchboards and 800 numbers are never stored or displayed. */
+function namedContacts(f){const a=advisors(f).filter(isPerson).map(g=>({name:g.name,title:g.title||'',firm:g.firm||'',role:g.role||'',src:g.src,phone:gkPhone(g)||null,psrc:g.contact&&g.contact.src,poff:g.contact&&g.contact.office}));
+  const ps=String(f.principalsShort||'');if(f.trigger==='liquidity'&&ps&&!/needs lookup|not named|not public|not verified/i.test(ps)){const m=ps.match(/^([^(]+?)\s*(?:\((.*)\))?$/);if(m&&m[1].trim().split(/\s+/).length>=2&&!/,| and /.test(m[1]))a.push({name:m[1].trim(),title:m[2]||'Principal',firm:'',role:'Principal named in the source',src:(primarySrc(f)||{}).url,phone:null,principal:true})}
+  return a.sort((x,y)=>(y.phone?1:0)-(x.phone?1:0))}
 const tel=p=>'tel:'+String(p).replace(/[^\d+]/g,'');
 function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return'source'}}
 function primarySrc(f){const s=(f.sources||[])[0];if(s&&safeUrl(s.url))return{url:s.url};const g=(f.signals||[]).find(x=>safeUrl(x.src));return g?{url:g.src}:null}
@@ -499,10 +512,9 @@ const inWindow=f=>{const d=tdate(f);return !d||Date.now()-d<=548*DAY};
 const isNew=f=>bucket(f)==='new';
 function shortNames(s){s=String(s||'');const p=s.split(/,| and /).map(x=>x.trim()).filter(Boolean);return p.length>2?p[0]+' +'+(p.length-1):s}
 const stop='onclick="event.stopPropagation()"';
-function routeBlock(f){const r=route(f);
-  if(r==='direct'){const o=f.office;return`<div class="rt">${esc(f.name.split('(')[0].trim())}</div><div class="sm"><a class="ph" href="${tel(o.phone)}" ${stop}>${esc(o.phone)}</a></div>`}
-  if(r==='gatekeeper'){const g=(f.gatekeepers||[]).find(gkPhone)||(f.gatekeepers||[])[0];const p=gkPhone(g);
-    return`<div class="rt">${esc(shortNames(g.name))}</div><div class="sm">${esc(g.firm)} · ${p?`<a class="ph" href="${tel(p)}" ${stop}>${esc(p)}</a>`:'<span class="need">Needs Lookup</span>'}</div>`}
+function routeBlock(f){const r=route(f),n=namedContacts(f);
+  if(r==='direct'){const c=n.find(x=>x.phone);return`<div class="rt">${esc(c.name)}</div><div class="sm">${esc(c.firm)} · <a class="ph" href="${tel(c.phone)}" ${stop}>${esc(c.phone)}</a></div>`}
+  if(r==='named'){const c=n[0];return`<div class="rt">${esc(c.name)}</div><div class="sm">${esc([c.title,c.firm].filter(Boolean).join(', '))} · <span class="need">Direct Line: Enrichment Needed</span></div>`}
   const g=(f.gatekeepers||[])[0];
   return`<div class="rt">Ownership trace</div><div class="sm">County deed → CA bizfile${g?' · or ask '+esc(g.firm):''}</div>`}
 
@@ -550,8 +562,11 @@ function logoHTML(name,fallbackLabel,k,small){const b=brandOf(name);const cls=`l
   const t=fallbackLabel==='1031'?'1031':mono(fallbackLabel||name);return`<span class="${cls}" aria-hidden="true">${badgeSVG(t,null,'#ffffff',KC[k]||KC.sl)}</span>`}
 function entityLogo(f,small){const k=kind(f);if(logoOf(f.name)||brandOf(f.name))return logoHTML(f.name,(f.headline||f.name).split('—')[0],k,small);
   return logoHTML('',is1031(f)?'1031':(f.headline||f.name).split('—')[0],k,small)}
-function x1031(f){if(f.trigger!=='sale')return'';const d=tdate(f);if(!d)return'';
-  return`<span class="x1031 amb" title="Sale reported ${d.toLocaleDateString('en-US',{month:'short',year:'numeric'})}. Sellers often roll proceeds into a 1031 exchange (45 days to identify, 180 days to close), but the source does not confirm an exchange.">Sold ${d.toLocaleDateString('en-US',{month:'short',year:'numeric'})} · Possible 1031 Proceeds</span>`}
+function win1031(f){if(f.trigger!=='sale'||isLegacy(f))return-1;const s=String(f.triggerDate||f.eventDate||'');if(!/^\d{4}-\d{2}-\d{2}/.test(s))return-1;const d=Math.floor((Date.now()-tdate(f))/DAY);return d<0?-1:Math.max(d,1)}
+function x1031(f){const day=win1031(f);if(day<1||day>180)return'';const sold=tdate(f).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  const tip=`Counted from the reported sale date (${sold}). IF the seller is doing a 1031 exchange, a replacement must be identified by day 45 and closed by day 180. The source does not confirm an exchange.`;
+  return day<=45?`<span class="x1031 amb" title="${esc(tip)}">1031 ID Window · Day ${day} of 45 · ${45-day}d left</span>`:`<span class="x1031 ros" title="${esc(tip)}">1031 Close Window · Day ${day} of 180 · ${180-day}d left</span>`}
+
 function firstName(g){if(!g)return'there';const n=String(g.name||'').trim();if(!n||n===g.firm||/[&\/]/.test(n)||n.split(/\s+/).length<2)return'there';return n.split(/\s+/)[0]}
 function scripts(f){const r=route(f),c=contactOf(f),gs=advisors(f);const g=gs.find(gkPhone);
   const act=((f.headline||'').split('—')[1]||trig(f)).trim().replace(/\b(Acquisition|Buy|Exit|Industrial|Office|Office-Flex|Park|Sale|Listing|Control|Business|Class|Industrial Trio|MOB|Medical|Buyer|Benchmark)\b/g,w=>w==='MOB'?w:w.toLowerCase());const ent=(f.headline||f.name).split('—')[0].trim();
@@ -570,11 +585,7 @@ function scripts(f){const r=route(f),c=contactOf(f),gs=advisors(f);const g=gs.fi
     email=`Subject: ${subj} ${asset} — quick intro\n\nHi,\n\nI saw ${anon?'your recent '+actX:poss+' '+actX} and wanted to introduce myself; I focus on private-capital ${asset} deals across ${sub}. I'd be glad to share recent comps and a few opportunities that are not broadly marketed. Would 15 minutes next week work?\n\n[Your Name]\n[Your Firm] · [Phone]`}
   return{call,email,who:viaG?`Gatekeeper / advisor route · ${g.name}${g.firm&&g.firm!==g.name?' ('+g.firm+')':''}`:(f.office&&f.office.phone?'Direct reception route':'Owner route (after the deed / SOS trace)')}}
 async function copyText(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();toast(ok?msg:'Copy not available here')}}
-function contactOf(f){
-  const o=f.office;if(o&&o.phone)return{name:shortNames(f.name.split('(')[0].trim()),phone:o.phone};
-  const g=advisors(f).find(gkPhone);if(g){const ps=String(g.contact.phone);const m=ps.match(/^([A-Z][a-z]+)\s+(\+?[\d(][\d\s().-]{6,}\d)/);const nm=String(g.name).split(/,| and /)[0].trim();const parts=String(g.name).split(/,| and /).filter(x=>x.trim()).length;
-    return{name:m?m[1]:nm+(parts>1?' +'+(parts-1):''),phone:m?m[2]:(ps.match(/\+?[\d(][\d\s().-]{6,}\d/)||[ps])[0],firm:g.firm,logoKey:(g.contact&&g.contact.office)||g.firm}}
-  return null}
+function contactOf(f){const c=namedContacts(f).find(x=>x.phone);return c?{name:c.name,title:c.title,phone:c.phone,firm:c.firm,logoKey:c.firm}:null}
 const BROKER_NAME=[[/cbre/i,'CBRE'],[/matthews/i,'Matthews'],[/marcus & millichap/i,'Marcus & Millichap'],[/kidder/i,'Kidder Mathews'],[/voit/i,'Voit'],[/cushman/i,'Cushman & Wakefield'],[/klabin/i,'The Klabin Co.'],[/lee & associates/i,'Lee & Associates'],[/northmarq/i,'Northmarq'],[/newmark/i,'Newmark'],[/colliers/i,'Colliers'],[/\bjll\b/i,'JLL'],[/pacifica capital/i,'Pacifica Capital'],[/madison street/i,'Madison Street'],[/avison/i,'Avison Young'],[/daum/i,'DAUM'],[/nai capital/i,'NAI Capital']];
 /* "Closed via": broker PERSON + COMPANY names only. Never a broker phone, email or logo. */
 function brokerFirm(g){const m=BROKER_NAME.find(([r])=>r.test(g.firm||''));return m?m[1]:String(g.firm||'').replace(/\s*\(.*?\)\s*/g,'').trim()}
@@ -596,8 +607,9 @@ function checkTag(f){const cs=String(f.checkSize||'');if(cs&&!/undisclosed|not p
 function rangeNote(f){if(!/^(acquisition|sale)$/.test(f.trigger||''))return'';const n=dealNum(f);if(!n)return'';return n>30e6?'Above Core Range':n<5e6?'Below Core Range':''}
 function cardHTML(f){
   const af=assetFocus(f),k=kind(f),c=contactOf(f),cv=closedVia(f);
-  const call=c?(c.firm?`<a class="call adv" href="${tel(c.phone)}" ${stop} title="${esc('Deal Advisor (M&A / Legal): '+c.name+' · '+c.firm+' — firm/office line, not a direct line to the principal')}">${logoHTML(c.logoKey||c.firm||'',null,'sl','xs')}<span class="cl">Deal Advisor</span><span class="cn">${esc(String(c.firm).replace(/\s*\(.*?\)\s*/g,' ').trim())}</span>${esc(c.phone)}</a>`
-      :`<a class="call" href="${tel(c.phone)}" ${stop} title="${esc('Direct office line: '+c.name)}">${logoHTML(c.logoKey||'',null,'sl','xs')}<span class="cl">Direct</span><span class="cn">${esc(c.name)}</span>${esc(c.phone)}</a>`)
+  const nc=namedContacts(f)[0];
+  const call=c?`<a class="call adv" href="${tel(c.phone)}" ${stop} title="${esc('Verified direct line: '+c.name+(c.title?', '+c.title:'')+' · '+c.firm+' (published on the official bio)')}">${logoHTML(c.logoKey||'',null,'sl','xs')}<span class="cl">Direct Line</span><span class="cn">${esc(c.name)}</span>${esc(c.phone)}</a>`
+    :nc?`<span class="call enr" title="${esc(nc.name+(nc.title?', '+nc.title:'')+(nc.firm?' · '+nc.firm:'')+': named in the source; no published direct line yet')}"><span class="cl">Direct Line: Enrichment Needed</span><span class="cn">${esc(nc.name)}${nc.title?', '+esc(nc.title):''}${nc.firm?' · '+esc(nc.firm):''}</span></span>`
     :`<button class="call trace" data-trace="1" type="button" title="Look up the owner in county deed records and the California Secretary of State (SOS) business database">Via County Deed / <abbr title="California Secretary of State">SOS</abbr> Trace</button>`;
   return`<article class="card ${k}" tabindex="0" role="button" data-id="${esc(f.id)}" aria-label="${esc(f.headline||f.name)}: more details">
   <div class="ctop">${entityLogo(f)}<div class="c-main"><div class="nm">${isNew(f)&&SORT!=='newest'?'<span class="newb">NEW</span>':''}${jargon(esc(f.headline||f.name))}</div><div class="hook">${jargon(esc(f.hook||why(f)))}</div></div></div>
@@ -612,7 +624,7 @@ const byDate=(a,b)=>(tdate(b)||0)-(tdate(a)||0);
 function dealNum(f){const n=+f.eventSize;if(n>0)return n;if(+f.askingPrice>0)return +f.askingPrice;const p=+((f.buys||[]).find(b=>b.price)||{}).price;return p>0?p:0}
 function ageDays(f){const d=tdate(f);return d?Math.floor((Date.now()-d)/DAY):1e9}
 /* priority: untapped company exits, recent property sellers, active listings, then leads with a direct or advisor line */
-function score(f){let s=0;if(untapped(f))s+=100;if(propSeller(f))s+=90;if(activeSeller(f))s+=80;const r=route(f);if(r==='direct')s+=30;else if(r==='gatekeeper')s+=25;if(isNew(f))s+=10;if(+f.cashComponent>0)s+=15;if(f.proceedsUnconfirmed)s-=60;return s}
+function score(f){let s=0;if(untapped(f))s+=100;if(propSeller(f))s+=90;if(activeSeller(f))s+=80;const r=route(f);if(r==='direct')s+=30;else if(r==='named')s+=15;{const w=win1031(f);if(w>=0&&w<=45)s+=40;else if(w>45&&w<=180)s+=20}if(isNew(f))s+=10;if(+f.cashComponent>0)s+=15;if(f.proceedsUnconfirmed)s-=60;return s}
 const SORTS={priority:(a,b)=>score(b)-score(a)||byDate(a,b),newest:byDate,size:(a,b)=>dealNum(b)-dealNum(a)||byDate(a,b),
   loc:(a,b)=>(AREA[a.area]||'~').localeCompare(AREA[b.area]||'~')||String(a.city||'').localeCompare(String(b.city||''))||byDate(a,b)};
 const SORT_LABEL={priority:'Highest Priority First',size:'Largest Headline Deal Size First'};
@@ -824,19 +836,20 @@ function openDrawer(id,toTrace,keepNav){const f=ALL.find(x=>x.id===id);if(!f)ret
   const af=assetFocus(f),r=route(f);
   $('#dr-p').innerHTML=`<span class="pill ${kind(f)==='em'?'p-em':'p-in'}">${esc(trig(f))}</span>${af?`<span class="pill p-sl">${esc(af)}</span>`:''}<span class="pill ${ROUTE[r][1]}">${ROUTE[r][0]}</span><span class="pill p-sl">${esc(AREA[f.area]||f.area||'')}</span>`;
   const gks=f.gatekeepers||[],o=f.office,cards=[];
-  if(o&&(o.phone||o.address||o.website))cards.push(`<div class="gcard"><div class="gtop">${entityLogo(f,1)}<div><div class="n">${esc(f.name)}</div><div class="f">Direct · published business office</div></div></div>
-    <div class="c">${o.phone?`<a class="ph" href="${tel(o.phone)}">${esc(o.phone)}</a>`:'<span class="need">Phone: Needs Lookup</span>'}${safeUrl(o.website)?`<a class="srcl" href="${esc(o.website)}" target="_blank" rel="noopener noreferrer">Website ↗</a>`:''}</div>
+  namedContacts(f).forEach(c=>cards.push(`<div class="gcard"><div class="gtop">${logoHTML(c.firm||c.name,c.firm||c.name,'sl',1)}<div><div class="n">${esc(c.name)}</div><div class="f">${esc([c.title,c.firm].filter(Boolean).join(' · '))}${c.principal?'':' · <b>Deal Advisor (M&amp;A / Legal)</b>'}</div></div></div><div class="r">${esc(c.role)}.</div>
+    <div class="c">${c.phone?`<a class="ph" href="${tel(c.phone)}">${esc(c.phone)}</a><span class="vbadge">Verified direct line</span>${safeUrl(c.psrc)?`<a class="srcl" href="${esc(c.psrc)}" target="_blank" rel="noopener noreferrer">Official bio ↗</a>`:''}`:'<span class="enrb">Direct Line: Enrichment Needed</span>'}${safeUrl(c.src)?`<a class="srcl" href="${esc(c.src)}" target="_blank" rel="noopener noreferrer">Named here ↗</a>`:''}</div></div>`));
+  const firms=advisors(f).filter(g=>!isPerson(g));if(firms.length)cards.push(`<div class="gcard"><div class="n">Advisor firms on the deal</div><div class="r">No individual is named in the source, so no line is shown.</div>${firms.map(g=>`<div class="r"><b>${esc(g.firm||g.name)}</b> · ${esc(g.role)}${safeUrl(g.src)?` · <a class="srcl" href="${esc(g.src)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}</div>`).join('')}</div>`);
+  if(o&&(o.address||o.website))cards.push(`<div class="gcard"><div class="gtop">${entityLogo(f,1)}<div><div class="n">${esc(f.name)}</div><div class="f">Published business office · main lines not shown</div></div></div>
+    <div class="c">${safeUrl(o.website)?`<a class="srcl" href="${esc(o.website)}" target="_blank" rel="noopener noreferrer">Website${/archerproperty/i.test(o.website)?' / contact form':''} ↗</a>`:''}</div>
     ${o.address?`<div class="r">${esc(o.address)}</div>`:''}${safeUrl(o.src)?`<div class="r"><a class="srcl" href="${esc(o.src)}" target="_blank" rel="noopener noreferrer">Where this is published ↗</a></div>`:''}</div>`);
-  advisors(f).forEach(g=>{const p=gkPhone(g);cards.push(`<div class="gcard"><div class="gtop">${logoHTML((g.contact&&g.contact.office&&logoOf(g.contact.office)?g.contact.office:g.firm)||g.name,g.firm||g.name,'sl',1)}<div><div class="n">${esc(g.name)}</div><div class="f">${esc(g.firm)} · <b>Deal Advisor (M&amp;A / Legal)</b></div></div></div><div class="r">${esc(g.role)}. The number below is the firm or office line, not a direct line to the principal.</div>
-    <div class="c">${p?`<a class="ph" href="${tel(p)}">${esc(p)}</a>${g.contact.office?`<span style="color:var(--mut)">${esc(g.contact.office)}</span>`:''}`:'<span class="need">Phone: Needs Lookup</span>'}${g.contact&&/^[^@\s]+@[^@\s]+\.[a-z]+$/i.test(g.contact.email||'')?`<a class="ph" href="mailto:${esc(g.contact.email)}">${esc(g.contact.email)}</a>`:''}${g.contact&&safeUrl(g.contact.src)?`<a class="srcl" href="${esc(g.contact.src)}" target="_blank" rel="noopener noreferrer">Phone source ↗</a>`:''}${safeUrl(g.src)?`<a class="srcl" href="${esc(g.src)}" target="_blank" rel="noopener noreferrer">Named here ↗</a>`:''}</div></div>`)});
-  if(!cards.length)cards.push('<div class="gcard"><div class="n">No direct line or advisor published</div><div class="r">Use the ownership trace below to reach the owner directly.</div></div>');
+  if(!cards.length)cards.push('<div class="gcard"><div class="n">No named contact published</div><div class="r">Use the ownership trace below to reach the owner directly.</div></div>');
   const bk=brokers(f);const ctx=bk.length?`<div class="dctx"><div class="dct">Deal context · brokers on the transaction</div>${bk.map(g=>`<div class="dcr"><b>${esc(g.name)}</b> · ${esc(g.firm)} — ${esc(g.role)}${safeUrl(g.src)?` · <a class="srcl" href="${esc(g.src)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}</div>`).join('')}</div>`:'';
   const cites=[],seen=new Set();
   (f.sources||[]).forEach(s=>{if(safeUrl(s.url)&&!seen.has(s.url)){seen.add(s.url);cites.push({t:s.title,m:[s.pub,s.date].filter(Boolean).join(' · '),u:s.url})}});
   [...(f.signals||[]),...(f.buys||[])].forEach(s=>{if(safeUrl(s.src)&&!seen.has(s.src)){seen.add(s.src);cites.push({t:host(s.src),m:s.date||'',u:s.src})}});
   const buys=(f.buys||[]).map(b=>`<div>${esc(b.what)}${b.where?' · '+esc(b.where):''}${b.price?' · <b>'+esc(money(b.price))+'</b>':''}</div>`).join('');
   $('#dr-b').innerHTML=`
-  <div class="sec"><h4><b>A</b>Trigger &amp; wealth origin</h4><p class="lead">${esc(why(f))}</p>${f.stageTag?`<p class="stg ${/pending|unconfirmed/i.test(f.stageTag)?'warn':''}"><b>Status:</b> ${jargon(esc(f.stageTag))}</p>`:''}${x1031(f)?`<p style="margin:-4px 0 10px">${x1031(f)}<br><span style="font-size:11.5px;color:var(--mut)">This owner just sold, so the proceeds need a new home. Many sellers reinvest through a 1031 exchange (45 days to identify a replacement, 180 days to close), but the source does not say whether this one will.</span></p>`:''}${f.localTie?`<p class="tie"><b>Warm / Local Tie:</b> ${esc(f.localTie)}${safeUrl(f.localTieSrc)?` · <a class="srcl" href="${esc(f.localTieSrc)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}</p>`:''}<p>${esc(f.about||'')}</p>
+  <div class="sec"><h4><b>A</b>Trigger &amp; wealth origin</h4><p class="lead">${esc(why(f))}</p>${f.stageTag?`<p class="stg ${/pending|unconfirmed/i.test(f.stageTag)?'warn':''}"><b>Status:</b> ${jargon(esc(f.stageTag))}</p>`:''}${x1031(f)?`<p style="margin:-4px 0 10px">${x1031(f)}<br><span style="font-size:11.5px;color:var(--mut)">Counted from the reported sale date. If this seller is doing a 1031 exchange, a replacement must be identified by day 45 and closed by day 180; the countdown disappears after day 180. The source does not say whether this seller is exchanging.</span></p>`:''}${f.localTie?`<p class="tie"><b>Warm / Local Tie:</b> ${esc(f.localTie)}${safeUrl(f.localTieSrc)?` · <a class="srcl" href="${esc(f.localTieSrc)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}</p>`:''}<p>${esc(f.about||'')}</p>
     <dl class="kv"><dt>Trigger</dt><dd>${esc(trig(f))} · ${fmtDate(f)}</dd>${f.askingPrice?`<dt>Asking price</dt><dd>${esc(money(f.askingPrice))}${f.listingStatus?' · '+esc(f.listingStatus):''} <span style="color:var(--mut)">(as reported ${fmtDate(f)})</span></dd>`:`<dt>${f.trigger==='sale'?'Sale price':'Deal size'}</dt><dd>${esc(size(f))}</dd>`}
     <dt>Wealth origin</dt><dd>${esc(f.wealth||'Not public')}</dd><dt>Principals</dt><dd>${esc(f.principals&&f.principals!=='Not named in source'?f.principals:(f.principalsShort||'Needs Lookup'))}</dd>
     ${buys?`<dt>Property</dt><dd>${buys}</dd>`:''}<dt>Strategy</dt><dd>${esc(f.strategy||'Not public')}</dd><dt>Check size</dt><dd>${esc(f.checkSize||'Undisclosed')}</dd></dl>
@@ -893,8 +906,8 @@ function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');c
 async function save(filename,data){try{const type=/\.csv$/.test(filename)?'text/csv':'application/json';const url=URL.createObjectURL(new Blob([data],{type:type+';charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}catch(e){toast('Download not saved')}}
 function csv(){const cols=['Entity','Principal','Tab','Why this is a lead','Trigger','Trigger date','Deal size','Asset focus','City','Submarket','Route in','Contact','Contact phone','Closed via (broker name & company)','Source'];
   const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
-  return[cols.join(',')].concat(ALL.map(f=>{const r=route(f),g=advisors(f).find(gkPhone);
-    const who=r==='direct'?f.name:(g?g.name+' ('+g.firm+')':'Via County Deed / SOS Trace');const ph=r==='direct'?f.office.phone:(g?gkPhone(g):'');
+  return[cols.join(',')].concat(ALL.map(f=>{const r=route(f),nc=namedContacts(f)[0];
+    const who=nc?nc.name+([nc.title,nc.firm].filter(Boolean).length?' ('+[nc.title,nc.firm].filter(Boolean).join(', ')+')':''):'Via County Deed / SOS Trace';const ph=nc?(nc.phone||'Direct Line: Enrichment Needed'):'';
     return[f.name,f.principalsShort||'Needs Lookup',isLegacy(f)?'Legacy':'Emerging',why(f),trig(f),f.triggerDate||'',size(f),assetFocus(f)||'',f.city||'',AREA[f.area]||'',ROUTE[r][0],who,ph,closedVia(f).map(c=>(c.ppl.length?c.ppl.join(', ')+' — ':'')+c.firm).join('; '),primarySrc(f)?.url||''].map(q).join(',')})).join('\n')}
 const slug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'lead';
 $('#fm').addEventListener('submit',async e=>{if(e.submitter?.value!=='save')return;e.preventDefault();
@@ -902,7 +915,7 @@ $('#fm').addEventListener('submit',async e=>{if(e.submitter?.value!=='save')retu
   if(!safeUrl(v.srcUrl)){$('#fmsg').textContent='Source URL must start with https://';return}
   if(!db){$('#fmsg').textContent='Saving is not available here.';return}
   const now=new Date().toISOString(),sz=+String(v.eventSize).replace(/[^\d.]/g,'')||null;
-  const gk=v.gkName?[{name:v.gkName,firm:v.gkFirm||'',role:'Added by hand',src:v.srcUrl,...(v.gkPhone?{contact:{phone:v.gkPhone,src:v.srcUrl}}:{})}]:[];
+  const gk=v.gkName?[{name:v.gkName,firm:v.gkFirm||'',role:'Added by hand',src:v.srcUrl,...(v.gkPhone?{contact:{direct:true,phone:v.gkPhone,src:v.srcUrl}}:{})}]:[];
   const doc={name:v.name,people:v.principalsShort||'Needs Lookup',principalsShort:v.principalsShort||'Needs Lookup',category:'family',profile:'emerging',stage:'buying',status:'Added by hand',
     area:v.area,city:v.city,about:v.about,whyLead:v.whyLead||'',wealth:'Not public',eventDate:v.triggerDate,eventSize:sz,trigger:v.trigger,triggerDate:v.triggerDate,assets:[v.asset],creLink:v.trigger==='acquisition'?'confirmed':'none',
     gatekeepers:gk,office:null,flags:[],pins:[],signals:[{date:v.triggerDate,kind:'news',text:v.about,src:v.srcUrl}],buys:[],sources:[{title:v.srcTitle,pub:host(v.srcUrl),date:v.triggerDate,url:v.srcUrl}],
