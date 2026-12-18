@@ -359,7 +359,8 @@ dialog::backdrop{background:var(--scrim)}
 .tour .go.launch:hover{background:#34d399}
 @media (max-width:640px){.hbtn,.hctl select,.search input,.untap,.seg button,.call,.onmap,.nbtn,.x,.rail button,.tour .go,.tour .skip,.tour .show,.mreset,.clear,.pop button{min-height:40px}.more{display:inline-flex;align-items:center;min-height:40px}.mzc button{width:40px;height:40px}
   .hbtn.guide{padding:6px 11px}.hbtn.guide .gtx{display:none}.lub{white-space:nowrap;font-size:10.5px}.hd{gap:10px}
-  .tour{top:auto;bottom:16px;transform:translateX(-50%)}}
+  .tour{top:auto;bottom:16px;transform:translateX(-50%)}.tour .dots{display:none}.tour .skip{margin-right:auto}}
+.tour.up{top:16px;bottom:auto;transform:translateX(-50%)}
 @media (prefers-reduced-motion:reduce){.tour-spot{transition:none}}
 </style>
 
@@ -938,20 +939,23 @@ $('#impf').addEventListener('change',async e=>{const file=e.target.files[0];e.ta
 const feedCards=()=>[...document.querySelectorAll('#feed .card')].filter(c=>c.offsetParent);
 function tagAnchor(name,el){document.querySelectorAll(`[data-tour="${name}"]`).forEach(x=>{if(x!==el&&!x.matches('#cnt,#untap,#mbtn'))x.removeAttribute('data-tour')});if(el)el.setAttribute('data-tour',name);return el}
 const TOUR=[
- {key:'lead-count',h:'Who’s on this list',p:'Newly liquid private money for $5M–$30M+ SoCal commercial real estate: founders and families who just sold a company, and private owners who just sold or listed a property and may be reinvesting the proceeds through a 1031 exchange. Every lead links to the news article or deal record it came from.',t:()=>document.querySelector('[data-tour="lead-count"]')},
- {key:'untapped-filter',h:'Start with company exits',p:'These founders and families just sold a company. Check the status tag first: ‘Pending close’ and ‘mostly stock’ mean the money hasn’t landed yet. The Property Sellers filter next to it shows owners who just sold a building.',t:()=>document.querySelector('[data-tour="untapped-filter"]'),
+ {key:'lead-count',h:'Who’s on this list',p:'Newly liquid company founders and recent property sellers in Southern California: people who may have fresh money for $5M–$30M+ commercial real estate. Property sellers matter because of the 1031 exchange, a tax rule that lets them put off tax by buying another property. They get 45 days to name it and 180 days to close. Every lead links to its public source.',t:()=>document.querySelector('[data-tour="lead-count"]')},
+ {key:'untapped-filter',h:'Start with company exits',p:'This button shows only founders and families who sold a company or agreed to. They may not have a real estate broker yet. Check the status on the card first: “Pending Close” means the money hasn’t arrived, and “Proceeds Unconfirmed” means the source doesn’t say the founder was paid. “PE” means private equity, a firm that invests in companies. The next button, Property Sellers, shows owners who just sold a building.',t:()=>document.querySelector('[data-tour="untapped-filter"]'),
   show:{label:()=>UNTAP?'Filter is on ✓':'Show me',run:()=>{if(!UNTAP)$('#untap').click();return'stay'}}},
- {key:'more-details-btn',h:'Read the profile before you call',p:'Each profile shows what triggered the lead, where the money came from, who advised on the deal, and what’s still unconfirmed. Read the yellow ‘unconfirmed’ box first.',t:()=>{const c=feedCards()[0];return tagAnchor('more-details-btn',c&&c.querySelector('.more'))},
+ {key:'more-details-btn',h:'Read the profile before you call',p:'More Details opens the full story: what happened, where the money came from, who advised on the deal, and the sources. If there’s a yellow box, read it first. It lists what isn’t confirmed, so you don’t call with a wrong fact. “Direct Line: Enrichment Needed” means we have a name but no published direct number. “MOB” means medical office building.',t:()=>{const c=feedCards()[0];return tagAnchor('more-details-btn',c&&c.querySelector('.more'))},
   show:{label:()=>'Show me',run:()=>{const b=document.querySelector('[data-tour="more-details-btn"]'),c=b&&b.closest('.card');if(c){const i=TSTEP;tourHide();TRESUME=i;openDrawer(c.dataset.id)}return'away'}}},
- {key:'deed-trace-btn',h:'Find the real owner',p:'Many owners hold property in an LLC or a family trust. This button walks you through the county deed records and the Secretary of State’s business database to find the people behind it.',t:()=>{let b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean);if(!b&&(UNTAP||SELL||LIST)){UNTAP=false;SELL=false;LIST=false;render();b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean)}return tagAnchor('deed-trace-btn',b)}},
- {key:'data-menu',h:'Track your outreach',p:'Export to a spreadsheet to log who you called. Leads you add only save in this browser, so export often.',t:()=>document.querySelector('[data-tour="data-menu"]')}];
+ {key:'deed-trace-btn',h:'Find the real owner',p:'Many owners hold property through an LLC (limited liability company) or a family trust, so the article may not name a person. This button gives you the steps to find one: the county deed shows who sold, and the California Secretary of State (SOS) business database can show who runs the LLC. Then you know who to ask for.',t:()=>{let b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean);if(!b&&(UNTAP||SELL||LIST)){UNTAP=false;SELL=false;LIST=false;render();b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean)}return tagAnchor('deed-trace-btn',b)}},
+ {key:'data-menu',h:'Save the list and track your calls',p:'Export CSV downloads the leads as a spreadsheet, so you can log who you called and when to follow up. You can also add your own leads. On the public website, those are saved only in the browser you’re using, so export a copy to keep them.',t:()=>document.querySelector('[data-tour="data-menu"]')}];
 let TSTEP=-1,TRESUME=-1,TTOKEN=0,TSCROLL=false,tourChecked=false;
 function tourSeen(){try{return localStorage.getItem('fo_radar_tour_seen')==='1'}catch(e){return false}}
 /* wait until scrolling has fully stopped (3 still frames, max 1.2s) before measuring */
 function scrollSettled(){return new Promise(res=>{let last=-1,still=0;const t0=performance.now();const tick=()=>{const y=scrollY,dt=performance.now()-t0;still=y===last?still+1:0;last=y;if((still>=6&&dt>180)||dt>1600)res();else requestAnimationFrame(tick)};requestAnimationFrame(tick)})}
 function tourPlace(){if(TSTEP<0)return;const el=document.querySelector(`[data-tour="${TOUR[TSTEP].key}"]`),sp=$('#tour-spot');
   if(!el||!el.offsetParent){sp.classList.remove('on');return}const r=el.getBoundingClientRect(),pad=6;
-  Object.assign(sp.style,{left:(r.left-pad)+'px',top:(r.top-pad)+'px',width:(r.width+pad*2)+'px',height:(r.height+pad*2)+'px'});sp.classList.add('on')}
+  Object.assign(sp.style,{left:(r.left-pad)+'px',top:(r.top-pad)+'px',width:(r.width+pad*2)+'px',height:(r.height+pad*2)+'px'});sp.classList.add('on');tourClear(r,pad)}
+/* keep the guide card off the highlighted button: move it to the top of the screen when it would cover it */
+function tourClear(r,pad){const t=$('#tour'),hits=()=>{const b=t.getBoundingClientRect();return b.left<r.right+pad&&b.right>r.left-pad&&b.top<r.bottom+pad&&b.bottom>r.top-pad};
+  t.classList.remove('up');if(hits()){t.classList.add('up');if(hits())t.classList.remove('up')}}
 async function tourShow(i){TSTEP=i;const tok=++TTOKEN,st=TOUR[i],n=TOUR.length;
   $('#tour-n').textContent=i+1;$('#tour-k').textContent=`Step ${i+1} of ${n}`;$('#tour-h').textContent=st.h;$('#tour-p').textContent=st.p;
   $('#tour-dots').innerHTML=TOUR.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('');
