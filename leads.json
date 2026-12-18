@@ -1,6 +1,6 @@
 {
- "lastUpdated": "2026-12-11T16:10:01Z",
- "updated": "2026-12-11",
+ "lastUpdated": "2026-12-18T00:06:18Z",
+ "updated": "2026-12-17",
  "count": 56,
  "leads": [
   {
@@ -921,7 +921,7 @@
   {
    "about": "A private entity bought 955 South Andreasen Drive in Escondido (about 18,900 SF industrial warehouse on about one acre) for $4.3M from 955 Andreasen LLC.",
    "added": "2026-12-09T15:05:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "assets": [
     "industrial"
@@ -1021,7 +1021,7 @@
   {
    "about": "A private investment trust bought 2040 W. Mission Road in Escondido, a 14,000 SF single-tenant industrial property leased to Caliber Collision on a long-term triple-net lease, for $5.8M (about $414/SF, 5.67% cap rate). The all-cash purchase was part of a 1031 exchange and closed just before Thanksgiving 2026.",
    "added": "2026-12-06T21:45:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "assets": [
     "industrial"
@@ -1121,7 +1121,7 @@
   {
    "about": "Sunrise Produce, a portfolio company of Investcorp, acquired Family Tree Produce, the family-owned Anaheim wholesale produce distributor Fidel Guzman founded in 1975. The sale closed June 30, 2026 and was announced July 1. Terms were not disclosed.",
    "added": "2026-12-06T21:45:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
@@ -1378,7 +1378,7 @@
   {
    "about": "A private investor bought Talbert Industrial Park at 7602 Talbert Ave in Huntington Beach (22,383 SF) for $8.2M from Dunleer, per Commercial Property Executive's weekly West transactions roundup (week of Nov 9, 2026).",
    "added": "2026-12-09T15:05:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "industrial"
@@ -1955,7 +1955,7 @@
   {
    "about": "Teamshares (Nasdaq: TMS) acquired 100% of Martin Furniture, the San Diego residential furniture importer Gil Martin started in 1980, as reported Nov. 27, 2026. Terms were not disclosed; Martin will retire after a short transition and Nico Gaviria stays on as CEO.",
    "added": "2026-12-08T15:10:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "assets": [],
    "buys": [],
@@ -2237,7 +2237,7 @@
   {
    "about": "GreenArrow acquired MSL Electric, an Anaheim transportation electrical contractor founded in 2002 by Warren and Sally Moore, in a deal announced Sept. 2, 2026. Terms were not disclosed.",
    "added": "2026-12-06T21:45:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [],
    "buys": [],
@@ -3000,7 +3000,7 @@
   {
    "about": "San Clemente-based Sambazon acquired San Diego-based Pitaya Foods in November 2026, as OCBJ reported Nov. 16, 2026. Chuck Casano founded Pitaya in 2009 with co-founder Ben Hiddlestone; the price was undisclosed, and Casano was named executive vice president of sales of the combined company.",
    "added": "2026-12-10T15:30:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "assets": [],
    "buys": [],
@@ -3166,7 +3166,7 @@
   {
    "about": "Dallas-based Highlander Partners acquired Vernon-based hot sauce maker Tapatio Foods from the Saavedra family, announced Jan. 20, 2026. Jose-Luis Saavedra Sr. founded the company in Maywood in 1971; the family keeps a minority stake. The amount was not disclosed.",
    "added": "2026-12-08T15:10:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "LA",
    "assets": [],
    "buys": [],
@@ -3492,7 +3492,7 @@
   {
    "about": "A local private 1031 investor bought Marbella Commerce Center at 30900-30950 Rancho Viejo Road in San Juan Capistrano (two-building office campus, 50,813 SF, 96% leased to 17 tenants) for $9.8M from a private seller.",
    "added": "2026-12-09T15:05:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "OC",
    "assets": [
     "office"
@@ -3680,7 +3680,7 @@
   {
    "about": "A private buyer completing a reverse 1031 exchange bought 920 Rancheros Drive in San Marcos (18,607 SF multi-tenant industrial, seven suites, 100% NNN leased) for $5.1M from 920 Rancheros Property LLC.",
    "added": "2026-12-08T15:10:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "SD",
    "assets": [
     "industrial"
