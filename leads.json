@@ -1,6 +1,6 @@
 {
- "lastUpdated": "2026-12-18T00:32:07Z",
- "updated": "2026-12-17",
+ "lastUpdated": "2026-12-18T20:17:07Z",
+ "updated": "2026-12-18",
  "count": 33,
  "leads": [
   {
@@ -116,7 +116,7 @@
    "formed": "Partial sale of MobileX, Aug 2026",
    "gatekeepers": [],
    "headline": "Peter Adderton — MobileX Control Sale (~$200M Value)",
-   "hook": "Sold control of MobileX to CONX; FCC approval was pending",
+   "hook": "Agreed to sell MobileX control to CONX; FCC approval pending",
    "name": "Peter Adderton (MobileX)",
    "office": null,
    "people": "Peter Adderton, founder and CEO of MobileX",
@@ -131,6 +131,7 @@
    "principals": "Peter Adderton (founder & CEO, MobileX)",
    "principalsShort": "Peter Adderton (founder & CEO, MobileX)",
    "profile": "emerging",
+   "routeIn": "trace",
    "signals": [
     {
      "date": "2026-08-17",
@@ -167,10 +168,9 @@
    "teamSize": "Not public",
    "trigger": "liquidity",
    "triggerDate": "2026-08-17",
-   "wealth": "Sold control of MobileX to Charlie Ergen's CONX",
-   "whyLead": "MobileX founder agreed in Aug 2026 to sell a controlling stake to CONX at about a $200M valuation (FCC approval pending); his proceeds aren't public.",
    "unmask": "1) California Secretary of State bizfile Online (bizfileonline.sos.ca.gov): search 'MobileX' and open the active MobileX entity's Statement of Information; note the listed officers (Peter Adderton as CEO) and the principal office address. 2) On the same site, search 'Adderton' for any other entities, such as a holding LLC or family trust company, that could receive his share of sale proceeds. 3) Orange County Clerk-Recorder grantor/grantee index: search 'Adderton' for recorded deeds, which show any property he or a family entity holds. 4) Watch the FCC docket for the CONX transfer-of-control approval; proceeds land only after it closes.",
-   "routeIn": "trace",
+   "wealth": "Agreed to sell control of MobileX to Charlie Ergen's CONX (FCC approval pending)",
+   "whyLead": "MobileX founder agreed in Aug 2026 to sell a controlling stake to CONX at about a $200M valuation (FCC approval pending); his proceeds aren't public.",
    "id": "adderton-mobilex"
   },
   {
@@ -373,7 +373,7 @@
     }
    ],
    "principals": "Ben Anderson (president and co-founder, Encore Gas & Supply)",
-   "principalsShort": "Ben Anderson (co-founder)",
+   "principalsShort": "Ben Anderson (president & co-founder, Encore Gas & Supply)",
    "proceedsUnconfirmed": true,
    "profile": "emerging",
    "signals": [
@@ -454,7 +454,7 @@
     }
    ],
    "principals": "Fidel Guzman (founder, Family Tree Produce)",
-   "principalsShort": "Fidel Guzman (founder)",
+   "principalsShort": "Fidel Guzman (founder, Family Tree Produce)",
    "profile": "emerging",
    "signals": [
     {
@@ -491,7 +491,7 @@
    "strategy": "No real estate activity has been reported.",
    "teamSize": "Not public",
    "trigger": "liquidity",
-   "triggerDate": "2026-07-01",
+   "triggerDate": "2026-06-30",
    "wealth": "Sale of Family Tree Produce to Sunrise Produce (closed Jun 30, 2026)",
    "whyLead": "Founder Fidel Guzman's family-owned Family Tree Produce was sold to Investcorp-backed Sunrise Produce on Jun 30, 2026, after five decades in business.",
    "id": "family-tree-produce-guzman"
@@ -1133,7 +1133,7 @@
     }
    ],
    "principals": "Gil Martin (founder, Martin Furniture)",
-   "principalsShort": "Gil Martin (founder)",
+   "principalsShort": "Gil Martin (founder, Martin Furniture)",
    "proceedsUnconfirmed": true,
    "profile": "emerging",
    "signals": [
@@ -1258,7 +1258,7 @@
    "teamSize": "Not public",
    "trigger": "liquidity",
    "triggerDate": "2026-07-06",
-   "wealth": "Sold Dzyne Technologies (Irvine drone maker) to Ondas",
+   "wealth": "Sale of Dzyne Technologies (Irvine drone maker) to Ondas, agreed Jul 2026",
    "whyLead": "Ondas agreed to buy Dzyne for $876M ($200M cash plus stock) in Jul 2026; McCue's personal share isn't public.",
    "id": "mccue-dzyne"
   },
@@ -1294,7 +1294,7 @@
    "eventDate": "2026-05-04",
    "eventSize": null,
    "formed": "Founder-owned real estate investor",
-   "headline": "MGR (Michael Rademaker) — $89M Office Buyer",
+   "headline": "MGR (Michael Rademaker) — Ontario and Orange Office Buyer",
    "hook": "Founder-led private office buyer in Ontario and Orange",
    "name": "MGR (Michael Rademaker)",
    "office": {
@@ -1394,7 +1394,7 @@
     }
    ],
    "principals": "Warren Moore (co-founder, MSL Electric); Sally Moore (co-founder, MSL Electric)",
-   "principalsShort": "Warren and Sally Moore (co-founders)",
+   "principalsShort": "Warren Moore (co-founder, MSL Electric); Sally Moore (co-founder, MSL Electric)",
    "proceedsUnconfirmed": true,
    "profile": "emerging",
    "signals": [
@@ -1643,17 +1643,17 @@
    "formed": "Company sale announced Oct 2026; no family office found yet",
    "gatekeepers": [
     {
+     "contact": {
+      "direct": true,
+      "office": "Mintz, San Francisco office (direct line on official bio)",
+      "phone": "+1.415.432.6107",
+      "src": "https://www.mintz.com/our-people/robert-e-burwell"
+     },
      "firm": "Mintz",
      "name": "Robert E. Burwell",
      "role": "Advised Dr. Zein Obagi and Samar Obagi on the ZO Skin Health sale",
      "src": "https://www.mintz.com/insights-center/news-press/mintz-advises-zor-skin-health-founders-connection-its-sale-galderma",
-     "title": "Member",
-     "contact": {
-      "phone": "+1.415.432.6107",
-      "direct": true,
-      "office": "Mintz, San Francisco office (direct line on official bio)",
-      "src": "https://www.mintz.com/our-people/robert-e-burwell"
-     }
+     "title": "Member"
     }
    ],
    "headline": "Obagi Family — $1.5B ZO Skin Exit",
@@ -1703,7 +1703,7 @@
    "teamSize": "Not public",
    "trigger": "liquidity",
    "triggerDate": "2026-10-14",
-   "wealth": "Sold ZO Skin Health (Irvine skincare brand) to Galderma",
+   "wealth": "Pending sale of ZO Skin Health (Irvine skincare brand) to Galderma",
    "whyLead": "ZO Skin Health's founders agreed to sell the company to Galderma for $1.5B (Oct 2026); no family office has been announced yet.",
    "id": "obagi-family"
   },
@@ -1754,7 +1754,7 @@
     }
    ],
    "principals": "Ed O'Rourke (founder and CEO, Iris Technology)",
-   "principalsShort": "Ed O'Rourke (founder & CEO)",
+   "principalsShort": "Ed O'Rourke (founder & CEO, Iris Technology)",
    "proceedsUnconfirmed": true,
    "profile": "emerging",
    "signals": [
@@ -1994,7 +1994,7 @@
     }
    ],
    "principals": "Chuck Casano (founder, Pitaya Foods; named EVP of sales after the deal); Ben Hiddlestone (co-founder, Pitaya Foods)",
-   "principalsShort": "Chuck Casano (founder)",
+   "principalsShort": "Chuck Casano (founder, Pitaya Foods)",
    "proceedsUnconfirmed": true,
    "profile": "emerging",
    "signals": [
@@ -2054,11 +2054,18 @@
    "formed": "Company founded 1971; sale announced Jan 2026",
    "gatekeepers": [
     {
+     "contact": {
+      "direct": true,
+      "office": "Jeffer Mangels & Mitchell LLP (listed as \"d.\" on official bio)",
+      "phone": "310.785.5379",
+      "src": "https://www.jeffer.com/david-l-ma.html"
+     },
      "domain": "jeffer.com",
      "firm": "JMBM (now Jeffer Mangels & Mitchell LLP)",
      "name": "David Ma",
      "role": "Led the legal team representing Tapatio Foods, LLC in the acquisition",
-     "src": "https://www.mondaq.com/pressrelease/186590/jmbm-represents-tapat%c3%ado-foods-in-acquisition-by-highlander-partners"
+     "src": "https://www.mondaq.com/pressrelease/186590/jmbm-represents-tapat%c3%ado-foods-in-acquisition-by-highlander-partners",
+     "title": "Partner, Vice Chair Corporate"
     },
     {
      "domain": "stout.com",
@@ -2089,7 +2096,7 @@
     }
    ],
    "principals": "Jose-Luis Saavedra Sr. (founder, Tapatio); Luis Saavedra Jr. (former CEO, Tapatio)",
-   "principalsShort": "Luis Saavedra Jr. (former CEO)",
+   "principalsShort": "Luis Saavedra Jr. (former CEO, Tapatio)",
    "profile": "emerging",
    "signals": [
     {
@@ -2575,8 +2582,9 @@
     }
    ],
    "principals": "Mark Danner (president & CEO, Straub Distributing)",
-   "principalsShort": "Mark Danner (CEO)",
+   "principalsShort": "Mark Danner (president & CEO, Straub Distributing)",
    "profile": "established",
+   "routeIn": "trace",
    "signals": [
     {
      "date": "2026-11-17",
@@ -2601,10 +2609,9 @@
    "teamSize": "Not public",
    "trigger": "liquidity",
    "triggerDate": "2026-11",
+   "unmask": "1) California Secretary of State bizfile Online (bizfileonline.sos.ca.gov): search 'Straub Distributing' and open its latest Statement of Information; note the officers and directors listed (the family owners usually appear here) and the agent for service. 2) Search each officer's last name on bizfile for related family LLCs or real estate holding entities. 3) Orange County Clerk-Recorder grantor/grantee index: search 'Straub' and each officer name for deeds; the distributor's own Anaheim warehouse may sit in a family-owned LLC that becomes a separate asset after the sale. 4) The Anheuser-Busch deal is expected to close in early 2027; proceeds arrive then.",
    "wealth": "Sale of family-owned Straub Distributing to Anheuser-Busch (announced Nov 2026)",
    "whyLead": "The family-owned Straub Distributing in Anaheim agreed in Nov 2026 to sell to Anheuser-Busch; new family liquidity once it closes in early 2027.",
-   "unmask": "1) California Secretary of State bizfile Online (bizfileonline.sos.ca.gov): search 'Straub Distributing' and open its latest Statement of Information; note the officers and directors listed (the family owners usually appear here) and the agent for service. 2) Search each officer's last name on bizfile for related family LLCs or real estate holding entities. 3) Orange County Clerk-Recorder grantor/grantee index: search 'Straub' and each officer name for deeds; the distributor's own Anaheim warehouse may sit in a family-owned LLC that becomes a separate asset after the sale. 4) The Anheuser-Busch deal is expected to close in early 2027; proceeds arrive then.",
-   "routeIn": "trace",
    "id": "straub-distributing-family"
   },
   {
