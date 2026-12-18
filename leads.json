@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-18T20:17:07Z",
+ "lastUpdated": "2026-12-18T20:48:24Z",
  "updated": "2026-12-18",
- "count": 33,
+ "count": 44,
  "leads": [
   {
    "about": "6615 Franklin LLC sold The Cooper Hollywood, a 75-unit apartment property at 6615 Franklin Avenue, to a local private partnership for $16.09M.",
@@ -87,6 +87,89 @@
    "wealth": "Fresh sale proceeds ($16.09M) from a single-property owner LLC",
    "whyLead": "A single-property owner LLC sold The Cooper Hollywood, 6615 Franklin Ave (75 units) for $16.09M (2026-12); fresh proceeds that may need a 1031 replacement property.",
    "id": "6615-franklin-llc-cooper-hollywood"
+  },
+  {
+   "about": "700 S. 6th St. LLC sold Citra Apartment Homes, a 34-unit property built in 1958 at 700 S. Sixth St. in Burbank, to Citra Investors, LLC for $8.68M.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "multifamily"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Burbank",
+   "closedVia": [
+    "Rick Raymundo, Marcus & Millichap"
+   ],
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2026-12-01",
+   "eventSize": 8680000,
+   "flags": [
+    "The source names the seller LLC but not the people behind it.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Rick Raymundo",
+     "role": "Represented the seller (exclusive listing)",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/12/12-1---citra-apartments"
+    }
+   ],
+   "headline": "700 S. 6th St. LLC — Sold $8.68M Burbank Apartments",
+   "hook": "Owner LLC sold the 34-unit Citra Apartment Homes",
+   "name": "700 S. 6th St. LLC (Citra Apartment Homes seller)",
+   "office": null,
+   "people": "700 S. 6th St. LLC",
+   "pins": [
+    {
+     "approx": false,
+     "label": "700 S 6th St, Burbank",
+     "lat": 34.1812,
+     "lon": -118.29776
+    }
+   ],
+   "principals": "700 S. 6th St. LLC",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-12-01",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/12/12-1---citra-apartments",
+     "text": "700 S. 6th St. LLC sold the 34-unit Citra Apartment Homes for $8.68M."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-12-01",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Brokers $8.68M Sale of 34-Unit Multifamily Property in Burbank, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/12/12-1---citra-apartments"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Citra Apartment Homes (34 units) to Citra Investors, LLC, a buyer secured through a 1031 exchange. The seller's proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-12-01",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: find the grant deed for 700 S 6th St, Burbank recorded on or about 2026-11 to 2026-12. The GRANTOR is the seller (expected: 700 S. 6th St. LLC). Note the signer. 2) Search '700 S. 6th St. LLC' on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for its managers, members and agent for service of process. 3) Check the county assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($8.68M sale price) from a property owner LLC",
+   "whyLead": "A property owner LLC sold the 34-unit Citra Apartment Homes in Burbank for $8.68M (2026-12); fresh proceeds that may need a 1031 replacement property.",
+   "id": "700-s-6th-st-llc-citra-burbank"
   },
   {
    "about": "Founder and CEO of MobileX. In August 2026 Charlie Ergen's CONX agreed to take a controlling stake at about a $200M valuation; an Aug 21 FCC transfer-of-control filing shows CONX taking 60.93% and Adderton keeping 19.42%. Adderton keeps running the company.",
@@ -334,7 +417,7 @@
   {
    "about": "Falcon Gases, a New York-based packaged gas distributor backed by Odyssey Investment Partners, acquired Encore Gas & Supply, the Long Beach gas and welding supply distributor Ben Anderson co-founded in 2014, as reported Oct. 21, 2026. Terms were not disclosed; Encore runs a Signal Hill gas facility and showrooms in Long Beach, Ontario and Valencia.",
    "added": "2026-12-11T15:20:00Z",
-   "addedNew": true,
+   "addedNew": false,
    "area": "LA",
    "assets": [],
    "buys": [],
@@ -497,6 +580,95 @@
    "id": "family-tree-produce-guzman"
   },
   {
+   "about": "A Newport Beach-based private partnership sold Fullerton Court, a 20,309-square-foot retail center at 444 N. Harbor Blvd., for $12.7M. The buyer was a Los Angeles-based private 1031-exchange investor.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "retail"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Fullerton",
+   "closedVia": [
+    "Hanley Investment Group Real Estate Advisors",
+    "Summit RE"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-11-02",
+   "eventSize": 12700000,
+   "flags": [
+    "The date is the week of the deal roundup that reported the sale; the recorded closing date may be earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Hanley Investment Group Real Estate Advisors",
+     "name": "Hanley Investment Group Real Estate Advisors",
+     "role": "Represented the seller",
+     "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/"
+    },
+    {
+     "firm": "Summit RE",
+     "name": "Summit RE",
+     "role": "Represented the seller",
+     "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/"
+    }
+   ],
+   "headline": "Private Partnership — Sold $12.7M Fullerton Retail",
+   "hook": "Newport Beach partnership sold Fullerton Court on Harbor Blvd",
+   "name": "Newport Beach private partnership (Fullerton Court seller)",
+   "office": null,
+   "people": "A Newport Beach-based private partnership (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "444 N Harbor Blvd, Fullerton",
+     "lat": 33.87363,
+     "lon": -117.9242
+    }
+   ],
+   "principals": "A Newport Beach-based private partnership (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-11-02",
+     "kind": "sale",
+     "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/",
+     "text": "Newport Beach-based private partnership sold Fullerton Court for $12.7M."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-11-02",
+     "pub": "Commercial Property Executive",
+     "title": "CRE Transactions in the West (Week of November 2 section)",
+     "url": "https://www.commercialsearch.com/news/recent-cre-west-transactions/"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Fullerton Court to a Los Angeles-based private investor. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-11-02",
+   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 444 N Harbor Blvd, Fullerton recorded on or about 2026-10 to 2026-11. The GRANTOR is the seller. Note the signer. 2) Search the grantor on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for its general partners or managers and agent for service; if it is a trust, the trustee named on the deed is the lead. 3) Check the county assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($12.7M sale price) from a private partnership",
+   "whyLead": "A Newport Beach-based private partnership sold Fullerton Court for $12.7M (reported 2026-11); fresh proceeds that may need a 1031 replacement property.",
+   "id": "fullerton-court-partnership-seller"
+  },
+  {
    "about": "The George Charles Gowland Separate Property Trust sold two Encinitas properties: 548-568 S. Coast Highway 101 ($4.7M) and 571 2nd Street ($3.6M), $8.3M combined.",
    "added": "2026-12-18T01:00:00Z",
    "addedNew": true,
@@ -584,6 +756,177 @@
    "id": "gowland-trust-encinitas"
   },
   {
+   "about": "An Orange County-based private partnership sold Hacienda Village, a 23,645-square-foot shopping center at 2029 S. Hacienda Blvd. in Hacienda Heights, to a Los Angeles-based private investor for $13M.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "retail"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Hacienda Heights",
+   "closedVia": [
+    "Ron Duong, Marcus & Millichap"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-07-31",
+   "eventSize": 13000000,
+   "flags": [
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Ron Duong",
+     "role": "Represented the seller (exclusive listing)",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/08/8-3---hacienda-village"
+    }
+   ],
+   "headline": "Private Partnership — Sold $13M Hacienda Heights Retail",
+   "hook": "Orange County partnership sold the 17-suite Hacienda Village",
+   "name": "Orange County private partnership (Hacienda Village seller)",
+   "office": null,
+   "people": "An Orange County-based private partnership (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "2029 S Hacienda Blvd, Hacienda Heights",
+     "lat": 33.99701,
+     "lon": -117.96794
+    }
+   ],
+   "principals": "An Orange County-based private partnership (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-07-31",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/08/8-3---hacienda-village",
+     "text": "Orange County-based private partnership sold Hacienda Village for $13M."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-08-03",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Arranges $13M Sale of Hacienda Village Retail Center in Hacienda Heights, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/08/8-3---hacienda-village"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Hacienda Village (17 suites) to a Los Angeles-based private investor. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-07-31",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: find the grant deed for 2029 S Hacienda Blvd, Hacienda Heights recorded on or about 2026-07. The GRANTOR is the seller. Note the signer. 2) Search the grantor on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for its general partners or managers and agent for service; if it is a trust, the trustee named on the deed is the lead. 3) Check the Los Angeles and Orange county assessors for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($13M sale price) from a private partnership",
+   "whyLead": "An Orange County-based private partnership sold Hacienda Village for $13M (2026-07); sale proceeds that may need a 1031 replacement property.",
+   "id": "hacienda-village-partnership-seller"
+  },
+  {
+   "about": "A family office sold Harbor Pacific Court, an 11,771-square-foot retail center at 2336-2346 Newport Blvd. in Costa Mesa, for $6.5M. The property was 91.2% leased; the buyer was making its first retail investment.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "retail"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Costa Mesa",
+   "closedVia": [
+    "Graystone Capital Advisors",
+    "SRS"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-12-14",
+   "eventSize": 6500000,
+   "flags": [
+    "The date is the publication date of a weekly deal roundup; the recorded closing date may be earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Graystone Capital Advisors",
+     "name": "Graystone Capital Advisors",
+     "role": "Represented the seller",
+     "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/"
+    },
+    {
+     "firm": "SRS",
+     "name": "SRS",
+     "role": "Represented the buyer",
+     "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/"
+    }
+   ],
+   "headline": "Family Office — Sold $6.5M Costa Mesa Retail",
+   "hook": "Family office sold Harbor Pacific Court on Newport Blvd",
+   "name": "Family office (Harbor Pacific Court seller)",
+   "office": null,
+   "people": "A family office (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "2336-2346 Newport Blvd, Costa Mesa",
+     "lat": 33.65563,
+     "lon": -117.90422
+    }
+   ],
+   "principals": "A family office (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-12-14",
+     "kind": "sale",
+     "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/",
+     "text": "A family office sold Harbor Pacific Court for $6.5M."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-12-14",
+     "pub": "Commercial Property Executive",
+     "title": "CRE Transactions in the West (Week of December 14)",
+     "url": "https://www.commercialsearch.com/news/recent-cre-west-transactions/"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Harbor Pacific Court to a first-time retail investor. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-12-14",
+   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 2336-2346 Newport Blvd, Costa Mesa recorded on or about 2026-11 to 2026-12. The GRANTOR is the seller. Note the trustee or signer. 2) If the grantor is an LLC, search it on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if it is a trust, the trustee named on the deed is the lead, so search that name on bizfile for LLCs they manage. 3) Check the county assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($6.5M sale price) from a family office",
+   "whyLead": "A family office sold the Harbor Pacific Court retail center in Costa Mesa for $6.5M (reported 2026-12); fresh proceeds that may need a 1031 replacement property.",
+   "id": "harbor-pacific-court-family-office-seller"
+  },
+  {
    "about": "Newport Beach single family office rooted in the ready-mix concrete business, now in its third generation. Invests its own money directly in existing real estate of all property types.",
    "added": "2026-11-25T18:00:00Z",
    "addedNew": false,
@@ -656,6 +999,89 @@
    "wealth": "Ready-mix concrete business, three generations",
    "whyLead": "Third-generation Newport Beach family office that buys all property types with its own capital.",
    "id": "horowitz-group"
+  },
+  {
+   "about": "HSJC CA LLC sold a 32,000-square-foot retail property, formerly a Vons grocery store, at 431 East Arrow Highway in Glendora to K & S Baldwin Park Investors LLC for $6.5M. The buyer plans to occupy the property.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "retail"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Glendora",
+   "closedVia": [
+    "Orbell Ovaness and Jason Anguiano, Marcus & Millichap"
+   ],
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2026-07-07",
+   "eventSize": 6500000,
+   "flags": [
+    "The source names the seller LLC but not the people behind it.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Orbell Ovaness and Jason Anguiano",
+     "role": "Represented the seller and procured the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/07/7---8-431-e-arrow-hwy"
+    }
+   ],
+   "headline": "HSJC CA LLC — Sold $6.5M Glendora Retail",
+   "hook": "Owner LLC sold a former Vons grocery building",
+   "name": "HSJC CA LLC (Glendora retail seller)",
+   "office": null,
+   "people": "HSJC CA LLC",
+   "pins": [
+    {
+     "approx": false,
+     "label": "431 E Arrow Hwy, Glendora",
+     "lat": 34.10667,
+     "lon": -117.85605
+    }
+   ],
+   "principals": "HSJC CA LLC",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-07-07",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/07/7---8-431-e-arrow-hwy",
+     "text": "HSJC CA LLC sold the former Vons property at 431 E Arrow Hwy for $6.5M."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-07-08",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Arranges $6.5 Million Sale of 32,000 Square-Foot Retail Property in Glendora, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/07/7---8-431-e-arrow-hwy"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold 431 E Arrow Hwy (32,000 SF) to K & S Baldwin Park Investors LLC. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-07-07",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: find the grant deed for 431 E Arrow Hwy, Glendora recorded on or about 2026-06 to 2026-07. The GRANTOR is the seller (expected: HSJC CA LLC). Note the signer. 2) Search 'HSJC CA LLC' on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for its managers, members and agent for service of process. 3) Check the county assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($6.5M sale price) from a property owner LLC",
+   "whyLead": "HSJC CA LLC sold a 32,000-square-foot Glendora retail property for $6.5M (2026-07); sale proceeds that may need a 1031 replacement property.",
+   "id": "hsjc-ca-llc-glendora"
   },
   {
    "about": "The Isaacs Family Trust sold a six-property, 139-unit apartment portfolio in Los Angeles (3910 Coco Ave, 4601 Coliseum St, 4000 Nicolet Ave, 3942 Stevely Ave, 3600-3610 Carmona Ave, 6068 Alcott St) for $19.65M.",
@@ -931,6 +1357,95 @@
    "wealth": "Fresh sale proceeds ($7.40M) from a family trust",
    "whyLead": "A family trust sold 154 & 156 Paseo De La Concha, Redondo Beach (13 units) for $7.40M (2026-06); fresh proceeds that may need a 1031 replacement property.",
    "id": "kuczynski-family-trust-redondo"
+  },
+  {
+   "about": "Le Chic at Noho LLC sold a six-story, 82-unit apartment property built in 2017 at 11405 Chandler Blvd. in North Hollywood to 3D Investments LLC for $23M.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "multifamily"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "North Hollywood",
+   "closedVia": [
+    "Tony Azzi, Rabbie Banafsheha, Arteen Zahiri and Ian Habbestad, Marcus & Millichap"
+   ],
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2026-12-14",
+   "eventSize": 23000000,
+   "flags": [
+    "The source names the seller LLC but not the people behind it.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Tony Azzi and Rabbie Banafsheha (The Azzi Group)",
+     "role": "Represented the seller; also procured the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/12/marcus-millichap-closes-multifamily-asset-sale-in-north-hollywood"
+    },
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Arteen Zahiri and Ian Habbestad",
+     "role": "Procured the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/12/marcus-millichap-closes-multifamily-asset-sale-in-north-hollywood"
+    }
+   ],
+   "headline": "Le Chic at Noho — Sold $23M NoHo Apartments",
+   "hook": "Owner LLC sold 82 units built in 2017",
+   "name": "Le Chic at Noho LLC (North Hollywood seller)",
+   "office": null,
+   "people": "Le Chic at Noho LLC",
+   "pins": [
+    {
+     "approx": false,
+     "label": "11405 Chandler Blvd, North Hollywood",
+     "lat": 34.16892,
+     "lon": -118.37917
+    }
+   ],
+   "principals": "Le Chic at Noho LLC",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-12-14",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/12/marcus-millichap-closes-multifamily-asset-sale-in-north-hollywood",
+     "text": "Le Chic at Noho LLC sold 82 units at 11405 Chandler Blvd for $23M."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-12-14",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Closes Multifamily Asset Sale in North Hollywood",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/12/marcus-millichap-closes-multifamily-asset-sale-in-north-hollywood"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold 11405 Chandler Blvd (82 units) to 3D Investments LLC. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-12-14",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: find the grant deed for 11405 Chandler Blvd, Los Angeles recorded on or about 2026-12. The GRANTOR is the seller (expected: Le Chic at Noho LLC). Note the signer. 2) Search 'Le Chic at Noho LLC' on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for its managers, members and agent for service of process. 3) Check the county assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($23M sale price) from a property owner LLC",
+   "whyLead": "Le Chic at Noho LLC sold an 82-unit North Hollywood apartment property for $23M (2026-12); fresh proceeds that may need a 1031 replacement property.",
+   "id": "le-chic-at-noho-llc"
   },
   {
    "about": "Homebuilding family behind William Lyon Homes (sold to Taylor Morrison in 2020). Bill H. Lyon directs a family real estate investment company, and his parents' estate is being settled.",
@@ -2269,6 +2784,171 @@
    "id": "samueli-hs-ventures"
   },
   {
+   "about": "A private investor sold a 7-Eleven-anchored, 8,802-square-foot retail center at 1417 W. Warner Ave. in Santa Ana to SA Warner SS LLC for $5.5M.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "retail"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Santa Ana",
+   "closedVia": [
+    "Ron Duong, Marcus & Millichap"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-11-09",
+   "eventSize": 5500000,
+   "flags": [
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Ron Duong",
+     "role": "Represented the seller (exclusive listing) and procured the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/11/11-9---7-eleven-anchored-santa-ana-plaza"
+    }
+   ],
+   "headline": "Private Investor — Sold $5.5M Santa Ana Retail",
+   "hook": "Investor sold a 7-Eleven-anchored plaza on Warner Ave",
+   "name": "Private investor (Santa Ana Warner Ave plaza seller)",
+   "office": null,
+   "people": "A private investor (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "1417 W Warner Ave, Santa Ana",
+     "lat": 33.71633,
+     "lon": -117.88684
+    }
+   ],
+   "principals": "A private investor (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-11-09",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/11/11-9---7-eleven-anchored-santa-ana-plaza",
+     "text": "Private investor sold the 7-Eleven-anchored plaza at 1417 W Warner Ave for $5.5M."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-11-09",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Arranges $5.5M Sale of 7-Eleven-Anchored Retail Center in Santa Ana, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/11/11-9---7-eleven-anchored-santa-ana-plaza"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold the 7-Eleven-anchored plaza at 1417 W Warner Ave to SA Warner SS LLC. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-11-09",
+   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 1417 W Warner Ave, Santa Ana recorded on or about 2026-10 to 2026-11 (grantee expected: SA Warner SS LLC). The GRANTOR is the seller. Note the trustee or signer. 2) If the grantor is an LLC, search it on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if it is a trust, the trustee named on the deed is the lead, so search that name on bizfile for LLCs they manage. 3) Check the county assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($5.5M sale price) from a private investor",
+   "whyLead": "A private investor sold a 7-Eleven-anchored Santa Ana retail center for $5.5M (2026-11); fresh proceeds that may need a 1031 replacement property.",
+   "id": "santa-ana-warner-plaza-seller"
+  },
+  {
+   "about": "A private Santa Monica ownership group sold a 22-unit apartment property at 2727 3rd St. to a private local investor for $7.2M. It was the first time the property had been marketed since it was built in 1969.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "multifamily"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Santa Monica",
+   "closedVia": [
+    "Aida Memary, Earle Hyman, Glen Scher and Filip Niculete, Marcus & Millichap"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-11-06",
+   "eventSize": 7200000,
+   "flags": [
+    "First time on the market since construction in 1969; the source does not state the seller's holding period.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Aida Memary, Earle Hyman, Glen Scher and Filip Niculete",
+     "role": "Represented the seller",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/11/11-6---2727-3rd-st"
+    }
+   ],
+   "headline": "Private Group — Sold $7.2M Santa Monica Apartments",
+   "hook": "22 units, first time marketed since 1969",
+   "name": "Private Santa Monica ownership group (2727 3rd St seller)",
+   "office": null,
+   "people": "A private Santa Monica ownership group (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "2727 3rd St, Santa Monica",
+     "lat": 34.0018,
+     "lon": -118.48076
+    }
+   ],
+   "principals": "A private Santa Monica ownership group (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-11-06",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/11/11-6---2727-3rd-st",
+     "text": "Private Santa Monica ownership group sold 22 units at 2727 3rd St for $7.2M."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-11-06",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Brokers $7.2M Sale of 22-Unit Multifamily Property in Santa Monica, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/11/11-6---2727-3rd-st"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold 2727 3rd St (22 units) to a private local investor. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-11-06",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: find the grant deed for 2727 3rd St, Santa Monica recorded on or about 2026-10 to 2026-11. The GRANTOR is the seller. Note the trustee or signer. 2) If the grantor is an LLC, search it on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if it is a trust, the trustee named on the deed is the lead, so search that name on bizfile for LLCs they manage. 3) Check the county assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($7.2M sale price) from a private ownership group",
+   "whyLead": "A private Santa Monica ownership group sold 22 units at 2727 3rd St for $7.2M (2026-11); fresh proceeds that may need a 1031 replacement property.",
+   "id": "santa-monica-ownership-group-2727-3rd"
+  },
+  {
    "about": "San Diego Heritage Partners LLC sold Ohio Villas, 16 units at 4638-4648 Ohio Street in San Diego, to private investor Howard Berlin for $6.6M, all cash.",
    "added": "2026-12-18T01:00:00Z",
    "addedNew": true,
@@ -2346,6 +3026,82 @@
    "wealth": "Fresh sale proceeds ($6.60M) from a local LLC owner",
    "whyLead": "A local LLC owner sold Ohio Villas, 4638-4648 Ohio St, San Diego (16 units) for $6.60M (2026-12); fresh proceeds that may need a 1031 replacement property.",
    "id": "sd-heritage-partners-ohio-villas"
+  },
+  {
+   "about": "Shay Mitchell's luggage brand Béis, incubated by El Segundo-based Beach House Group in 2018, was sold to Samsonite Group for $178.5M in cash. Samsonite takes 85%; Mitchell sold around half of her existing equity and retains a 15% stake.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [],
+   "buys": [],
+   "cashComponent": 178500000,
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": false,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Los Angeles area (company city not stated in source)",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "none",
+   "eventDate": "2026-08",
+   "eventSize": 178500000,
+   "flags": [
+    "The article says both that Samsonite now owns 85% and that the deal closes by the fourth quarter of 2026; closing has not been confirmed.",
+    "The amount Mitchell received is not stated; $178.5M is the deal's cash price, not personal proceeds.",
+    "The source does not state Béis's own city; it names El Segundo-based Beach House Group as the incubator."
+   ],
+   "formed": "Brand incubated 2018; sale announced Aug 2026",
+   "gatekeepers": [],
+   "headline": "Shay Mitchell — $178.5M Béis Exit",
+   "hook": "Founder sold about half her equity to Samsonite",
+   "name": "Shay Mitchell (Béis founder)",
+   "office": null,
+   "people": "Shay Mitchell",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Los Angeles area (approx.)",
+     "lat": 34.0522,
+     "lon": -118.2437
+    }
+   ],
+   "principals": "Shay Mitchell (founder and chief creative officer, Béis)",
+   "principalsShort": "Shay Mitchell (founder & chief creative officer, Béis)",
+   "proceedsUnconfirmed": true,
+   "profile": "emerging",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-08-31",
+     "kind": "exit",
+     "src": "https://labusinessjournal.com/retail/shay-mitchell-sells-luggage-brand-for-178-5m/",
+     "text": "Samsonite is buying 85% of Béis for $178.5M in cash; Mitchell sold around half of her equity and keeps 15%."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-08-31",
+     "pub": "Los Angeles Business Journal",
+     "title": "Shay Mitchell Sells Luggage Brand for $178.5M",
+     "url": "https://labusinessjournal.com/retail/shay-mitchell-sells-luggage-brand-for-178-5m/"
+    }
+   ],
+   "stage": "money",
+   "stageTag": "Announced Aug 2026 · Close Expected by Q4 2026 · $178.5M Cash",
+   "status": "Recent company exit",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-08",
+   "unmask": "1) Search Beis and Beach House Group on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for officers and agents for service. 2) Search 'Shay Mitchell' on bizfile for holding entities. 3) Run a Los Angeles County Registrar-Recorder/County Clerk grantor/grantee search of the founder's name for property held or bought.",
+   "wealth": "Sale of around half of her equity in luggage brand Béis to Samsonite",
+   "whyLead": "Founder Shay Mitchell sold around half of her Béis equity as Samsonite agreed to take 85% of the luggage brand for $178.5M in cash (Aug 2026).",
+   "id": "shay-mitchell-beis"
   },
   {
    "about": "Founded Irvine home-services company Champions Group in 2000. Blackstone agreed to buy Champions in February 2026 (reported at about $2.5B); whether Smith still holds shares isn't public.",
@@ -2615,6 +3371,90 @@
    "id": "straub-distributing-family"
   },
   {
+   "about": "Marubeni Corp. of Japan acquired an 85% stake in Kitsch, the Larchmont-based personal care brand Cassandra Morales Thurswell founded in 2010. The Los Angeles Business Journal cites Nikkei Asia for a deal value of around $623M.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": true,
+    "trigger": true
+   },
+   "city": "Los Angeles (Larchmont)",
+   "closedVia": [],
+   "confidence": "Medium",
+   "creLink": "none",
+   "eventDate": "2026-12-14",
+   "eventSize": 623000000,
+   "flags": [
+    "The source does not say who sold the 85% stake or what the founder received or kept.",
+    "The ~$623M value is Nikkei Asia's figure as cited by the Los Angeles Business Journal.",
+    "The date is the article date; the source gives no closing date."
+   ],
+   "formed": "Company founded 2010; 85% stake sale reported Dec 2026",
+   "gatekeepers": [
+    {
+     "domain": "raymondjames.com",
+     "firm": "Raymond James Financial Inc.",
+     "name": "Vennette Ho Lee",
+     "role": "M&A advisor; brokered the Kitsch deal",
+     "src": "https://labusinessjournal.com/retail/kitsch-sells-to-japan-based-marubeni/",
+     "title": "Managing Director"
+    }
+   ],
+   "headline": "Cassandra Morales Thurswell — $623M Kitsch Exit",
+   "hook": "Marubeni bought 85% of the Larchmont personal care brand",
+   "name": "Cassandra Morales Thurswell (Kitsch founder)",
+   "office": null,
+   "people": "Cassandra Morales Thurswell",
+   "pins": [
+    {
+     "approx": true,
+     "label": "Los Angeles (approx.)",
+     "lat": 34.0522,
+     "lon": -118.2437
+    }
+   ],
+   "principals": "Cassandra Morales Thurswell (founder, Kitsch)",
+   "principalsShort": "Cassandra Morales Thurswell (founder, Kitsch)",
+   "proceedsUnconfirmed": true,
+   "profile": "emerging",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-12-14",
+     "kind": "exit",
+     "src": "https://labusinessjournal.com/retail/kitsch-sells-to-japan-based-marubeni/",
+     "text": "Marubeni acquired an 85% stake in Kitsch in a deal valued at around $623M, per Nikkei Asia."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-12-14",
+     "pub": "Los Angeles Business Journal",
+     "title": "Kitsch Sells to Japan-based Marubeni",
+     "url": "https://labusinessjournal.com/retail/kitsch-sells-to-japan-based-marubeni/"
+    }
+   ],
+   "stage": "money",
+   "stageTag": "Reported Dec 14, 2026 · 85% Stake Sold · ~$623M Deal",
+   "status": "Recent company exit",
+   "strategy": "No real estate activity has been reported.",
+   "teamSize": "Not public",
+   "trigger": "liquidity",
+   "triggerDate": "2026-12-14",
+   "unmask": "1) Search Kitsch on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for its officers and agent for service. 2) Search 'Cassandra Morales Thurswell' on bizfile for holding entities. 3) Run a Los Angeles County Registrar-Recorder/County Clerk grantor/grantee search of the founder's name for property held or bought.",
+   "wealth": "Sale of an 85% stake in Kitsch (personal care brand) to Marubeni",
+   "whyLead": "Marubeni acquired 85% of Kitsch, the Los Angeles brand Cassandra Morales Thurswell founded in 2010, in a deal valued at around $623M (reported 2026-12).",
+   "id": "thurswell-kitsch"
+  },
+  {
    "about": "San Diego family office. In August 2026 it listed a vacant 59,184 SF industrial building in Chula Vista for sale at $16.87M.",
    "added": "2026-11-25T20:00:00Z",
    "addedNew": false,
@@ -2769,6 +3609,95 @@
    "wealth": "Fresh sale proceeds ($29.85M) from a private family investor",
    "whyLead": "A private family investor sold 884 and 939 Palm Ave, West Hollywood (72 units) for $29.85M (2026-11); fresh proceeds that may need a 1031 replacement property.",
    "id": "weho-palm-ave-family-seller"
+  },
+  {
+   "about": "A private family investor sold Whittier West Apartments, 55 units at 7735 and 7739 Bradwell Ave., for $10.7M after more than 27 years of ownership. The buyer was a private investor completing a 1031 exchange.",
+   "added": "2026-12-18T20:58:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "multifamily"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Whittier",
+   "closedVia": [
+    "Tyler Leeson, Matt Kipp and Alex Garcia Jr., Marcus & Millichap"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-12-17",
+   "eventSize": 10700000,
+   "flags": [
+    "Long-term hold: owned for more than 27 years.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Matt Kipp and Alex Garcia Jr.",
+     "role": "Represented the seller",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/12/12-17---whittier-west-apartments"
+    },
+    {
+     "firm": "Marcus & Millichap",
+     "name": "Tyler Leeson",
+     "role": "Quoted in the release; side not stated",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/12/12-17---whittier-west-apartments"
+    }
+   ],
+   "headline": "Private Family — Sold $10.7M Whittier Apartments",
+   "hook": "Family sold 55 units after more than 27 years",
+   "name": "Private family investor (Whittier West Apartments seller)",
+   "office": null,
+   "people": "A private family investor (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "7735-7739 Bradwell Ave, Whittier",
+     "lat": 33.97637,
+     "lon": -118.08025
+    }
+   ],
+   "principals": "A private family investor (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-12-17",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/12/12-17---whittier-west-apartments",
+     "text": "Private family investor sold the 55-unit Whittier West Apartments for $10.7M after more than 27 years."
+    }
+   ],
+   "sourceChecked": "2026-12-18",
+   "sources": [
+    {
+     "date": "2026-12-17",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Brokers $10.7M Sale of 55-Unit Whittier West Apartments in Whittier, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/12/12-17---whittier-west-apartments"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Whittier West Apartments (55 units) to a private investor. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-12-17",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: find the grant deed for 7735 and 7739 Bradwell Ave, Whittier recorded on or about 2026-12. The GRANTOR is the seller. Note the trustee or signer. 2) If the grantor is an LLC, search it on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if it is a trust, the trustee named on the deed is the lead, so search that name on bizfile for LLCs they manage. 3) Check the county assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($10.7M sale price) from a private family investor",
+   "whyLead": "A private family investor sold the 55-unit Whittier West Apartments for $10.7M (2026-12) after more than 27 years; fresh proceeds that may need a 1031 replacement property.",
+   "id": "whittier-west-family-seller"
   },
   {
    "about": "A private San Clemente family that owned Yorba Linda Commerce Center (3700-3960 Prospect Ave, about 280,000 SF of industrial) for more than 30 years sold it off-market to Harbor Associates and Farallon for $81M.",
