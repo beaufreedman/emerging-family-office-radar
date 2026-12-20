@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-18T20:48:24Z",
- "updated": "2026-12-18",
- "count": 44,
+ "lastUpdated": "2026-12-20T03:12:42Z",
+ "updated": "2026-12-19",
+ "count": 47,
  "leads": [
   {
    "about": "6615 Franklin LLC sold The Cooper Hollywood, a 75-unit apartment property at 6615 Franklin Avenue, to a local private partnership for $16.09M.",
@@ -413,6 +413,92 @@
    "wealth": "Fresh sale proceeds ($20.50M) from a private investor",
    "whyLead": "A private investor sold El Dorado Villas, 4510 Murietta Ave, Sherman Oaks (33 units) for $20.50M (2026-11); fresh proceeds that may need a 1031 replacement property.",
    "id": "el-dorado-villas-seller"
+  },
+  {
+   "about": "A family that had owned Empire Apartments (29 units, 1215 S. Empire St., Anaheim) for more than 30 years sold it for $8.5M, all cash, to a large property management company. The release calls it the first closing from a broader Anaheim-area multifamily portfolio the seller is repositioning through a 1031 exchange strategy into apartments elsewhere in Orange County.",
+   "added": "2026-12-20T03:11:30Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "multifamily"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Anaheim",
+   "closedVia": [
+    "Tyler Leeson, Drew Holden, Matt Kipp and Nick Kazemi, Marcus & Millichap"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-10-09",
+   "eventSize": 8500000,
+   "flags": [
+    "Long-term hold: the family owned the property for more than 30 years.",
+    "The release says the seller is doing a 1031 exchange; a replacement property may already be identified or closed.",
+    "May be the same unnamed family that sold Knott-Orange Apartments (515 S. Knott Ave., Anaheim); the releases do not name the seller.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "marcusmillichap.com",
+     "firm": "Marcus & Millichap",
+     "name": "Tyler Leeson, Drew Holden, Matt Kipp and Nick Kazemi",
+     "role": "Represented the seller and procured the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/10/10-9---1215-s-empire-st"
+    }
+   ],
+   "headline": "Private Family — Sold $8.5M Anaheim Apartments (Empire St)",
+   "hook": "Family sold 29-unit Empire Apartments after 30+ years",
+   "name": "Private family (Empire Apartments, Anaheim seller)",
+   "office": null,
+   "people": "A family that owned the property for more than 30 years (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "1215 S Empire St, Anaheim",
+     "lat": 33.81745,
+     "lon": -117.95461
+    }
+   ],
+   "principals": "A private family (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-10-09",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/10/10-9---1215-s-empire-st",
+     "text": "Family sold the 29-unit Empire Apartments for $8.5M; described as the first closing from a broader Anaheim-area multifamily portfolio"
+    }
+   ],
+   "sourceChecked": "2026-12-19",
+   "sources": [
+    {
+     "date": "2026-10-09",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Brokers $8.5M Sale of 29-Unit Multifamily Property in Anaheim, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/10/10-9---1215-s-empire-st"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Empire Apartments, 1215 S. Empire St., Anaheim to a large property management company. The source says the sale is part of a 1031 exchange strategy into apartment properties elsewhere in Orange County.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-10-09",
+   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 1215 S. Empire St., Anaheim recorded on or about October 2026. The GRANTOR on that deed is the seller; note the trustee or signer. 2) If the grantor is an LLC, search it on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if it is a trust, the trustee named on the deed is the lead, so search the trustee's name for LLCs they manage. 3) Check the Orange County Assessor for other Anaheim-area parcels still held by the same owner, and compare the grantor with the deed for 515 S. Knott Ave., Anaheim.",
+   "wealth": "Fresh sale proceeds ($8.5M sale price) from an apartment property a family held for more than 30 years",
+   "whyLead": "A family sold the 29-unit Empire Apartments for $8.5M (2026-10) after 30+ years; the release says the sale is part of a 1031 exchange strategy.",
+   "id": "empire-apartments-anaheim-family-seller"
   },
   {
    "about": "Falcon Gases, a New York-based packaged gas distributor backed by Odyssey Investment Partners, acquired Encore Gas & Supply, the Long Beach gas and welding supply distributor Ben Anderson co-founded in 2014, as reported Oct. 21, 2026. Terms were not disclosed; Encore runs a Signal Hill gas facility and showrooms in Long Beach, Ontario and Valencia.",
@@ -1278,6 +1364,92 @@
    "wealth": "Fresh sale proceeds ($5.28M) from a family that owned the building for decades",
    "whyLead": "A family that held it for decades sold 1939 N. Kenmore Ave, Los Feliz (18 units) for $5.28M (2026-07); fresh proceeds that may need a 1031 replacement property.",
    "id": "kenmore-los-feliz-private-seller"
+  },
+  {
+   "about": "A family that had owned and operated Knott-Orange Apartments (35 units, 515 S. Knott Ave., Anaheim) for more than 30 years sold it for $9.65M to a Southern California-based property management company. The release says the seller is repositioning its holdings through a 1031 exchange strategy and calls this the fourth closing from a larger Anaheim-area multifamily portfolio.",
+   "added": "2026-12-20T03:11:30Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "multifamily"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Anaheim",
+   "closedVia": [
+    "Nick Kazemi, Tyler Leeson, Matt Kipp and Drew Holden, Marcus & Millichap"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-10-27",
+   "eventSize": 9650000,
+   "flags": [
+    "Long-term hold: the family owned the property for more than 30 years.",
+    "The release says the seller is doing a 1031 exchange; a replacement property may already be identified or closed.",
+    "May be the same unnamed family that sold Empire Apartments (1215 S. Empire St., Anaheim); the releases do not name the seller.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "marcusmillichap.com",
+     "firm": "Marcus & Millichap",
+     "name": "Nick Kazemi, Tyler Leeson, Matt Kipp and Drew Holden",
+     "role": "Represented the seller and procured the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/10/10-27---knott-orange-apartments"
+    }
+   ],
+   "headline": "Private Family — Sold $9.65M Anaheim Apartments (Knott Ave)",
+   "hook": "Family sold 35-unit Knott-Orange Apartments after 30+ years",
+   "name": "Private family (Knott-Orange Apartments, Anaheim seller)",
+   "office": null,
+   "people": "A family that owned the property for more than 30 years (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "515 S Knott Ave, Anaheim",
+     "lat": 33.8258,
+     "lon": -118.01095
+    }
+   ],
+   "principals": "A private family (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-10-27",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/10/10-27---knott-orange-apartments",
+     "text": "Family sold the 35-unit Knott-Orange Apartments for $9.65M; described as the fourth closing from a larger Anaheim-area multifamily portfolio"
+    }
+   ],
+   "sourceChecked": "2026-12-19",
+   "sources": [
+    {
+     "date": "2026-10-27",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Arranges $9.65M Sale of 35-Unit Multifamily Property in Anaheim, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/10/10-27---knott-orange-apartments"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Knott-Orange Apartments, 515 S. Knott Ave., Anaheim to a Southern California-based property management company. The source says the seller is using a 1031 exchange strategy and that escrow was extended to accommodate the seller's exchange.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-10-27",
+   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 515 S. Knott Ave., Anaheim recorded on or about October 2026. The GRANTOR on that deed is the seller; note the trustee or signer. 2) If the grantor is an LLC, search it on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if it is a trust, the trustee named on the deed is the lead, so search the trustee's name for LLCs they manage. 3) Check the Orange County Assessor for other Anaheim-area parcels still held by the same owner, and compare the grantor with the deed for 1215 S. Empire St., Anaheim.",
+   "wealth": "Fresh sale proceeds ($9.65M sale price) from an apartment property a family held for more than 30 years",
+   "whyLead": "A family sold the 35-unit Knott-Orange Apartments for $9.65M (2026-10) after 30+ years; the release says the seller is using a 1031 exchange strategy.",
+   "id": "knott-orange-anaheim-family-seller"
   },
   {
    "about": "The Kuczynski Family Trust sold 154 and 156 Paseo De La Concha in Redondo Beach (13 units) for $7.4M.",
@@ -2540,6 +2712,105 @@
    "wealth": "Sale of Pitaya Foods to Sambazon (Nov 2026)",
    "whyLead": "Sambazon acquired Pitaya Foods, the San Diego company Chuck Casano founded in 2009, in November 2026; terms were undisclosed and founder proceeds aren't public.",
    "id": "pitaya-foods-casano"
+  },
+  {
+   "about": "Poole Properties Inc., described by the listing brokerage as a family partnership, sold the multi-tenant retail property at 2515 E. Coast Highway in Corona del Mar for $13.7M, $700,000 over asking. The buyer was Shops at CDM LLC, led by local broker and investor Phil Berry.",
+   "added": "2026-12-20T03:11:30Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "retail"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Newport Beach",
+   "closedVia": [
+    "Nathan Holthouser, Coastal Commercial",
+    "Ron Duong, Tyler Leeson and Matt Kipp, Marcus & Millichap"
+   ],
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2026-08-19",
+   "eventSize": 13700000,
+   "flags": [
+    "Long-term hold: the same family owned the property for about 80 years (since the 1940s).",
+    "The date is the first news report of the sale; the recorded closing date may be earlier.",
+    "Building size differs by source: 13,883 SF (Orange County Business Journal) vs. 15,100 SF (brokerage release).",
+    "The map pin is approximate (Corona del Mar); the street address could not be geocoded."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Coastal Commercial",
+     "name": "Nathan Holthouser",
+     "role": "Represented the seller",
+     "src": "https://www.ocbj.com/newsletter-feed/corona-del-mar-retail-property-sells-for-13-7m/"
+    },
+    {
+     "domain": "marcusmillichap.com",
+     "firm": "Marcus & Millichap",
+     "name": "Ron Duong, Tyler Leeson and Matt Kipp",
+     "role": "Represented the seller and procured the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/08/8-25---cdm-coast-highway-retail"
+    }
+   ],
+   "headline": "Poole Properties — Sold $13.7M Newport Beach Retail",
+   "hook": "Family sold Corona del Mar retail property held for 80 years",
+   "name": "Poole Properties Inc. (Corona del Mar retail seller)",
+   "office": null,
+   "people": "Poole Properties Inc. (family-owned; individuals not named in source)",
+   "pins": [
+    {
+     "approx": true,
+     "label": "2515 E Coast Hwy, Corona del Mar (approx.)",
+     "lat": 33.5977,
+     "lon": -117.8731
+    }
+   ],
+   "principals": "Poole Properties Inc. (individuals not named in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-08-19",
+     "kind": "sale",
+     "src": "https://www.ocbj.com/newsletter-feed/corona-del-mar-retail-property-sells-for-13-7m/",
+     "text": "Poole Properties Inc. sold 2515 E. Coast Highway, Corona del Mar for $13.7M after about 80 years of family ownership"
+    }
+   ],
+   "sourceChecked": "2026-12-19",
+   "sources": [
+    {
+     "date": "2026-08-19",
+     "pub": "Orange County Business Journal",
+     "title": "Corona del Mar Retail Property Sells for $13.7M",
+     "url": "https://www.ocbj.com/newsletter-feed/corona-del-mar-retail-property-sells-for-13-7m/"
+    },
+    {
+     "date": "2026-08-25",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Brokers $13.7M Sale of Coast Highway Retail Property in Newport Beach, California",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/08/8-25---cdm-coast-highway-retail"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold 2515 E. Coast Highway, Corona del Mar to Shops at CDM LLC. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-08-19",
+   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 2515 E. Coast Highway, Corona del Mar (Newport Beach) recorded on or about August 2026. The GRANTOR on that deed is the seller; note the signer. 2) Search Poole Properties Inc. on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for its officers and agent for service; if the grantor is a different LLC or partnership, search that name for managers or general partners, and if it is a trust, the trustee named on the deed is the lead. 3) Check the Orange County Assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($13.7M sale price) from a retail property the same family held for about 80 years",
+   "whyLead": "Family-owned Poole Properties sold 2515 E. Coast Highway for $13.7M (2026-08) after about 80 years; fresh proceeds that may need a 1031 replacement property.",
+   "id": "poole-properties-corona-del-mar"
   },
   {
    "about": "Dallas-based Highlander Partners acquired Vernon-based hot sauce maker Tapatio Foods from the Saavedra family, announced Jan. 20, 2026. Jose-Luis Saavedra Sr. founded the company in Maywood in 1971; the family keeps a minority stake. The amount was not disclosed.",
