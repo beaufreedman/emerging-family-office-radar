@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-20T03:12:42Z",
- "updated": "2026-12-19",
- "count": 47,
+ "lastUpdated": "2026-12-20T17:26:28Z",
+ "updated": "2026-12-20",
+ "count": 46,
  "leads": [
   {
    "about": "6615 Franklin LLC sold The Cooper Hollywood, a 75-unit apartment property at 6615 Franklin Avenue, to a local private partnership for $16.09M.",
@@ -3724,77 +3724,6 @@
    "wealth": "Sale of an 85% stake in Kitsch (personal care brand) to Marubeni",
    "whyLead": "Marubeni acquired 85% of Kitsch, the Los Angeles brand Cassandra Morales Thurswell founded in 2010, in a deal valued at around $623M (reported 2026-12).",
    "id": "thurswell-kitsch"
-  },
-  {
-   "about": "San Diego family office. In August 2026 it listed a vacant 59,184 SF industrial building in Chula Vista for sale at $16.87M.",
-   "added": "2026-11-25T20:00:00Z",
-   "addedNew": false,
-   "area": "SD",
-   "askingPrice": 16870000,
-   "assets": [
-    "industrial"
-   ],
-   "buys": [],
-   "category": "family",
-   "checkSize": "Undisclosed",
-   "checks": {
-    "entity": true,
-    "location": true,
-    "principal": false,
-    "trigger": true
-   },
-   "city": "San Diego County",
-   "confidence": "High",
-   "contact": "Needs Lookup",
-   "creLink": "confirmed",
-   "eventDate": "2026-08-19",
-   "eventSize": null,
-   "formed": "Family office; founding year not public",
-   "gatekeepers": [],
-   "headline": "Wallach Family Office — $16.87M Industrial Listing",
-   "hook": "SD family office selling; may need a 1031 replacement",
-   "listingStatus": "Active Listing",
-   "name": "Wallach Family Office",
-   "office": null,
-   "people": "Principals not named in source",
-   "pins": [
-    {
-     "approx": true,
-     "label": "Listed Chula Vista industrial · $16.87M ask",
-     "lat": 32.64,
-     "lon": -117
-    }
-   ],
-   "principals": "Not named in source",
-   "principalsShort": "Needs Lookup",
-   "profile": "established",
-   "signals": [
-    {
-     "date": "2026-08-19",
-     "kind": "news",
-     "src": "https://theregistrysocal.com/wallach-family-office-lists-59000-sqft-chula-vista-industrial-building-for-16-87mm/",
-     "text": "Wallach Family Office listed a vacant 59,184 SF industrial building in Chula Vista for $16.87M, pitched to owner-users."
-    }
-   ],
-   "sourceChecked": "2026-12-01",
-   "sources": [
-    {
-     "date": "2026-08-19",
-     "pub": "The Registry SoCal",
-     "title": "Wallach Family Office Lists 59,000 SQFT Chula Vista Industrial Building for $16.87MM",
-     "url": "https://theregistrysocal.com/wallach-family-office-lists-59000-sqft-chula-vista-industrial-building-for-16-87mm/"
-    }
-   ],
-   "stage": "buying",
-   "status": "Family office (selling an industrial building)",
-   "strategy": "Owns industrial in San Diego County; currently selling one building.",
-   "teamSize": "Not public",
-   "trigger": "disposition",
-   "triggerDate": "2026-08-19",
-   "unmask": "The family office is named but its principals are not. 1) Search \"Wallach\" on California Secretary of State bizfile Online for San Diego-area entities and their managers. 2) San Diego County Assessor/Recorder/County Clerk: find the owner of record of the listed vacant 59,184 SF Chula Vista industrial building (the street address is not confirmed in our source) to get the holding LLC name, then search that LLC on bizfile.",
-   "wealth": "San Diego family office that owns industrial property",
-   "whyLead": "San Diego family office listed a $16.87M Chula Vista industrial building in Aug 2026; a sale may need a 1031 replacement.",
-   "id": "wallach-family-office"
   },
   {
    "about": "A private family investor sold two West Hollywood apartment properties, 884 and 939 Palm Avenue (72 units), to Benedict Canyon Equities for $29.85M.",

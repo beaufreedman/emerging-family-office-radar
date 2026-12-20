@@ -393,7 +393,6 @@ dialog::backdrop{background:var(--scrim)}
     <select id="f-sort" aria-label="Sort by"><option value="priority">Sort: Best Rated / Highest Priority</option><option value="newest">Sort: Newest Date</option><option value="size">Sort: Headline Deal Size (High → Low)</option><option value="loc">Sort: Location (A–Z by Submarket)</option></select>
     <button class="untap" id="untap" data-tour="untapped-filter" type="button" aria-pressed="false" title="Founders and families who just sold a company: fresh liquidity looking for a home">Company Exits</button>
     <button class="untap sell" id="sellers" type="button" aria-pressed="false" title="Private and family owners who just sold a property: their proceeds often go into a 1031 exchange">Property Sellers (Incoming 1031)</button>
-    <button class="untap sell" id="listings" type="button" aria-pressed="false" title="Private and family owners with a property listed for sale: the next sellers">Active Listings</button>
     <button class="clear" id="clr" hidden>Clear</button>
   </div>
 </div></header>
@@ -412,7 +411,7 @@ dialog::backdrop{background:var(--scrim)}
         <div class="mscale" id="mscale" aria-hidden="true"></div>
         <div class="mhint" id="mhint">Hold ⌘ or Ctrl and scroll to zoom</div>
         <div class="mapnote">Drag to move, +/− or pinch to zoom. Solid pins = property address; dashed = approximate (company HQ or county).</div>
-        <div class="mleg"><span><i class="ld" style="background:var(--pin-em)"></i>Founder exit / family office</span><span><i class="ld" style="background:var(--pin-in)"></i>Property seller / listing</span><span><i class="ld" style="border:2px dashed #94a3b8"></i>Approximate</span><span><i class="ld" style="background:#1e293b;border:2px solid #a5b4fc"></i>Group, tap to zoom</span></div>
+        <div class="mleg"><span><i class="ld" style="background:var(--pin-em)"></i>Founder exit / family office</span><span><i class="ld" style="background:var(--pin-in)"></i>Property seller</span><span><i class="ld" style="border:2px dashed #94a3b8"></i>Approximate</span><span><i class="ld" style="background:#1e293b;border:2px solid #a5b4fc"></i>Group, tap to zoom</span></div>
       </div>
     </div>
     <div class="gh" style="margin-top:18px"><h2 id="ml-t">Leads on the map</h2><span class="c" id="ml-c"></span><span class="mapcue">Click a card for the full profile; "Show on Map" zooms to its pin</span></div>
@@ -443,7 +442,7 @@ dialog::backdrop{background:var(--scrim)}
     <label>Principal(s)<input name="principalsShort" placeholder="Needs Lookup"></label>
     <label>City<input name="city"></label>
     <label>Submarket<select name="area"><option>LA</option><option>OC</option><option>IE</option><option>SD</option><option>VC</option></select></label>
-    <label>Trigger<select name="trigger"><option value="acquisition">Acquisition</option><option value="liquidity">Company exit</option><option value="filing">Form D filing</option><option value="sale">Property sale</option><option value="disposition">Active listing</option><option value="jv">JV / lending</option><option value="talent">Talent move</option></select></label>
+    <label>Trigger<select name="trigger"><option value="acquisition">Acquisition</option><option value="liquidity">Company exit</option><option value="filing">Form D filing</option><option value="sale">Property sale</option><option value="jv">JV / lending</option><option value="talent">Talent move</option></select></label>
     <label>Trigger date<input name="triggerDate" type="date" required></label>
     <label>Deal size ($)<input name="eventSize" inputmode="numeric" placeholder="Undisclosed"></label>
     <label>Asset focus<select name="asset"><option value="industrial">Industrial</option><option value="medical">Medical Office</option><option value="office">Office</option><option value="all">Multi-Asset</option></select></label>
@@ -487,7 +486,7 @@ const advisors=f=>(f.gatekeepers||[]).filter(g=>!isBrk(g));
 const brokers=f=>(f.gatekeepers||[]).filter(isBrk);
 function route(f){const n=namedContacts(f);if(n.some(c=>c.phone))return'direct';if(n.length)return'named';return'trace'}
 const ROUTE={direct:['Verified Direct Line','p-em'],named:['Named Contact · Enrichment Needed','p-in'],trace:['Deed / SOS Trace Needed','p-sl']};
-/* Emerald = company exit / family office; Indigo = property seller / listing */
+/* Emerald = company exit / family office; Indigo = property seller */
 function kind(f){return/^(sale|disposition|acquisition)$/.test(f.trigger||'')?'in':'em'}
 const gkPhone=g=>g&&g.contact&&g.contact.direct&&g.contact.phone;
 /* a gatekeeper counts as a named contact only when it is a specific person, not a firm or team */
@@ -520,15 +519,13 @@ function routeBlock(f){const r=route(f),n=namedContacts(f);
   const g=(f.gatekeepers||[])[0];
   return`<div class="rt">Ownership trace</div><div class="sm">County deed → CA bizfile${g?' · or ask '+esc(g.firm):''}</div>`}
 
-let UNTAP=false,SELL=false,LIST=false;
-function activeSeller(f){return f.trigger==='disposition'&&!isLegacy(f)}
+let UNTAP=false,SELL=false;
 function propSeller(f){return f.trigger==='sale'&&!isLegacy(f)}
 function exitLead(f){return f.trigger==='liquidity'&&!isLegacy(f)}
 function untapped(f){return f.trigger==='liquidity'&&!isLegacy(f)&&!brokers(f).length}
 function matches(f,ignoreSub){
   if(UNTAP&&!exitLead(f))return false;
   if(SELL&&!propSeller(f))return false;
-  if(LIST&&!activeSeller(f))return false;
   const q=$('#q').value.trim().toLowerCase(),sub=$('#f-sub').value,as=$('#f-asset').value,rt=$('#f-route').value;
   if(!ignoreSub&&sub&&f.area!==sub)return false;
   if(as&&assetFocus(f)!==as)return false;
@@ -625,8 +622,8 @@ function cardHTML(f){
 const byDate=(a,b)=>(tdate(b)||0)-(tdate(a)||0);
 function dealNum(f){const n=+f.eventSize;if(n>0)return n;if(+f.askingPrice>0)return +f.askingPrice;const p=+((f.buys||[]).find(b=>b.price)||{}).price;return p>0?p:0}
 function ageDays(f){const d=tdate(f);return d?Math.floor((Date.now()-d)/DAY):1e9}
-/* priority: untapped company exits, recent property sellers, active listings, then leads with a direct or advisor line */
-function score(f){let s=0;if(untapped(f))s+=100;if(propSeller(f))s+=90;if(activeSeller(f))s+=80;const r=route(f);if(r==='direct')s+=30;else if(r==='named')s+=15;{const w=win1031(f);if(w>=0&&w<=45)s+=40;else if(w>45&&w<=180)s+=20}if(isNew(f))s+=10;if(+f.cashComponent>0)s+=15;if(f.proceedsUnconfirmed)s-=60;return s}
+/* priority: untapped company exits, recent property sellers, then leads with a direct or advisor line */
+function score(f){let s=0;if(untapped(f))s+=100;if(propSeller(f))s+=90;const r=route(f);if(r==='direct')s+=30;else if(r==='named')s+=15;{const w=win1031(f);if(w>=0&&w<=45)s+=40;else if(w>45&&w<=180)s+=20}if(isNew(f))s+=10;if(+f.cashComponent>0)s+=15;if(f.proceedsUnconfirmed)s-=60;return s}
 const SORTS={priority:(a,b)=>score(b)-score(a)||byDate(a,b),newest:byDate,size:(a,b)=>dealNum(b)-dealNum(a)||byDate(a,b),
   loc:(a,b)=>(AREA[a.area]||'~').localeCompare(AREA[b.area]||'~')||String(a.city||'').localeCompare(String(b.city||''))||byDate(a,b)};
 const SORT_LABEL={priority:'Highest Priority First',size:'Largest Headline Deal Size First'};
@@ -635,8 +632,8 @@ function emerging(){return ALL.filter(f=>!isLegacy(f)&&inWindow(f))}
 function render(){
   const em=emerging(),lg=ALL.filter(isLegacy);
   $('#n-lg').textContent='('+lg.length+')';
-  const filtered=UNTAP||SELL||LIST||$('#q').value||$('#f-sub').value||$('#f-asset').value||$('#f-route').value;
-  {const u=$('#untap');u.textContent=`Company Exits (${em.filter(exitLead).length})`;u.setAttribute('aria-pressed',UNTAP);const sl=$('#sellers');sl.textContent=`Property Sellers · Incoming 1031 (${em.filter(propSeller).length})`;sl.setAttribute('aria-pressed',SELL);const ls=$('#listings');const nl=em.filter(activeSeller).length;ls.textContent=`Active Listings (${nl})`;ls.setAttribute('aria-pressed',LIST);ls.hidden=!nl&&!LIST}
+  const filtered=UNTAP||SELL||$('#q').value||$('#f-sub').value||$('#f-asset').value||$('#f-route').value;
+  {const u=$('#untap');u.textContent=`Company Exits (${em.filter(exitLead).length})`;u.setAttribute('aria-pressed',UNTAP);const sl=$('#sellers');sl.textContent=`Property Sellers · Incoming 1031 (${em.filter(propSeller).length})`;sl.setAttribute('aria-pressed',SELL)}
   {const vc=em.some(f=>f.area==='VC'),sel=$('#f-sub'),o=sel.querySelector('option[value="VC"]');
    if(!vc&&o&&sel.value!=='VC')o.remove();else if(vc&&!o){const n=document.createElement('option');n.value='VC';n.textContent='Ventura';sel.appendChild(n)}}
   $('#clr').hidden=!filtered;
@@ -651,7 +648,7 @@ function render(){
   if(VIEW==='legacy'){feed.innerHTML=`<section class="grp"><div class="gh" style="flex-direction:column;align-items:flex-start;gap:4px"><h2>Legacy Benchmarks</h2><span class="c" style="font-size:13px;color:var(--ink2)">Established multi-generational SoCal family offices tracked as institutional market benchmarks—separated from newly liquid emerging capital.</span></div><div class="grid">${list.map(cardHTML).join('')}</div></section>`;return}
   const grid=rows=>`<div class="grid">${rows.map(cardHTML).join('')}</div>`;
   if(SORT==='loc'){const areas=[...new Set(list.map(f=>f.area))];feed.innerHTML=areas.map(a=>{const rows=list.filter(f=>f.area===a);return`<section class="grp"><div class="gh"><h2>${esc(AREA[a]||'Other')}</h2><span class="c">${rows.length} lead${rows.length===1?'':'s'}</span></div>${grid(rows)}</section>`}).join('');return}
-  if(SORT!=='newest'){feed.innerHTML=`<section class="grp"><div class="gh"><h2>${SORT_LABEL[SORT]}</h2><span class="c">${list.length} lead${list.length===1?'':'s'}${SORT==='priority'?' · untapped company exits, recent property sellers and listings rank first':''}</span></div>${grid(list)}</section>`;return}
+  if(SORT!=='newest'){feed.innerHTML=`<section class="grp"><div class="gh"><h2>${SORT_LABEL[SORT]}</h2><span class="c">${list.length} lead${list.length===1?'':'s'}${SORT==='priority'?' · untapped company exits, recent property sellers rank first':''}</span></div>${grid(list)}</section>`;return}
   const G=[['new','New This Week',1,'Added in the last 7 days'],['30','Last 30 Days',0,'Trigger in the last 30 days'],['18','Last 18 Months',0,'Earlier triggers still in window']];
   feed.innerHTML=G.map(([k,t,dot,cap])=>{const rows=list.filter(f=>bucket(f)===k);if(!rows.length)return'';
     return`<section class="grp"><div class="gh">${dot?'<span class="dot"></span>':''}<h2>${t}</h2><span class="c">${rows.length} · ${cap}</span></div>${rows.length?`<div class="grid">${rows.map(cardHTML).join('')}</div>`:`<div class="empty">${k==='new'?'Nothing new this week yet. The weekday 6:30 AM scan adds new verified deals here.':'None in this window.'}</div>`}</section>`}).join('')}
@@ -808,7 +805,7 @@ function renderMap(list){buildMap();renderMapList(list);
   /* rail */
   const em=emerging().filter(f=>matches(f,true));const cnt=a=>em.filter(f=>!a||f.area===a).length;const max=Math.max(1,...['LA','OC','IE','SD','VC'].map(cnt));
   $('#rail').innerHTML='<h3>Submarkets</h3>'+[['','All submarkets'],...Object.entries(AREA).filter(([a])=>cnt(a)||sub===a)].map(([a,t])=>`<button data-area="${a}" aria-pressed="${sub===a}"${a&&!cnt(a)&&sub!==a?' disabled style="opacity:.45;cursor:default"':''}>${t}<span class="rn">${cnt(a)}</span></button>${a?`<div class="bar" style="width:calc(${(cnt(a)/max*100).toFixed(0)}% - 20px)"></div>`:''}`).join('')+
-   `<div class="legend"><span><i class="ld" style="background:var(--pin-em);box-shadow:0 0 6px var(--pin-em)"></i>Founder exit / family office</span><span><i class="ld" style="background:var(--pin-in);box-shadow:0 0 6px var(--pin-in)"></i>Property seller / listing</span><span><i class="ld" style="border:2px dashed #94a3b8"></i>Dashed = approximate location</span><span><i class="ld" style="background:#1e293b;border:2px solid #a5b4fc"></i>Group bubble, click to zoom (or Split All Pins)</span><span><i class="ld" style="border:2px solid #34d399;background:none"></i>Pulsing = new this week</span><span style="color:#64748b">${items.length} of ${list.length} leads have a map location</span></div>`;
+   `<div class="legend"><span><i class="ld" style="background:var(--pin-em);box-shadow:0 0 6px var(--pin-em)"></i>Founder exit / family office</span><span><i class="ld" style="background:var(--pin-in);box-shadow:0 0 6px var(--pin-in)"></i>Property seller</span><span><i class="ld" style="border:2px dashed #94a3b8"></i>Dashed = approximate location</span><span><i class="ld" style="background:#1e293b;border:2px solid #a5b4fc"></i>Group bubble, click to zoom (or Split All Pins)</span><span><i class="ld" style="border:2px solid #34d399;background:none"></i>Pulsing = new this week</span><span style="color:#64748b">${items.length} of ${list.length} leads have a map location</span></div>`;
   if(FOCUS){const g=document.querySelector(`#pins .pin[data-id="${CSS.escape(FOCUS)}"]`);if(g){setTimeout(()=>{const g2=document.querySelector(`#pins .pin[data-id="${CSS.escape(FOCUS||'')}"]`);if(!g2)return;if($('#canvas').offsetWidth<520){const f=ALL.find(x=>x.id===FOCUS);f&&toast(placeOf(f))}else showTip(g2)},520)}}
 }
 $('#rail').addEventListener('click',e=>{const b=e.target.closest('button[data-area]');if(b&&!b.disabled)setSub(b.dataset.area)});
@@ -888,10 +885,9 @@ $('#feed').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.t
 /* ---------- filters & views ---------- */
 ['#q','#f-sub','#f-asset','#f-route'].forEach(s=>$(s).addEventListener('input',render));
 $('#f-sort').value=SORT;$('#f-sort').addEventListener('input',()=>{SORT=$('#f-sort').value;try{localStorage.setItem('sort',SORT)}catch(e){};render()});
-$('#sellers').onclick=()=>{SELL=!SELL;if(SELL){UNTAP=false;LIST=false}if(typeof ZOOM!=='undefined'){ZOOM=null;MVB=null;FOCUS=null}if(SELL&&VIEW==='legacy')setView('feed');else render()};
-$('#listings').onclick=()=>{LIST=!LIST;if(LIST){UNTAP=false;SELL=false}if(typeof ZOOM!=='undefined'){ZOOM=null;MVB=null;FOCUS=null}if(LIST&&VIEW==='legacy')setView('feed');else render()};
-$('#untap').onclick=()=>{UNTAP=!UNTAP;if(UNTAP){SELL=false;LIST=false}if(typeof ZOOM!=='undefined'){ZOOM=null;MVB=null;FOCUS=null}if(UNTAP&&VIEW==='legacy')setView('feed');else render()};
-$('#clr').onclick=()=>{UNTAP=false;SELL=false;LIST=false;$('#q').value='';['#f-sub','#f-asset','#f-route'].forEach(s=>$(s).value='');render()};
+$('#sellers').onclick=()=>{SELL=!SELL;if(SELL)UNTAP=false;if(typeof ZOOM!=='undefined'){ZOOM=null;MVB=null;FOCUS=null}if(SELL&&VIEW==='legacy')setView('feed');else render()};
+$('#untap').onclick=()=>{UNTAP=!UNTAP;if(UNTAP)SELL=false;if(typeof ZOOM!=='undefined'){ZOOM=null;MVB=null;FOCUS=null}if(UNTAP&&VIEW==='legacy')setView('feed');else render()};
+$('#clr').onclick=()=>{UNTAP=false;SELL=false;$('#q').value='';['#f-sub','#f-asset','#f-route'].forEach(s=>$(s).value='');render()};
 function setView(v){if(v!=='map'){mapShown=false;ZOOM=null;MVB=null;FOCUS=null}VIEW=v;document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));try{localStorage.setItem('view',v)}catch(e){};hideTip();render()}
 document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>setView(b.dataset.view));
 try{const v=localStorage.getItem('view');if(['feed','map','legacy'].includes(v))setView(v)}catch(e){}
@@ -945,7 +941,7 @@ const TOUR=[
   show:{label:()=>UNTAP?'Filter is on ✓':'Show me',run:()=>{if(!UNTAP)$('#untap').click();return'stay'}}},
  {key:'more-details-btn',h:'Read the profile before you call',p:'More Details opens the full story: what happened, where the money came from, who advised on the deal, and the sources. If there’s a yellow box, read it first. It lists what isn’t confirmed, so you don’t call with a wrong fact. “Direct Line: Enrichment Needed” means we have a name but no published direct number. “MOB” means medical office building.',t:()=>{const c=feedCards()[0];return tagAnchor('more-details-btn',c&&c.querySelector('.more'))},
   show:{label:()=>'Show me',run:()=>{const b=document.querySelector('[data-tour="more-details-btn"]'),c=b&&b.closest('.card');if(c){const i=TSTEP;tourHide();TRESUME=i;openDrawer(c.dataset.id)}return'away'}}},
- {key:'deed-trace-btn',h:'Find the real owner',p:'Many owners hold property through an LLC (limited liability company) or a family trust, so the article may not name a person. This button gives you the steps to find one: the county deed shows who sold, and the California Secretary of State (SOS) business database can show who runs the LLC. Then you know who to ask for.',t:()=>{let b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean);if(!b&&(UNTAP||SELL||LIST)){UNTAP=false;SELL=false;LIST=false;render();b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean)}return tagAnchor('deed-trace-btn',b)}},
+ {key:'deed-trace-btn',h:'Find the real owner',p:'Many owners hold property through an LLC (limited liability company) or a family trust, so the article may not name a person. This button gives you the steps to find one: the county deed shows who sold, and the California Secretary of State (SOS) business database can show who runs the LLC. Then you know who to ask for.',t:()=>{let b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean);if(!b&&(UNTAP||SELL)){UNTAP=false;SELL=false;render();b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean)}return tagAnchor('deed-trace-btn',b)}},
  {key:'data-menu',h:'Save the list and track your calls',p:'Export CSV downloads the leads as a spreadsheet, so you can log who you called and when to follow up. You can also add your own leads. On the public website, those are saved only in the browser you’re using, so export a copy to keep them.',t:()=>document.querySelector('[data-tour="data-menu"]')}];
 let TSTEP=-1,TRESUME=-1,TTOKEN=0,TSCROLL=false,tourChecked=false;
 function tourSeen(){try{return localStorage.getItem('fo_radar_tour_seen')==='1'}catch(e){return false}}
