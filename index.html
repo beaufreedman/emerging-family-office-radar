@@ -149,6 +149,7 @@ html,body{overflow-x:hidden}
 .call.enr{color:var(--in);border-color:var(--in-ln);background:var(--in-bg);cursor:default;white-space:normal}.call.enr .cn{max-width:220px}
 .enrb,.vbadge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.03em;border-radius:8px;padding:2px 8px}.enrb{color:var(--in);background:var(--in-bg);border:1px solid var(--in-ln)}.vbadge{color:var(--em);background:var(--em-bg);border:1px solid var(--em-ln)}
 .credit{text-align:center;font-size:11.5px;color:var(--mut);padding:22px 12px 30px;letter-spacing:.02em}
+.apl{display:inline-flex;align-items:center;min-height:40px;padding:0 13px;border:1px solid var(--line2);border-radius:9px;background:var(--panel);color:var(--ink);font-size:13px;font-weight:650;text-decoration:none;white-space:nowrap}.apl:hover{border-color:var(--in);color:var(--in)}.apl:focus-visible{outline:2px solid var(--in);outline-offset:2px}
 .call.trace{color:var(--am);border-color:var(--am-bg);background:var(--am-bg);cursor:pointer}
 .more{font-weight:700;font-size:12.5px;color:var(--ink);white-space:nowrap;padding-left:2px}
 .onmap{border:1px solid var(--line2);background:var(--panel);color:var(--ink2);border-radius:7px;padding:4px 9px;font-size:12px;font-weight:650;cursor:pointer;white-space:nowrap}
@@ -285,7 +286,7 @@ abbr[title]{text-decoration:underline dotted;text-underline-offset:2px;cursor:he
 .gcard .n{font-weight:650}
 .gcard .f{color:var(--mut);font-size:12.5px;margin-top:1px}
 .gcard .r{font-size:12.5px;color:var(--ink2);margin-top:6px}
-.gcard .c{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+.gcard .c{margin-top:8px;display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;font-size:13px}
 .angle{border-left:3px solid var(--em);padding:10px 12px;background:var(--em-bg);border-radius:0 8px 8px 0;color:var(--ink)}
 .btn{border:1px solid var(--line2);background:var(--panel);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px;font-weight:550;white-space:nowrap}
 .btn:hover{background:var(--hover)}
@@ -496,6 +497,9 @@ const isPerson=g=>{const n=String(g&&g.name||'').trim(),w=n.split(/\s+/);return!
 function namedContacts(f){const a=advisors(f).filter(isPerson).map(g=>({name:g.name,title:g.title||'',firm:g.firm||'',role:g.role||'',src:g.src,phone:gkPhone(g)||null,psrc:g.contact&&g.contact.src,poff:g.contact&&g.contact.office}));
   const ps=String(f.principalsShort||'');if(f.trigger==='liquidity'&&ps&&!/needs lookup|not named|not public|not verified/i.test(ps))ps.split(/;\s*/).forEach(one=>{const m=one.trim().match(/^([^(]+?)\s*(?:\((.*)\))?$/);if(m&&m[1].trim().split(/\s+/).length>=2&&!/,| and /.test(m[1]))a.push({name:m[1].trim(),title:m[2]||'Principal',firm:'',role:'Principal named in the source',src:(primarySrc(f)||{}).url,phone:null,principal:true})})
   return a.sort((x,y)=>(y.phone?1:0)-(x.phone?1:0))}
+/* Opens Apollo's people search for a named contact, in the broker's own Apollo account. Nothing is fetched or stored here. */
+function apolloUrl(c){const co=c.firm||(String(c.title||'').match(/,\s*(.+)$/)||[])[1]||'';
+  return'https://app.apollo.io/#/people?qKeywords='+encodeURIComponent([c.name,co].join(' ').replace(/\(.*?\)/g,' ').replace(/,?\s+(Inc|LLC|LLP|Corp|Ltd)\b\.?/g,' ').replace(/\s+/g,' ').trim())}
 const tel=p=>'tel:'+String(p).replace(/[^\d+]/g,'');
 function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return'source'}}
 function primarySrc(f){const s=(f.sources||[])[0];if(s&&safeUrl(s.url))return{url:s.url};const g=(f.signals||[]).find(x=>safeUrl(x.src));return g?{url:g.src}:null}
@@ -836,7 +840,7 @@ function openDrawer(id,toTrace,keepNav){const f=ALL.find(x=>x.id===id);if(!f)ret
   $('#dr-p').innerHTML=`<span class="pill ${kind(f)==='em'?'p-em':'p-in'}">${esc(trig(f))}</span>${af?`<span class="pill p-sl">${esc(af)}</span>`:''}<span class="pill ${ROUTE[r][1]}">${ROUTE[r][0]}</span><span class="pill p-sl">${esc(AREA[f.area]||f.area||'')}</span>`;
   const gks=f.gatekeepers||[],o=f.office,cards=[];
   namedContacts(f).forEach(c=>cards.push(`<div class="gcard"><div class="gtop">${logoHTML(c.firm||c.name,c.firm||c.name,'sl',1)}<div><div class="n">${esc(c.name)}</div><div class="f">${esc([c.title,c.firm].filter(Boolean).join(' · '))}${c.principal?'':' · <b>Deal Advisor (M&amp;A / Legal)</b>'}</div></div></div><div class="r">${esc(c.role)}.</div>
-    <div class="c">${c.phone?`<a class="ph" href="${tel(c.phone)}">${esc(c.phone)}</a><span class="vbadge">Verified direct line</span>${safeUrl(c.psrc)?`<a class="srcl" href="${esc(c.psrc)}" target="_blank" rel="noopener noreferrer">Official bio ↗</a>`:''}`:'<span class="enrb">Direct Line: Enrichment Needed</span>'}${safeUrl(c.src)?`<a class="srcl" href="${esc(c.src)}" target="_blank" rel="noopener noreferrer">Named here ↗</a>`:''}</div></div>`));
+    <div class="c">${c.phone?`<a class="ph" href="${tel(c.phone)}">${esc(c.phone)}</a><span class="vbadge">Verified direct line</span>${safeUrl(c.psrc)?`<a class="srcl" href="${esc(c.psrc)}" target="_blank" rel="noopener noreferrer">Official bio ↗</a>`:''}`:`<span class="enrb">Direct Line: Enrichment Needed</span><a class="apl" href="${esc(apolloUrl(c))}" target="_blank" rel="noopener noreferrer" title="Search for this person in your own Apollo account">Find in Apollo ↗</a>`}${safeUrl(c.src)?`<a class="srcl" href="${esc(c.src)}" target="_blank" rel="noopener noreferrer">Named here ↗</a>`:''}</div></div>`));
   const firms=advisors(f).filter(g=>!isPerson(g));if(firms.length)cards.push(`<div class="gcard"><div class="n">${isLegacy(f)?'Related firms':'Advisor firms on the deal'}</div><div class="r">No individual is named in the source, so no line is shown.</div>${firms.map(g=>`<div class="r"><b>${esc(g.firm||g.name)}</b> · ${esc(g.role)}${safeUrl(g.src)?` · <a class="srcl" href="${esc(g.src)}" target="_blank" rel="noopener noreferrer">source ↗</a>`:''}</div>`).join('')}</div>`);
   if(o&&(o.address||o.website))cards.push(`<div class="gcard"><div class="gtop">${entityLogo(f,1)}<div><div class="n">${esc(f.name)}</div><div class="f">Published business office · main lines not shown</div></div></div>
     <div class="c">${safeUrl(o.website)?`<a class="srcl" href="${esc(o.website)}" target="_blank" rel="noopener noreferrer">Website${/archerproperty/i.test(o.website)?' / contact form':''} ↗</a>`:''}</div>
@@ -942,7 +946,7 @@ const TOUR=[
  {key:'more-details-btn',h:'Read the profile before you call',p:'More Details opens the full story: what happened, where the money came from, who advised on the deal, and the sources. If there’s a yellow box, read it first. It lists what isn’t confirmed, so you don’t call with a wrong fact. “Direct Line: Enrichment Needed” means we have a name but no published direct number. “MOB” means medical office building.',t:()=>{const c=feedCards()[0];return tagAnchor('more-details-btn',c&&c.querySelector('.more'))},
   show:{label:()=>'Show me',run:()=>{const b=document.querySelector('[data-tour="more-details-btn"]'),c=b&&b.closest('.card');if(c){const i=TSTEP;tourHide();TRESUME=i;openDrawer(c.dataset.id)}return'away'}}},
  {key:'deed-trace-btn',h:'Find the real owner',p:'Many owners hold property through an LLC (limited liability company) or a family trust, so the article may not name a person. This button gives you the steps to find one: the county deed shows who sold, and the California Secretary of State (SOS) business database can show who runs the LLC. Then you know who to ask for.',t:()=>{let b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean);if(!b&&(UNTAP||SELL)){UNTAP=false;SELL=false;render();b=feedCards().map(c=>c.querySelector('[data-trace]')).find(Boolean)}return tagAnchor('deed-trace-btn',b)}},
- {key:'data-menu',h:'Save the list and track your calls',p:'Export CSV downloads the leads as a spreadsheet, so you can log who you called and when to follow up. You can also add your own leads. On the public website, those are saved only in the browser you’re using, so export a copy to keep them.',t:()=>document.querySelector('[data-tour="data-menu"]')}];
+ {key:'data-menu',h:'Save the list and track your calls',p:'Export CSV downloads the leads as a spreadsheet, so you can log who you called and when to follow up. To get direct emails and mobile numbers, click “Find in Apollo ↗” on any contact marked “Enrichment Needed” and look them up with your own Apollo account, or use the CSV to batch-enrich the named contacts. Leads you add on the public website are saved only in your browser, so export a copy.',t:()=>document.querySelector('[data-tour="data-menu"]')}];
 let TSTEP=-1,TRESUME=-1,TTOKEN=0,TSCROLL=false,tourChecked=false;
 function tourSeen(){try{return localStorage.getItem('fo_radar_tour_seen')==='1'}catch(e){return false}}
 /* wait until scrolling has fully stopped (3 still frames, max 1.2s) before measuring */
