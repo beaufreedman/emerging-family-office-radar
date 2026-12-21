@@ -1,8 +1,92 @@
 {
- "lastUpdated": "2026-12-20T17:26:28Z",
- "updated": "2026-12-20",
- "count": 46,
+ "lastUpdated": "2026-12-21T22:55:29Z",
+ "updated": "2026-12-21",
+ "count": 48,
  "leads": [
+  {
+   "about": "1441 S Beverly Glen Investment, LLC sold a 71-unit apartment property built in 1953 at 1441 S. Beverly Glen Blvd. in the Westwood area of Los Angeles for $14.2M ($200,000 per unit). The source does not describe the buyer.",
+   "added": "2026-12-21T22:56:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "multifamily"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Los Angeles",
+   "closedVia": [
+    "Michael Sterman, Marcus & Millichap"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-09-29",
+   "eventSize": 14200000,
+   "flags": [
+    "The source names the seller LLC but not the people behind it, and does not say whether it is family- or investor-owned.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "marcusmillichap.com",
+     "firm": "Marcus & Millichap",
+     "name": "Michael Sterman",
+     "role": "Represented the seller (exclusive listing) and procured the buyer",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/09/9-29---park-west-apartments"
+    }
+   ],
+   "headline": "1441 S Beverly Glen LLC — Sold $14.2M Westwood Apartments",
+   "hook": "Owner LLC sold a 71-unit Westwood apartment property",
+   "name": "1441 S Beverly Glen Investment, LLC (Westwood apartments seller)",
+   "office": null,
+   "people": "1441 S Beverly Glen Investment, LLC",
+   "pins": [
+    {
+     "approx": false,
+     "label": "1441 S Beverly Glen Blvd, Los Angeles",
+     "lat": 34.06174,
+     "lon": -118.42575
+    }
+   ],
+   "principals": "1441 S Beverly Glen Investment, LLC",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-09-29",
+     "kind": "sale",
+     "src": "https://www.marcusmillichap.com/news-events/press/2026/09/9-29---park-west-apartments",
+     "text": "1441 S Beverly Glen Investment, LLC sold a 71-unit apartment property for $14.2M."
+    }
+   ],
+   "sourceChecked": "2026-12-21",
+   "sources": [
+    {
+     "date": "2026-09-29",
+     "pub": "Marcus & Millichap",
+     "title": "Marcus & Millichap Arranges $14.2M Sale of 71-Unit Multifamily Property in Los Angeles",
+     "url": "https://www.marcusmillichap.com/news-events/press/2026/09/9-29---park-west-apartments"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold the 71-unit property at 1441 S. Beverly Glen Blvd., Los Angeles to a buyer not named in the source. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-09-29",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: find the grant deed for 1441 S. Beverly Glen Blvd., Los Angeles recorded on or about September 2026. The GRANTOR is the seller (expected: 1441 S Beverly Glen Investment, LLC); note the signer. 2) Search '1441 S Beverly Glen Investment, LLC' on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for its managers, members and agent for service of process. 3) Check the Los Angeles County Assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($14.2M sale price) from a property owner LLC",
+   "whyLead": "A property owner LLC sold 71 Westwood apartments for $14.2M (2026-09); fresh proceeds that may need a 1031 replacement property.",
+   "id": "1441-s-beverly-glen-investment-llc"
+  },
   {
    "about": "6615 Franklin LLC sold The Cooper Hollywood, a 75-unit apartment property at 6615 Franklin Avenue, to a local private partnership for $16.09M.",
    "added": "2026-12-18T01:00:00Z",
@@ -255,6 +339,91 @@
    "wealth": "Agreed to sell control of MobileX to Charlie Ergen's CONX (FCC approval pending)",
    "whyLead": "MobileX founder agreed in Aug 2026 to sell a controlling stake to CONX at about a $200M valuation (FCC approval pending); his proceeds aren't public.",
    "id": "adderton-mobilex"
+  },
+  {
+   "about": "A private family that had owned Crown Valley Mall since it was built in 1969 sold the 62,627-square-foot, Smart & Final-anchored center at 30252 Crown Valley Pkwy., Laguna Niguel, for $20.5M. The buyer was Asana Partners, described as an all-cash institutional investor.",
+   "added": "2026-12-21T22:56:00Z",
+   "addedNew": true,
+   "area": "OC",
+   "assets": [
+    "retail"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": false,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Laguna Niguel",
+   "closedVia": [
+    "Daniel Tyner, Gleb Lvovich and Geoff Tranchina, JLL Capital Markets"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-07-09",
+   "eventSize": 20500000,
+   "flags": [
+    "Long-term hold: owned since 1969.",
+    "The source does not name the family.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "jll.com",
+     "firm": "JLL Capital Markets",
+     "name": "Daniel Tyner, Gleb Lvovich and Geoff Tranchina",
+     "role": "Represented the seller; JLL also sourced the buyer",
+     "src": "https://www.jll.com/en-us/newsroom/crown-valley-mall-in-laguna-niguel-california-sells"
+    }
+   ],
+   "headline": "Private Family — Sold $20.5M Laguna Niguel Retail",
+   "hook": "Family sold Crown Valley Mall after owning it since 1969",
+   "name": "Private family (Crown Valley Mall, Laguna Niguel seller)",
+   "office": null,
+   "people": "A private family that had owned the property since it was built in 1969 (name not in source)",
+   "pins": [
+    {
+     "approx": false,
+     "label": "30252 Crown Valley Pkwy, Laguna Niguel",
+     "lat": 33.52358,
+     "lon": -117.71482
+    }
+   ],
+   "principals": "A private family (name not in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-07-09",
+     "kind": "sale",
+     "src": "https://www.jll.com/en-us/newsroom/crown-valley-mall-in-laguna-niguel-california-sells",
+     "text": "A private family sold the 62,627-square-foot Crown Valley Mall for $20.5M; it had owned the center since it was built in 1969."
+    }
+   ],
+   "sourceChecked": "2026-12-21",
+   "sources": [
+    {
+     "date": "2026-07-09",
+     "pub": "JLL",
+     "title": "South Orange County grocery-anchored center trades for first time in 57 years",
+     "url": "https://www.jll.com/en-us/newsroom/crown-valley-mall-in-laguna-niguel-california-sells"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Crown Valley Mall, 30252 Crown Valley Pkwy., Laguna Niguel to Asana Partners. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-07-09",
+   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 30252 Crown Valley Pkwy., Laguna Niguel recorded on or about June to July 2026. The GRANTOR on that deed is the seller; note the trustee or signer. 2) If the grantor is an LLC, search it on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if it is a trust, the trustee named on the deed is the lead, so search the trustee's name for LLCs they manage. 3) Check the Orange County Assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($20.5M sale price) from a shopping center one family held since 1969",
+   "whyLead": "A private family sold Crown Valley Mall for $20.5M (2026-07) after owning it since 1969; fresh proceeds that may need a 1031 replacement property.",
+   "id": "crown-valley-mall-family-seller"
   },
   {
    "about": "The Mary Susan Curry 2020 Revocable Living Trust sold Villa Capri, a 59-unit apartment property at 229 Shady Lane in El Cajon, to TFT Capital I for $13.25M.",
@@ -924,8 +1093,8 @@
    "id": "hacienda-village-partnership-seller"
   },
   {
-   "about": "A family office sold Harbor Pacific Court, an 11,771-square-foot retail center at 2336-2346 Newport Blvd. in Costa Mesa, for $6.5M. The property was 91.2% leased; the buyer was making its first retail investment.",
-   "added": "2026-12-18T20:58:00Z",
+   "about": "Dylan Investments sold Harbor Pacific Court, an 11,770-square-foot retail center built in 1987 at 2336-2346 Newport Blvd. in Costa Mesa, for $6.5M in an off-market deal to Jejaju LLC, an Orange County-based private investor. Previously listed here as \"Family office (Harbor Pacific Court seller)\"; Commercial Property Executive described the seller only as a family office, and the Orange County Business Journal named it.",
+   "added": "2026-12-21T22:56:00Z",
    "addedNew": true,
    "area": "OC",
    "assets": [
@@ -935,43 +1104,47 @@
    "category": "family",
    "checkSize": "Undisclosed",
    "checks": {
-    "entity": false,
+    "entity": true,
     "location": true,
     "principal": false,
     "trigger": true
    },
    "city": "Costa Mesa",
    "closedVia": [
-    "Graystone Capital Advisors",
-    "SRS"
+    "Matt Hardtke, Greystone Capital Advisors",
+    "Corey Hopkins, SRS Capital Markets"
    ],
    "confidence": "Medium",
    "creLink": "confirmed",
    "eventDate": "2026-12-14",
    "eventSize": 6500000,
    "flags": [
+    "The family office description comes from Commercial Property Executive; the Orange County Business Journal names Dylan Investments without describing its ownership.",
+    "The seller's broker is spelled Greystone Capital Advisors in one source and Graystone Capital Advisors in the other.",
     "The date is the publication date of a weekly deal roundup; the recorded closing date may be earlier."
    ],
    "formed": "Not public",
    "gatekeepers": [
     {
-     "firm": "Graystone Capital Advisors",
-     "name": "Graystone Capital Advisors",
+     "firm": "Greystone Capital Advisors",
+     "name": "Matt Hardtke",
      "role": "Represented the seller",
-     "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/"
+     "src": "https://ocbj.com/newsletter-feed/costa-mesa-retail-center-sells-for-6-5m",
+     "title": "Senior Vice President"
     },
     {
-     "firm": "SRS",
-     "name": "SRS",
+     "firm": "SRS Capital Markets",
+     "name": "Corey Hopkins",
      "role": "Represented the buyer",
-     "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/"
+     "src": "https://ocbj.com/newsletter-feed/costa-mesa-retail-center-sells-for-6-5m",
+     "title": "Vice President"
     }
    ],
-   "headline": "Family Office — Sold $6.5M Costa Mesa Retail",
-   "hook": "Family office sold Harbor Pacific Court on Newport Blvd",
-   "name": "Family office (Harbor Pacific Court seller)",
+   "headline": "Dylan Investments — Sold $6.5M Costa Mesa Retail",
+   "hook": "Seller of Harbor Pacific Court named as Dylan Investments",
+   "name": "Dylan Investments (Harbor Pacific Court seller)",
    "office": null,
-   "people": "A family office (name not in source)",
+   "people": "Dylan Investments",
    "pins": [
     {
      "approx": false,
@@ -980,7 +1153,7 @@
      "lon": -117.90422
     }
    ],
-   "principals": "A family office (name not in source)",
+   "principals": "Dylan Investments",
    "principalsShort": "Needs Lookup",
    "profile": "seller",
    "routeIn": "trace",
@@ -990,10 +1163,22 @@
      "kind": "sale",
      "src": "https://www.commercialsearch.com/news/recent-cre-west-transactions/",
      "text": "A family office sold Harbor Pacific Court for $6.5M."
+    },
+    {
+     "date": "2026-12-15",
+     "kind": "sale",
+     "src": "https://ocbj.com/newsletter-feed/costa-mesa-retail-center-sells-for-6-5m",
+     "text": "The Orange County Business Journal named the seller as Dylan Investments and the buyer as Jejaju LLC."
     }
    ],
-   "sourceChecked": "2026-12-18",
+   "sourceChecked": "2026-12-21",
    "sources": [
+    {
+     "date": "2026-12-15",
+     "pub": "Orange County Business Journal",
+     "title": "Costa Mesa Retail Center Sells For $6.5M",
+     "url": "https://ocbj.com/newsletter-feed/costa-mesa-retail-center-sells-for-6-5m"
+    },
     {
      "date": "2026-12-14",
      "pub": "Commercial Property Executive",
@@ -1003,13 +1188,13 @@
    ],
    "stage": "sold",
    "status": "Recent seller",
-   "strategy": "Sold Harbor Pacific Court to a first-time retail investor. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "strategy": "Sold Harbor Pacific Court to Jejaju LLC, an Orange County-based private investor. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
    "teamSize": "Not public",
    "trigger": "sale",
    "triggerDate": "2026-12-14",
-   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 2336-2346 Newport Blvd, Costa Mesa recorded on or about 2026-11 to 2026-12. The GRANTOR is the seller. Note the trustee or signer. 2) If the grantor is an LLC, search it on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if it is a trust, the trustee named on the deed is the lead, so search that name on bizfile for LLCs they manage. 3) Check the county assessor for other parcels still held by the same owner.",
-   "wealth": "Fresh sale proceeds ($6.5M sale price) from a family office",
-   "whyLead": "A family office sold the Harbor Pacific Court retail center in Costa Mesa for $6.5M (reported 2026-12); fresh proceeds that may need a 1031 replacement property.",
+   "unmask": "1) Orange County Clerk-Recorder: find the grant deed for 2336-2346 Newport Blvd., Costa Mesa recorded on or about November to December 2026. The GRANTOR is the seller (reported as Dylan Investments; the deed may show a related LLC or trust). Note the trustee or signer. 2) Search 'Dylan Investments' and the grantor name on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service; if the grantor is a trust, the trustee named on the deed is the lead, so search that name for LLCs they manage. 3) Check the Orange County Assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($6.5M sale price) from a seller one source describes as a family office",
+   "whyLead": "Dylan Investments, described in one report as a family office, sold a Costa Mesa retail center for $6.5M (2026-12); fresh proceeds that may need a 1031 replacement property.",
    "id": "harbor-pacific-court-family-office-seller"
   },
   {
