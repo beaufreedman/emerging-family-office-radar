@@ -1,7 +1,7 @@
 {
- "lastUpdated": "2026-12-21T22:55:29Z",
- "updated": "2026-12-21",
- "count": 48,
+ "lastUpdated": "2026-12-22T20:46:04Z",
+ "updated": "2026-12-22",
+ "count": 50,
  "leads": [
   {
    "about": "1441 S Beverly Glen Investment, LLC sold a 71-unit apartment property built in 1953 at 1441 S. Beverly Glen Blvd. in the Westwood area of Los Angeles for $14.2M ($200,000 per unit). The source does not describe the buyer.",
@@ -339,6 +339,112 @@
    "wealth": "Agreed to sell control of MobileX to Charlie Ergen's CONX (FCC approval pending)",
    "whyLead": "MobileX founder agreed in Aug 2026 to sell a controlling stake to CONX at about a $200M valuation (FCC approval pending); his proceeds aren't public.",
    "id": "adderton-mobilex"
+  },
+  {
+   "about": "17000 Foothill Blvd Property, LLC, an entity owned and operated by The Altemus Company of Los Angeles, sold the 17,640 SF Smart & Final building at 17000 Foothill Blvd. in Fontana for $7M. The buyer was a Los Angeles-based private investor.",
+   "added": "2026-12-22T20:46:00Z",
+   "addedNew": true,
+   "area": "IE",
+   "assets": [
+    "retail"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Fontana",
+   "closedVia": [
+    "Eric Wohl and CJ Kiehler, Hanley Investment Group Real Estate Advisors",
+    "Alex Kozakov, CBRE"
+   ],
+   "confidence": "High",
+   "creLink": "confirmed",
+   "eventDate": "2026-12-16",
+   "eventSize": 7000000,
+   "flags": [
+    "The release calls The Altemus Company a commercial real estate investment firm; it does not say whether outside investors held a share of this property.",
+    "The date is the press release date; the recorded closing date may be a few days earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "firm": "Hanley Investment Group Real Estate Advisors",
+     "name": "Eric Wohl",
+     "role": "Represented the seller",
+     "src": "https://www.abnewswire.com/pressreleases/hanley-investment-group-arranges-sale-of-singletenant-smart-final-property-in-fontana-california-for-7-million_855784.html",
+     "title": "Executive Vice President"
+    },
+    {
+     "firm": "Hanley Investment Group Real Estate Advisors",
+     "name": "CJ Kiehler",
+     "role": "Represented the seller",
+     "src": "https://www.abnewswire.com/pressreleases/hanley-investment-group-arranges-sale-of-singletenant-smart-final-property-in-fontana-california-for-7-million_855784.html",
+     "title": "Associate"
+    },
+    {
+     "domain": "cbre.com",
+     "firm": "CBRE",
+     "name": "Alex Kozakov",
+     "role": "Represented the buyer",
+     "src": "https://www.abnewswire.com/pressreleases/hanley-investment-group-arranges-sale-of-singletenant-smart-final-property-in-fontana-california-for-7-million_855784.html",
+     "title": "Executive Vice President"
+    }
+   ],
+   "headline": "The Altemus Company — Sold $7M Fontana Retail",
+   "hook": "Los Angeles company sold a 17,640 SF Smart & Final building",
+   "name": "The Altemus Company (17000 Foothill Blvd Property, LLC)",
+   "office": null,
+   "people": "The Altemus Company",
+   "pins": [
+    {
+     "approx": false,
+     "label": "17000 Foothill Blvd, Fontana",
+     "lat": 34.10669,
+     "lon": -117.43363
+    }
+   ],
+   "principals": "The Altemus Company, through 17000 Foothill Blvd Property, LLC (individuals not named in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-12-16",
+     "kind": "sale",
+     "src": "https://www.abnewswire.com/pressreleases/hanley-investment-group-arranges-sale-of-singletenant-smart-final-property-in-fontana-california-for-7-million_855784.html",
+     "text": "An LLC owned by The Altemus Company sold the 17,640 SF Smart & Final building in Fontana for $7M."
+    }
+   ],
+   "sourceChecked": "2026-12-22",
+   "sources": [
+    {
+     "date": "2026-12-16",
+     "pub": "ABNewswire (Hanley Investment Group release)",
+     "title": "Hanley Investment Group Arranges Sale of Single-Tenant Smart & Final Property in Fontana, California, for $7 Million",
+     "url": "https://www.abnewswire.com/pressreleases/hanley-investment-group-arranges-sale-of-singletenant-smart-final-property-in-fontana-california-for-7-million_855784.html"
+    },
+    {
+     "date": "2026-12-21",
+     "pub": "REBusinessOnline",
+     "title": "Hanley Investment Group Brokers $7M Sale of Grocery Store in Fontana, California",
+     "url": "https://rebusinessonline.com/hanley-investment-group-brokers-7m-sale-of-grocery-store-in-fontana-california/"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold the Smart & Final building, 17000 Foothill Blvd., Fontana (17,640 SF) to a Los Angeles-based private investor. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-12-16",
+   "unmask": "1) San Bernardino County Assessor-Recorder-Clerk: find the grant deed for 17000 Foothill Blvd., Fontana recorded on or before about 2026-12-16. The GRANTOR is the seller (reported as 17000 Foothill Blvd Property, LLC). Note who signed. 2) Search 17000 Foothill Blvd Property, LLC and The Altemus Company on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers, officers and agent for service. 3) Check the San Bernardino and Los Angeles county assessors for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($7M sale price) from an LLC owned by a Los Angeles real estate investment company",
+   "whyLead": "An LLC owned by The Altemus Company sold a Smart & Final building in Fontana for $7M (2026-12); fresh proceeds that may need a 1031 replacement property.",
+   "id": "altemus-17000-foothill-fontana"
   },
   {
    "about": "A private family that had owned Crown Valley Mall since it was built in 1969 sold the 62,627-square-foot, Smart & Final-anchored center at 30252 Crown Valley Pkwy., Laguna Niguel, for $20.5M. The buyer was Asana Partners, described as an all-cash institutional investor.",
@@ -1803,6 +1909,96 @@
    "wealth": "Fresh sale proceeds ($23M sale price) from a property owner LLC",
    "whyLead": "Le Chic at Noho LLC sold an 82-unit North Hollywood apartment property for $23M (2026-12); fresh proceeds that may need a 1031 replacement property.",
    "id": "le-chic-at-noho-llc"
+  },
+  {
+   "about": "LR Los Robles LLC sold Los Robles Apartments, a 63-unit property built in 1971 at 500 S. Los Robles Ave. in Pasadena, for $21.8M (about $346,031 per unit). The buyer was KCG Los Robles LLC, an entity of multifamily investor Peter Kurzeka.",
+   "added": "2026-12-22T20:46:00Z",
+   "addedNew": true,
+   "area": "LA",
+   "assets": [
+    "multifamily"
+   ],
+   "buys": [],
+   "category": "family",
+   "checkSize": "Undisclosed",
+   "checks": {
+    "entity": true,
+    "location": true,
+    "principal": false,
+    "trigger": true
+   },
+   "city": "Pasadena",
+   "closedVia": [
+    "Shane Shafer, Colliers"
+   ],
+   "confidence": "Medium",
+   "creLink": "confirmed",
+   "eventDate": "2026-12-21",
+   "eventSize": 21800000,
+   "flags": [
+    "The sources name only the seller LLC; they do not say who owns or controls it.",
+    "The date is the article date; the recorded closing date may be earlier."
+   ],
+   "formed": "Not public",
+   "gatekeepers": [
+    {
+     "domain": "colliers.com",
+     "firm": "Colliers",
+     "name": "Shane Shafer",
+     "role": "Represented the seller",
+     "src": "https://rebusinessonline.com/colliers-arranges-21-8m-sale-of-apartment-complex-in-pasadena-california/"
+    }
+   ],
+   "headline": "LR Los Robles LLC — Sold $21.8M Pasadena Apartments",
+   "hook": "Seller LLC sold the 63-unit Los Robles Apartments",
+   "name": "LR Los Robles LLC (Pasadena apartments seller)",
+   "office": null,
+   "people": "LR Los Robles LLC",
+   "pins": [
+    {
+     "approx": false,
+     "label": "500 S Los Robles Ave, Pasadena",
+     "lat": 34.13862,
+     "lon": -118.14127
+    }
+   ],
+   "principals": "LR Los Robles LLC (people behind it not named in source)",
+   "principalsShort": "Needs Lookup",
+   "profile": "seller",
+   "routeIn": "trace",
+   "signals": [
+    {
+     "date": "2026-12-21",
+     "kind": "sale",
+     "src": "https://rebusinessonline.com/colliers-arranges-21-8m-sale-of-apartment-complex-in-pasadena-california/",
+     "text": "LR Los Robles LLC sold the 63-unit Los Robles Apartments in Pasadena for $21.8M."
+    }
+   ],
+   "sourceChecked": "2026-12-22",
+   "sources": [
+    {
+     "date": "2026-12-21",
+     "pub": "REBusinessOnline",
+     "title": "Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California",
+     "url": "https://rebusinessonline.com/colliers-arranges-21-8m-sale-of-apartment-complex-in-pasadena-california/"
+    },
+    {
+     "date": "2026-12-21",
+     "pub": "WRE News",
+     "title": "Peter Kurzeka Acquires 63-Unit Los Robles Apartments in Pasadena, California, for $21.8 Million",
+     "url": "https://wrenews.com/peter-kurzeka-los-robles-apartments-pasadena-21-8-million/"
+    }
+   ],
+   "stage": "sold",
+   "status": "Recent seller",
+   "strategy": "Sold Los Robles Apartments, 500 S. Los Robles Ave., Pasadena (63 units) to KCG Los Robles LLC. Proceeds may be reinvested through a 1031 exchange; not confirmed in the source.",
+   "teamSize": "Not public",
+   "trigger": "sale",
+   "triggerDate": "2026-12-21",
+   "unmask": "1) Los Angeles County Registrar-Recorder/County Clerk: find the grant deed for 500 S. Los Robles Ave., Pasadena recorded on or before about 2026-12-21. The GRANTOR is the seller (reported as LR Los Robles LLC). Note who signed. 2) Search LR Los Robles LLC on California Secretary of State bizfile Online (bizfileonline.sos.ca.gov) for managers and agent for service. 3) Check the Los Angeles County Assessor for other parcels still held by the same owner.",
+   "wealth": "Fresh sale proceeds ($21.8M sale price) from a named seller LLC",
+   "whyLead": "LR Los Robles LLC sold the 63-unit Los Robles Apartments for $21.8M (reported 2026-12); fresh proceeds that may need a 1031 replacement property.",
+   "id": "lr-los-robles-llc-pasadena"
   },
   {
    "about": "Homebuilding family behind William Lyon Homes (sold to Taylor Morrison in 2020). Bill H. Lyon directs a family real estate investment company, and his parents' estate is being settled.",
